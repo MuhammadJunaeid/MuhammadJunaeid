@@ -1,11 +1,11 @@
 {
-  "title": "Mitigating DOM-Based XSS with Trusted Types",
+  "title": "Mitigating Insecure Deserialization with Object Type Tagging",
   "category": "Cybersecurity",
-  "explanation": "DOM-based cross-site scripting occurs when untrusted user input reaches dangerous sinks like innerHTML or eval without adequate sanitization. Trusted Types mitigate this vulnerability by locking down these browser sinks so they only accept explicitly typed, safe objects rather than raw strings. By enforcing this policy via Content Security Policy headers, the browser intercepts unsafe assignments at runtime before execution occurs. Developers implement this by creating policy objects that parse and sanitize inputs through strict allowlists, fundamentally shifting security from fragile string matching to robust type safety.",
-  "takeaway": "Enforcing Trusted Types eliminates entire classes of DOM injection vulnerabilities by transforming dangerous string sinks into strongly typed boundaries that reject unverified input.",
-  "published_at": "2026-11-29 17:35:24",
+  "explanation": "Insecure deserialization occurs when untrusted data is parsed to reconstruct application objects, allowing threat actors to manipulate state or execute arbitrary remote code. This vulnerability matters because it bypasses standard authorization boundaries, frequently leading to complete system compromise. Security is achieved by enforcing strict type tagging and cryptographic integrity checks before instantiation. Serialization frameworks restrict allowed classes to an explicit whitelist, rejecting unverified type signatures outright. A practical use case involves securing microservices that exchange serialized state across network boundaries, preventing malicious payloads from executing unintended methods during object reconstruction.",
+  "takeaway": "Always restrict object deserialization to a strict whitelist of known types and sign payloads cryptographically to ensure application integrity and prevent remote code execution.",
+  "published_at": "2026-11-30 01:59:25",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261129173524",
+  "cache_token": "20261130015925",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
@@ -21,6 +21,7 @@
     "Mitigating Supply Chain Vulnerabilities with Software Bill of Materials",
     "Mitigating Race Conditions with Ownership-Based Concurrency",
     "Enforcing Protocol Invariants with Session Types",
-    "Mitigating DOM-Based XSS with Trusted Types"
+    "Mitigating DOM-Based XSS with Trusted Types",
+    "Mitigating Insecure Deserialization with Object Type Tagging"
   ]
 }

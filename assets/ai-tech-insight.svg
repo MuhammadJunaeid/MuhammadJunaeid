@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="936"
-viewBox="0 0 1200 936"
+height="968"
+viewBox="0 0 1200 968"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating DOM-Based XSS with Trusted Types</title>
+<title id="svg-title">Mitigating Insecure Deserialization with Object Type Tagging</title>
 
 <desc id="svg-description">
-DOM-based cross-site scripting occurs when untrusted user input reaches dangerous sinks like innerHTML or eval without adequate sanitization. Trusted Types mitigate this vulnerability by locking down these browser sinks so they only accept explicitly typed, safe objects rather than raw strings. By enforcing this policy via Content Security Policy headers, the browser intercepts unsafe assignments at runtime before execution occurs. Developers implement this by creating policy objects that parse and sanitize inputs through strict allowlists, fundamentally shifting security from fragile string matching to robust type safety.
+Insecure deserialization occurs when untrusted data is parsed to reconstruct application objects, allowing threat actors to manipulate state or execute arbitrary remote code. This vulnerability matters because it bypasses standard authorization boundaries, frequently leading to complete system compromise. Security is achieved by enforcing strict type tagging and cryptographic integrity checks before instantiation. Serialization frameworks restrict allowed classes to an explicit whitelist, rejecting unverified type signatures outright. A practical use case involves securing microservices that exchange serialized state across network boundaries, preventing malicious payloads from executing unintended methods during object reconstruction.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#071A1A"/>
+    <stop offset="0%" stop-color="#17190C"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#2DD4BF"/>
-    <stop offset="100%" stop-color="#60A5FA"/>
+    <stop offset="0%" stop-color="#FBBF24"/>
+    <stop offset="100%" stop-color="#34D399"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#2DD4BF" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#FBBF24" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -73,14 +73,14 @@ DOM-based cross-site scripting occurs when untrusted user input reaches dangerou
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="936"
+<rect width="1200" height="968"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="936"
+<rect width="1200" height="968"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="936"
+<rect x="0" y="0" width="7" height="968"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,15 +89,15 @@ DOM-based cross-site scripting occurs when untrusted user input reaches dangerou
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="976" cy="55" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="882" cy="51" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1035" cy="159" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="892" cy="178" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="912" cy="223" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1001" cy="27" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="997" cy="117" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1121" cy="127" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1065" cy="101" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1069" cy="48" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="890" cy="71" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1058" cy="159" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="957" cy="172" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1061" cy="130" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1099" cy="79" r="1" fill="#2DD4BF" opacity=".4"/>
+  <circle cx="935" cy="154" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1004" cy="111" r="2" fill="#FBBF24" opacity=".4"/><circle cx="874" cy="115" r="2" fill="#FBBF24" opacity=".4"/><circle cx="883" cy="33" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1060" cy="203" r="2" fill="#FBBF24" opacity=".4"/><circle cx="919" cy="91" r="2" fill="#FBBF24" opacity=".4"/><circle cx="931" cy="241" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1002" cy="177" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1085" cy="119" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1081" cy="184" r="2" fill="#FBBF24" opacity=".4"/><circle cx="926" cy="182" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1049" cy="140" r="1" fill="#FBBF24" opacity=".4"/><circle cx="940" cy="29" r="2" fill="#FBBF24" opacity=".4"/><circle cx="943" cy="129" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1006" cy="173" r="1" fill="#FBBF24" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#2DD4BF" fill-opacity=".055" stroke="#2DD4BF" stroke-width="3"/>
-<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#60A5FA" stroke-width="3.5"/>
-<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#60A5FA" stroke-width="3.5"/>
-<circle cx="990" cy="151" r="3" fill="#60A5FA"/>
+  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#FBBF24" fill-opacity=".055" stroke="#FBBF24" stroke-width="3"/>
+<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#34D399" stroke-width="3.5"/>
+<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#34D399" stroke-width="3.5"/>
+<circle cx="990" cy="151" r="3" fill="#34D399"/>
 </g>
 
 <!-- Header -->
@@ -109,7 +109,7 @@ DOM-based cross-site scripting occurs when untrusted user input reaches dangerou
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#2DD4BF"> / </tspan>
+    <tspan fill="#FBBF24"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -121,13 +121,13 @@ DOM-based cross-site scripting occurs when untrusted user input reaches dangerou
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#2DD4BF">
+    fill="#FBBF24">
     CYBERSECURITY
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating DOM-Based XSS with</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Trusted Types</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Insecure Deserialization</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">with Object Type Tagging</text>
 
   <!-- Divider -->
   <line x1="76" y1="298"
@@ -137,23 +137,24 @@ DOM-based cross-site scripting occurs when untrusted user input reaches dangerou
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">DOM-based cross-site scripting occurs when untrusted user input reaches dangerous sinks like</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">innerHTML or eval without adequate sanitization. Trusted Types mitigate this vulnerability by</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">locking down these browser sinks so they only accept explicitly typed, safe objects rather than</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">raw strings. By enforcing this policy via Content Security Policy headers, the browser intercepts</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">unsafe assignments at runtime before execution occurs. Developers implement this by creating</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">policy objects that parse and sanitize inputs through strict allowlists, fundamentally shifting</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">security from fragile string matching to robust type safety.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Insecure deserialization occurs when untrusted data is parsed to reconstruct application objects,</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">allowing threat actors to manipulate state or execute arbitrary remote code. This vulnerability</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">matters because it bypasses standard authorization boundaries, frequently leading to complete</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">system compromise. Security is achieved by enforcing strict type tagging and cryptographic</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">integrity checks before instantiation. Serialization frameworks restrict allowed classes to an</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">explicit whitelist, rejecting unverified type signatures outright. A practical use case involves</text>
+<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">securing microservices that exchange serialized state across network boundaries, preventing</text>
+<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">malicious payloads from executing unintended methods during object reconstruction.</text>
 
   <!-- Takeaway panel -->
-  <rect x="76" y="608"
+  <rect x="76" y="640"
     width="1048"
     height="175"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
-  <rect x="76" y="608"
+  <rect x="76" y="640"
     width="4"
     height="175"
     rx="2"
@@ -161,42 +162,42 @@ DOM-based cross-site scripting occurs when untrusted user input reaches dangerou
     class="accent-line"/>
 
   <text x="101"
-    y="648"
+    y="680"
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#2DD4BF">
+    fill="#FBBF24">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="695" font-size="17" font-weight="600" fill="#F8FAFC">Enforcing Trusted Types eliminates entire classes of DOM injection vulnerabilities by</text>
-<text x="101" y="723" font-size="17" font-weight="600" fill="#F8FAFC">transforming dangerous string sinks into strongly typed boundaries that reject</text>
-<text x="101" y="751" font-size="17" font-weight="600" fill="#F8FAFC">unverified input.</text>
+  <text x="101" y="727" font-size="17" font-weight="600" fill="#F8FAFC">Always restrict object deserialization to a strict whitelist of known types and sign</text>
+<text x="101" y="755" font-size="17" font-weight="600" fill="#F8FAFC">payloads cryptographically to ensure application integrity and prevent remote code</text>
+<text x="101" y="783" font-size="17" font-weight="600" fill="#F8FAFC">execution.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="825"
-    x2="1124" y2="825"
+  <line x1="76" y1="857"
+    x2="1124" y2="857"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="868"
+  <text x="76" y="900"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="868"
+  <text x="1124" y="900"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-11-29 17:35:24 · DHAKA
+    UPDATED 2026-11-30 01:59:25 · DHAKA
   </text>
 
-  <text x="76" y="895"
+  <text x="76" y="927"
     font-size="10"
     letter-spacing="1.2"
-    fill="#2DD4BF">
+    fill="#FBBF24">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 
