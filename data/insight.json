@@ -1,11 +1,11 @@
 {
-  "title": "Enforcing Protocol Invariants with Session Types",
-  "category": "Software Engineering",
-  "explanation": "Session types encode communication protocols directly into a programming language type system. This advanced typing paradigm ensures that distributed components interact according to strict state-transition rules, catching protocol violations at compile time rather than runtime. By treating communication channels as resources with linear types, the compiler tracks the exact state of a protocol session, guaranteeing progress and preventing deadlocks or unexpected message sequencing.",
-  "takeaway": "Using session types eliminates whole classes of concurrency and communication bugs by turning runtime protocol errors into compile-time type mismatches.",
-  "published_at": "2026-11-29 07:53:03",
+  "title": "Mitigating DOM-Based XSS with Trusted Types",
+  "category": "Cybersecurity",
+  "explanation": "DOM-based cross-site scripting occurs when untrusted user input reaches dangerous sinks like innerHTML or eval without adequate sanitization. Trusted Types mitigate this vulnerability by locking down these browser sinks so they only accept explicitly typed, safe objects rather than raw strings. By enforcing this policy via Content Security Policy headers, the browser intercepts unsafe assignments at runtime before execution occurs. Developers implement this by creating policy objects that parse and sanitize inputs through strict allowlists, fundamentally shifting security from fragile string matching to robust type safety.",
+  "takeaway": "Enforcing Trusted Types eliminates entire classes of DOM injection vulnerabilities by transforming dangerous string sinks into strongly typed boundaries that reject unverified input.",
+  "published_at": "2026-11-29 17:35:24",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261129075303",
+  "cache_token": "20261129173524",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
@@ -20,6 +20,7 @@
     "Enforcing Compile-Time Resource Safety with Rust Lifetimes",
     "Mitigating Supply Chain Vulnerabilities with Software Bill of Materials",
     "Mitigating Race Conditions with Ownership-Based Concurrency",
-    "Enforcing Protocol Invariants with Session Types"
+    "Enforcing Protocol Invariants with Session Types",
+    "Mitigating DOM-Based XSS with Trusted Types"
   ]
 }
