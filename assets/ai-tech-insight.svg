@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="972"
-viewBox="0 0 1200 972"
+height="876"
+viewBox="0 0 1200 876"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Race Conditions with Ownership-Based Concurrency</title>
+<title id="svg-title">Enforcing Protocol Invariants with Session Types</title>
 
 <desc id="svg-description">
-Ownership-based concurrency enforces thread safety at compile time by treating memory references through strict single-writer or multiple-reader invariants. This paradigm matters because traditional multithreading relies on runtime locks and synchronization primitives that frequently introduce deadlocks, priority inversions, and hard-to-reproduce race conditions. The compiler tracks data lifetimes and access permissions across threads, rejecting programs that attempt to alias mutable state concurrently. A practical use case involves high-throughput network packet processors implemented in systems programming languages, where multiple worker threads concurrently analyze stream buffers without incurring runtime locking overhead or memory corruption risks.
+Session types encode communication protocols directly into a programming language type system. This advanced typing paradigm ensures that distributed components interact according to strict state-transition rules, catching protocol violations at compile time rather than runtime. By treating communication channels as resources with linear types, the compiler tracks the exact state of a protocol session, guaranteeing progress and preventing deadlocks or unexpected message sequencing.
 </desc>
 
 <defs>
@@ -73,14 +73,14 @@ Ownership-based concurrency enforces thread safety at compile time by treating m
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="972"
+<rect width="1200" height="876"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="972"
+<rect width="1200" height="876"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="972"
+<rect x="0" y="0" width="7" height="876"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,7 +89,7 @@ Ownership-based concurrency enforces thread safety at compile time by treating m
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="872" cy="148" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1083" cy="180" r="2" fill="#60A5FA" opacity=".4"/><circle cx="864" cy="120" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1105" cy="159" r="1" fill="#60A5FA" opacity=".4"/><circle cx="931" cy="173" r="1" fill="#60A5FA" opacity=".4"/><circle cx="950" cy="42" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1109" cy="118" r="2" fill="#60A5FA" opacity=".4"/><circle cx="918" cy="88" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1114" cy="246" r="1" fill="#60A5FA" opacity=".4"/><circle cx="927" cy="37" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1058" cy="200" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1126" cy="61" r="2" fill="#60A5FA" opacity=".4"/><circle cx="881" cy="84" r="1" fill="#60A5FA" opacity=".4"/><circle cx="932" cy="58" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1048" cy="216" r="1" fill="#60A5FA" opacity=".4"/>
+  <circle cx="912" cy="197" r="2" fill="#60A5FA" opacity=".4"/><circle cx="992" cy="29" r="1" fill="#60A5FA" opacity=".4"/><circle cx="968" cy="250" r="2" fill="#60A5FA" opacity=".4"/><circle cx="879" cy="100" r="2" fill="#60A5FA" opacity=".4"/><circle cx="874" cy="113" r="2" fill="#60A5FA" opacity=".4"/><circle cx="965" cy="197" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1011" cy="232" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1107" cy="128" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1022" cy="145" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1042" cy="247" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1038" cy="50" r="2" fill="#60A5FA" opacity=".4"/><circle cx="982" cy="220" r="2" fill="#60A5FA" opacity=".4"/><circle cx="957" cy="93" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1069" cy="119" r="2" fill="#60A5FA" opacity=".4"/><circle cx="971" cy="193" r="1" fill="#60A5FA" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
@@ -127,8 +127,8 @@ Ownership-based concurrency enforces thread safety at compile time by treating m
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Race Conditions with</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Ownership-Based Concurrency</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Enforcing Protocol Invariants with</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Session Types</text>
 
   <!-- Divider -->
   <line x1="76" y1="298"
@@ -138,25 +138,22 @@ Ownership-based concurrency enforces thread safety at compile time by treating m
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Ownership-based concurrency enforces thread safety at compile time by treating memory references</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">through strict single-writer or multiple-reader invariants. This paradigm matters because</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">traditional multithreading relies on runtime locks and synchronization primitives that frequently</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">introduce deadlocks, priority inversions, and hard-to-reproduce race conditions. The compiler</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">tracks data lifetimes and access permissions across threads, rejecting programs that attempt to</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">alias mutable state concurrently. A practical use case involves high-throughput network packet</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">processors implemented in systems programming languages, where multiple worker threads</text>
-<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">concurrently analyze stream buffers without incurring runtime locking overhead or memory</text>
-<text x="76" y="614" font-size="18" font-weight="400" fill="#CBD5E1">corruption risks.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Session types encode communication protocols directly into a programming language type system.</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">This advanced typing paradigm ensures that distributed components interact according to strict</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">state-transition rules, catching protocol violations at compile time rather than runtime. By</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">treating communication channels as resources with linear types, the compiler tracks the exact</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">state of a protocol session, guaranteeing progress and preventing deadlocks or unexpected message</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">sequencing.</text>
 
   <!-- Takeaway panel -->
-  <rect x="76" y="672"
+  <rect x="76" y="576"
     width="1048"
     height="147"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
-  <rect x="76" y="672"
+  <rect x="76" y="576"
     width="4"
     height="147"
     rx="2"
@@ -164,7 +161,7 @@ Ownership-based concurrency enforces thread safety at compile time by treating m
     class="accent-line"/>
 
   <text x="101"
-    y="712"
+    y="616"
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
@@ -172,30 +169,30 @@ Ownership-based concurrency enforces thread safety at compile time by treating m
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="759" font-size="17" font-weight="600" fill="#F8FAFC">Leveraging compile-time ownership models eliminates entire classes of concurrency bugs</text>
-<text x="101" y="787" font-size="17" font-weight="600" fill="#F8FAFC">before deployment, drastically reducing the cost of debugging complex parallel systems.</text>
+  <text x="101" y="663" font-size="17" font-weight="600" fill="#F8FAFC">Using session types eliminates whole classes of concurrency and communication bugs by</text>
+<text x="101" y="691" font-size="17" font-weight="600" fill="#F8FAFC">turning runtime protocol errors into compile-time type mismatches.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="861"
-    x2="1124" y2="861"
+  <line x1="76" y1="765"
+    x2="1124" y2="765"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="904"
+  <text x="76" y="808"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="904"
+  <text x="1124" y="808"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-11-29 01:37:07 · DHAKA
+    UPDATED 2026-11-29 07:53:03 · DHAKA
   </text>
 
-  <text x="76" y="931"
+  <text x="76" y="835"
     font-size="10"
     letter-spacing="1.2"
     fill="#60A5FA">
