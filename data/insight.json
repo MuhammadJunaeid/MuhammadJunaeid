@@ -1,11 +1,11 @@
 {
-  "title": "Mitigating Insecure Deserialization with Object Type Tagging",
-  "category": "Cybersecurity",
-  "explanation": "Insecure deserialization occurs when untrusted data is parsed to reconstruct application objects, allowing threat actors to manipulate state or execute arbitrary remote code. This vulnerability matters because it bypasses standard authorization boundaries, frequently leading to complete system compromise. Security is achieved by enforcing strict type tagging and cryptographic integrity checks before instantiation. Serialization frameworks restrict allowed classes to an explicit whitelist, rejecting unverified type signatures outright. A practical use case involves securing microservices that exchange serialized state across network boundaries, preventing malicious payloads from executing unintended methods during object reconstruction.",
-  "takeaway": "Always restrict object deserialization to a strict whitelist of known types and sign payloads cryptographically to ensure application integrity and prevent remote code execution.",
-  "published_at": "2026-11-30 01:59:25",
+  "title": "Enforcing Architectural Boundaries with Dependency Directed Acyclicity",
+  "category": "Software Engineering",
+  "explanation": "Dependency directed acyclicity enforces strict architectural boundaries by prohibiting circular references between software modules at the compiler or build level. This practice matters because unmanaged circular dependencies lead to tightly coupled codebases that resist modular refactoring and obscure failure domains. It works by analyzing the import graph as a directed acyclic graph during the compilation pipeline, instantly rejecting builds that introduce cyclical paths. A practical real-world use case involves enterprise micro-monorepos, where enforcing acyclic boundaries between domain packages prevents domain logic bleeding and preserves independent deployability.",
+  "takeaway": "Enforcing directed acyclicity at build time transforms abstract architectural rules into hard constraints, preventing technical debt accumulation and ensuring long-term maintainability across complex enterprise codebases.",
+  "published_at": "2026-11-30 08:28:34",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261130015925",
+  "cache_token": "20261130082834",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
@@ -22,6 +22,7 @@
     "Mitigating Race Conditions with Ownership-Based Concurrency",
     "Enforcing Protocol Invariants with Session Types",
     "Mitigating DOM-Based XSS with Trusted Types",
-    "Mitigating Insecure Deserialization with Object Type Tagging"
+    "Mitigating Insecure Deserialization with Object Type Tagging",
+    "Enforcing Architectural Boundaries with Dependency Directed Acyclicity"
   ]
 }
