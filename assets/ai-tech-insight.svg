@@ -6,26 +6,26 @@ preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Enforcing Architectural Boundaries with Dependency Directed Acyclicity</title>
+<title id="svg-title">Enforcing Access Control with Attribute-Based Encryption</title>
 
 <desc id="svg-description">
-Dependency directed acyclicity enforces strict architectural boundaries by prohibiting circular references between software modules at the compiler or build level. This practice matters because unmanaged circular dependencies lead to tightly coupled codebases that resist modular refactoring and obscure failure domains. It works by analyzing the import graph as a directed acyclic graph during the compilation pipeline, instantly rejecting builds that introduce cyclical paths. A practical real-world use case involves enterprise micro-monorepos, where enforcing acyclic boundaries between domain packages prevents domain logic bleeding and preserves independent deployability.
+Attribute-Based Encryption transforms traditional access control by embedding policies directly into ciphertexts rather than relying on centralized servers. Data is encrypted using a specific set of attributes, and only users possessing matching private keys generated from their credentials can decrypt it. This mechanism matters because it secures data end-to-end, maintaining confidentiality even when stored on untrusted third-party cloud infrastructure. By decoupling access rights from the storage layer, organizations prevent unauthorized access and data leaks, ensuring that compromised servers cannot expose sensitive payloads without valid attribute credentials.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#160D25"/>
+    <stop offset="0%" stop-color="#081713"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#818CF8"/>
-    <stop offset="100%" stop-color="#F472B6"/>
+    <stop offset="0%" stop-color="#34D399"/>
+    <stop offset="100%" stop-color="#22D3EE"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#818CF8" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#34D399" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -89,16 +89,15 @@ Dependency directed acyclicity enforces strict architectural boundaries by prohi
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="992" cy="149" r="2" fill="#818CF8" opacity=".4"/><circle cx="933" cy="245" r="1" fill="#818CF8" opacity=".4"/><circle cx="1058" cy="38" r="2" fill="#818CF8" opacity=".4"/><circle cx="898" cy="175" r="1" fill="#818CF8" opacity=".4"/><circle cx="1148" cy="29" r="2" fill="#818CF8" opacity=".4"/><circle cx="878" cy="61" r="1" fill="#818CF8" opacity=".4"/><circle cx="1076" cy="107" r="2" fill="#818CF8" opacity=".4"/><circle cx="1141" cy="183" r="1" fill="#818CF8" opacity=".4"/><circle cx="889" cy="147" r="2" fill="#818CF8" opacity=".4"/><circle cx="974" cy="33" r="2" fill="#818CF8" opacity=".4"/><circle cx="905" cy="205" r="2" fill="#818CF8" opacity=".4"/><circle cx="1078" cy="217" r="1" fill="#818CF8" opacity=".4"/><circle cx="1054" cy="97" r="2" fill="#818CF8" opacity=".4"/><circle cx="881" cy="184" r="1" fill="#818CF8" opacity=".4"/><circle cx="924" cy="93" r="2" fill="#818CF8" opacity=".4"/>
+  <circle cx="1086" cy="41" r="2" fill="#34D399" opacity=".4"/><circle cx="963" cy="71" r="1" fill="#34D399" opacity=".4"/><circle cx="1118" cy="99" r="2" fill="#34D399" opacity=".4"/><circle cx="926" cy="203" r="2" fill="#34D399" opacity=".4"/><circle cx="892" cy="132" r="1" fill="#34D399" opacity=".4"/><circle cx="991" cy="53" r="1" fill="#34D399" opacity=".4"/><circle cx="1139" cy="27" r="1" fill="#34D399" opacity=".4"/><circle cx="997" cy="203" r="1" fill="#34D399" opacity=".4"/><circle cx="960" cy="237" r="1" fill="#34D399" opacity=".4"/><circle cx="863" cy="148" r="2" fill="#34D399" opacity=".4"/><circle cx="908" cy="206" r="1" fill="#34D399" opacity=".4"/><circle cx="906" cy="117" r="2" fill="#34D399" opacity=".4"/><circle cx="891" cy="112" r="1" fill="#34D399" opacity=".4"/><circle cx="1124" cy="103" r="1" fill="#34D399" opacity=".4"/><circle cx="901" cy="163" r="2" fill="#34D399" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <rect x="900" y="75" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#818CF8" stroke-width="2"/>
-<rect x="1000" y="75" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#F472B6" stroke-width="2"/>
-<rect x="900" y="170" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#818CF8" stroke-width="2"/>
-<rect x="1000" y="170" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#F472B6" stroke-width="2"/>
-<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#818CF8" stroke-width="2" fill="none"/>
+  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#34D399" fill-opacity=".055" stroke="#34D399" stroke-width="3"/>
+<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#22D3EE" stroke-width="3.5"/>
+<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#22D3EE" stroke-width="3.5"/>
+<circle cx="990" cy="151" r="3" fill="#22D3EE"/>
 </g>
 
 <!-- Header -->
@@ -110,7 +109,7 @@ Dependency directed acyclicity enforces strict architectural boundaries by prohi
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#818CF8"> / </tspan>
+    <tspan fill="#34D399"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -122,13 +121,13 @@ Dependency directed acyclicity enforces strict architectural boundaries by prohi
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#818CF8">
-    SOFTWARE ENGINEERING
+    fill="#34D399">
+    CYBERSECURITY
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Enforcing Architectural Boundaries</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">with Dependency Directed Acyclicity</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Enforcing Access Control with</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Attribute-Based Encryption</text>
 
   <!-- Divider -->
   <line x1="76" y1="298"
@@ -138,14 +137,14 @@ Dependency directed acyclicity enforces strict architectural boundaries by prohi
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Dependency directed acyclicity enforces strict architectural boundaries by prohibiting circular</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">references between software modules at the compiler or build level. This practice matters because</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">unmanaged circular dependencies lead to tightly coupled codebases that resist modular refactoring</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">and obscure failure domains. It works by analyzing the import graph as a directed acyclic graph</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">during the compilation pipeline, instantly rejecting builds that introduce cyclical paths. A</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">practical real-world use case involves enterprise micro-monorepos, where enforcing acyclic</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">boundaries between domain packages prevents domain logic bleeding and preserves independent</text>
-<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">deployability.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Attribute-Based Encryption transforms traditional access control by embedding policies directly</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">into ciphertexts rather than relying on centralized servers. Data is encrypted using a specific</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">set of attributes, and only users possessing matching private keys generated from their</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">credentials can decrypt it. This mechanism matters because it secures data end-to-end, maintaining</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">confidentiality even when stored on untrusted third-party cloud infrastructure. By decoupling</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">access rights from the storage layer, organizations prevent unauthorized access and data leaks,</text>
+<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">ensuring that compromised servers cannot expose sensitive payloads without valid attribute</text>
+<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">credentials.</text>
 
   <!-- Takeaway panel -->
   <rect x="76" y="640"
@@ -167,13 +166,13 @@ Dependency directed acyclicity enforces strict architectural boundaries by prohi
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#818CF8">
+    fill="#34D399">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="727" font-size="17" font-weight="600" fill="#F8FAFC">Enforcing directed acyclicity at build time transforms abstract architectural rules into</text>
-<text x="101" y="755" font-size="17" font-weight="600" fill="#F8FAFC">hard constraints, preventing technical debt accumulation and ensuring long-term</text>
-<text x="101" y="783" font-size="17" font-weight="600" fill="#F8FAFC">maintainability across complex enterprise codebases.</text>
+  <text x="101" y="727" font-size="17" font-weight="600" fill="#F8FAFC">Adopt Attribute-Based Encryption to secure distributed cloud data payloads, ensuring</text>
+<text x="101" y="755" font-size="17" font-weight="600" fill="#F8FAFC">granular access control and confidentiality without trusting intermediary storage</text>
+<text x="101" y="783" font-size="17" font-weight="600" fill="#F8FAFC">providers.</text>
 
   <!-- Footer -->
   <line x1="76" y1="857"
@@ -192,13 +191,13 @@ Dependency directed acyclicity enforces strict architectural boundaries by prohi
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-11-30 08:28:34 · DHAKA
+    UPDATED 2026-11-30 19:00:07 · DHAKA
   </text>
 
   <text x="76" y="927"
     font-size="10"
     letter-spacing="1.2"
-    fill="#818CF8">
+    fill="#34D399">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 
