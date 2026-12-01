@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="968"
-viewBox="0 0 1200 968"
+height="1000"
+viewBox="0 0 1200 1000"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Enforcing Access Control with Attribute-Based Encryption</title>
+<title id="svg-title">Mitigating State Drift with Reconciliation Loops</title>
 
 <desc id="svg-description">
-Attribute-Based Encryption transforms traditional access control by embedding policies directly into ciphertexts rather than relying on centralized servers. Data is encrypted using a specific set of attributes, and only users possessing matching private keys generated from their credentials can decrypt it. This mechanism matters because it secures data end-to-end, maintaining confidentiality even when stored on untrusted third-party cloud infrastructure. By decoupling access rights from the storage layer, organizations prevent unauthorized access and data leaks, ensuring that compromised servers cannot expose sensitive payloads without valid attribute credentials.
+Reconciliation loops are a foundational architectural pattern that continuously compare the actual state of a distributed system against its desired state, applying corrective actions to eliminate discrepancies. This mechanism matters because network partitions, hardware failures, and manual interventions inevitably cause systems to drift into unknown configurations. It works by running a continuous control loop that reads the current resource topology, computes the mathematical delta against the declarative target specification, and executes idempotently bounded reconciliation steps until convergence is achieved. A practical developer use case is managing complex cloud native infrastructure in Kubernetes controllers, where custom resources automatically self-heal from partial node outages without human intervention.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#081713"/>
+    <stop offset="0%" stop-color="#10152A"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#34D399"/>
-    <stop offset="100%" stop-color="#22D3EE"/>
+    <stop offset="0%" stop-color="#A78BFA"/>
+    <stop offset="100%" stop-color="#60A5FA"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#34D399" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#A78BFA" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -73,14 +73,14 @@ Attribute-Based Encryption transforms traditional access control by embedding po
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="968"
+<rect width="1200" height="1000"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="968"
+<rect width="1200" height="1000"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="968"
+<rect x="0" y="0" width="7" height="1000"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,15 +89,13 @@ Attribute-Based Encryption transforms traditional access control by embedding po
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="1086" cy="41" r="2" fill="#34D399" opacity=".4"/><circle cx="963" cy="71" r="1" fill="#34D399" opacity=".4"/><circle cx="1118" cy="99" r="2" fill="#34D399" opacity=".4"/><circle cx="926" cy="203" r="2" fill="#34D399" opacity=".4"/><circle cx="892" cy="132" r="1" fill="#34D399" opacity=".4"/><circle cx="991" cy="53" r="1" fill="#34D399" opacity=".4"/><circle cx="1139" cy="27" r="1" fill="#34D399" opacity=".4"/><circle cx="997" cy="203" r="1" fill="#34D399" opacity=".4"/><circle cx="960" cy="237" r="1" fill="#34D399" opacity=".4"/><circle cx="863" cy="148" r="2" fill="#34D399" opacity=".4"/><circle cx="908" cy="206" r="1" fill="#34D399" opacity=".4"/><circle cx="906" cy="117" r="2" fill="#34D399" opacity=".4"/><circle cx="891" cy="112" r="1" fill="#34D399" opacity=".4"/><circle cx="1124" cy="103" r="1" fill="#34D399" opacity=".4"/><circle cx="901" cy="163" r="2" fill="#34D399" opacity=".4"/>
+  <circle cx="966" cy="164" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1121" cy="182" r="1" fill="#A78BFA" opacity=".4"/><circle cx="972" cy="65" r="2" fill="#A78BFA" opacity=".4"/><circle cx="967" cy="48" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1022" cy="119" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1115" cy="171" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1101" cy="141" r="1" fill="#A78BFA" opacity=".4"/><circle cx="959" cy="28" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1136" cy="204" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1149" cy="173" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1114" cy="227" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1091" cy="101" r="1" fill="#A78BFA" opacity=".4"/><circle cx="941" cy="44" r="2" fill="#A78BFA" opacity=".4"/><circle cx="863" cy="26" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1004" cy="175" r="2" fill="#A78BFA" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#34D399" fill-opacity=".055" stroke="#34D399" stroke-width="3"/>
-<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#22D3EE" stroke-width="3.5"/>
-<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#22D3EE" stroke-width="3.5"/>
-<circle cx="990" cy="151" r="3" fill="#22D3EE"/>
+  <path d="M905 165 A35 35 0 0 1 944 120 A55 55 0 0 1 1040 110 A40 40 0 0 1 1070 170 Z" fill="#A78BFA" fill-opacity=".10" stroke="#60A5FA" stroke-width="3"/>
+<path d="M990 140 V185 M970 165 L990 185 L1010 165" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round"/>
 </g>
 
 <!-- Header -->
@@ -109,7 +107,7 @@ Attribute-Based Encryption transforms traditional access control by embedding po
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#34D399"> / </tspan>
+    <tspan fill="#A78BFA"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -121,13 +119,13 @@ Attribute-Based Encryption transforms traditional access control by embedding po
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#34D399">
-    CYBERSECURITY
+    fill="#A78BFA">
+    CLOUD COMPUTING
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Enforcing Access Control with</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Attribute-Based Encryption</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating State Drift with</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Reconciliation Loops</text>
 
   <!-- Divider -->
   <line x1="76" y1="298"
@@ -137,24 +135,25 @@ Attribute-Based Encryption transforms traditional access control by embedding po
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Attribute-Based Encryption transforms traditional access control by embedding policies directly</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">into ciphertexts rather than relying on centralized servers. Data is encrypted using a specific</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">set of attributes, and only users possessing matching private keys generated from their</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">credentials can decrypt it. This mechanism matters because it secures data end-to-end, maintaining</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">confidentiality even when stored on untrusted third-party cloud infrastructure. By decoupling</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">access rights from the storage layer, organizations prevent unauthorized access and data leaks,</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">ensuring that compromised servers cannot expose sensitive payloads without valid attribute</text>
-<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">credentials.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Reconciliation loops are a foundational architectural pattern that continuously compare the actual</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">state of a distributed system against its desired state, applying corrective actions to eliminate</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">discrepancies. This mechanism matters because network partitions, hardware failures, and manual</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">interventions inevitably cause systems to drift into unknown configurations. It works by running a</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">continuous control loop that reads the current resource topology, computes the mathematical delta</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">against the declarative target specification, and executes idempotently bounded reconciliation</text>
+<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">steps until convergence is achieved. A practical developer use case is managing complex cloud</text>
+<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">native infrastructure in Kubernetes controllers, where custom resources automatically self-heal</text>
+<text x="76" y="614" font-size="18" font-weight="400" fill="#CBD5E1">from partial node outages without human intervention.</text>
 
   <!-- Takeaway panel -->
-  <rect x="76" y="640"
+  <rect x="76" y="672"
     width="1048"
     height="175"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
-  <rect x="76" y="640"
+  <rect x="76" y="672"
     width="4"
     height="175"
     rx="2"
@@ -162,42 +161,42 @@ Attribute-Based Encryption transforms traditional access control by embedding po
     class="accent-line"/>
 
   <text x="101"
-    y="680"
+    y="712"
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#34D399">
+    fill="#A78BFA">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="727" font-size="17" font-weight="600" fill="#F8FAFC">Adopt Attribute-Based Encryption to secure distributed cloud data payloads, ensuring</text>
-<text x="101" y="755" font-size="17" font-weight="600" fill="#F8FAFC">granular access control and confidentiality without trusting intermediary storage</text>
-<text x="101" y="783" font-size="17" font-weight="600" fill="#F8FAFC">providers.</text>
+  <text x="101" y="759" font-size="17" font-weight="600" fill="#F8FAFC">Adopt declarative reconciliation loops instead of imperative scripts to ensure your</text>
+<text x="101" y="787" font-size="17" font-weight="600" fill="#F8FAFC">distributed systems automatically self-heal and converge toward a consistent state</text>
+<text x="101" y="815" font-size="17" font-weight="600" fill="#F8FAFC">despite intermittent network and hardware failures.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="857"
-    x2="1124" y2="857"
+  <line x1="76" y1="889"
+    x2="1124" y2="889"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="900"
+  <text x="76" y="932"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="900"
+  <text x="1124" y="932"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-11-30 19:00:07 · DHAKA
+    UPDATED 2026-12-01 11:34:03 · DHAKA
   </text>
 
-  <text x="76" y="927"
+  <text x="76" y="959"
     font-size="10"
     letter-spacing="1.2"
-    fill="#34D399">
+    fill="#A78BFA">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 
