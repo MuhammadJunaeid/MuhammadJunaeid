@@ -1,11 +1,11 @@
 {
-  "title": "Mitigating State Drift with Reconciliation Loops",
-  "category": "Cloud Computing",
-  "explanation": "Reconciliation loops are a foundational architectural pattern that continuously compare the actual state of a distributed system against its desired state, applying corrective actions to eliminate discrepancies. This mechanism matters because network partitions, hardware failures, and manual interventions inevitably cause systems to drift into unknown configurations. It works by running a continuous control loop that reads the current resource topology, computes the mathematical delta against the declarative target specification, and executes idempotently bounded reconciliation steps until convergence is achieved. A practical developer use case is managing complex cloud native infrastructure in Kubernetes controllers, where custom resources automatically self-heal from partial node outages without human intervention.",
-  "takeaway": "Adopt declarative reconciliation loops instead of imperative scripts to ensure your distributed systems automatically self-heal and converge toward a consistent state despite intermittent network and hardware failures.",
-  "published_at": "2026-12-01 11:34:03",
+  "title": "Mitigating Prompt Injection via Structural Output Enforcing",
+  "category": "Artificial Intelligence",
+  "explanation": "Defending large language models against indirect prompt injection requires separating untrusted external data from executable instructions. Structural output enforcing guarantees that a model response conforms strictly to a predetermined JSON schema or abstract syntax tree, rejecting free-form text generation that often bypasses conversational guardrails. By intercepting raw token generation and constraining logits to valid grammatical paths of a strict grammar, parsers neutralize embedded adversarial directives. For example, when processing untrusted web content or user-submitted emails, an application forces the model to emit output matching a rigid data schema, ensuring malicious text payloads remain inert data rather than executed instructions.",
+  "takeaway": "Constraining language model generation to strict grammatical schemas neutralizes prompt injection vectors by turning untrusted external input into inert data structures instead of executable instructions.",
+  "published_at": "2026-12-02 07:24:32",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261201113403",
+  "cache_token": "20261202072432",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
@@ -25,6 +25,7 @@
     "Mitigating Insecure Deserialization with Object Type Tagging",
     "Enforcing Architectural Boundaries with Dependency Directed Acyclicity",
     "Enforcing Access Control with Attribute-Based Encryption",
-    "Mitigating State Drift with Reconciliation Loops"
+    "Mitigating State Drift with Reconciliation Loops",
+    "Mitigating Prompt Injection via Structural Output Enforcing"
   ]
 }
