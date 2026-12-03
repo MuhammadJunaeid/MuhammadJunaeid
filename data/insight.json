@@ -1,11 +1,11 @@
 {
-  "title": "Mitigating Prompt Injection via Structural Output Enforcing",
-  "category": "Artificial Intelligence",
-  "explanation": "Defending large language models against indirect prompt injection requires separating untrusted external data from executable instructions. Structural output enforcing guarantees that a model response conforms strictly to a predetermined JSON schema or abstract syntax tree, rejecting free-form text generation that often bypasses conversational guardrails. By intercepting raw token generation and constraining logits to valid grammatical paths of a strict grammar, parsers neutralize embedded adversarial directives. For example, when processing untrusted web content or user-submitted emails, an application forces the model to emit output matching a rigid data schema, ensuring malicious text payloads remain inert data rather than executed instructions.",
-  "takeaway": "Constraining language model generation to strict grammatical schemas neutralizes prompt injection vectors by turning untrusted external input into inert data structures instead of executable instructions.",
-  "published_at": "2026-12-02 07:24:32",
+  "title": "Mitigating Byzantine Failures with Practical Byzantine Fault Tolerance",
+  "category": "Cybersecurity",
+  "explanation": "Practical Byzantine Fault Tolerance enables distributed networks to reach consensus even when arbitrary nodes fail or act maliciously. This mechanism matters because modern decentralized systems require absolute resilience against corrupted or compromised components without sacrificing finality. It works through structured multi-phase protocols involving pre-prepare, prepare, and commit stages where nodes validate message signatures and establish quorum thresholds. A prominent use case involves enterprise blockchain networks and consortium ledgers requiring deterministic transaction finality among distrusting organizational participants.",
+  "takeaway": "Implement Byzantine fault-tolerant consensus models to guarantee transaction finality and system integrity in decentralized architectures operating under untrusted network topologies.",
+  "published_at": "2026-12-03 07:42:04",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261202072432",
+  "cache_token": "20261203074204",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
@@ -26,6 +26,7 @@
     "Enforcing Architectural Boundaries with Dependency Directed Acyclicity",
     "Enforcing Access Control with Attribute-Based Encryption",
     "Mitigating State Drift with Reconciliation Loops",
-    "Mitigating Prompt Injection via Structural Output Enforcing"
+    "Mitigating Prompt Injection via Structural Output Enforcing",
+    "Mitigating Byzantine Failures with Practical Byzantine Fault Tolerance"
   ]
 }

@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="968"
-viewBox="0 0 1200 968"
+height="936"
+viewBox="0 0 1200 936"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Prompt Injection via Structural Output Enforcing</title>
+<title id="svg-title">Mitigating Byzantine Failures with Practical Byzantine Fault Tolerance</title>
 
 <desc id="svg-description">
-Defending large language models against indirect prompt injection requires separating untrusted external data from executable instructions. Structural output enforcing guarantees that a model response conforms strictly to a predetermined JSON schema or abstract syntax tree, rejecting free-form text generation that often bypasses conversational guardrails. By intercepting raw token generation and constraining logits to valid grammatical paths of a strict grammar, parsers neutralize embedded adversarial directives. For example, when processing untrusted web content or user-submitted emails, an application forces the model to emit output matching a rigid data schema, ensuring malicious text payloads remain inert data rather than executed instructions.
+Practical Byzantine Fault Tolerance enables distributed networks to reach consensus even when arbitrary nodes fail or act maliciously. This mechanism matters because modern decentralized systems require absolute resilience against corrupted or compromised components without sacrificing finality. It works through structured multi-phase protocols involving pre-prepare, prepare, and commit stages where nodes validate message signatures and establish quorum thresholds. A prominent use case involves enterprise blockchain networks and consortium ledgers requiring deterministic transaction finality among distrusting organizational participants.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#0B1020"/>
+    <stop offset="0%" stop-color="#17190C"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#22D3EE"/>
-    <stop offset="100%" stop-color="#818CF8"/>
+    <stop offset="0%" stop-color="#FBBF24"/>
+    <stop offset="100%" stop-color="#34D399"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#22D3EE" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#FBBF24" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -73,14 +73,14 @@ Defending large language models against indirect prompt injection requires separ
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="968"
+<rect width="1200" height="936"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="968"
+<rect width="1200" height="936"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="968"
+<rect x="0" y="0" width="7" height="936"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,34 +89,15 @@ Defending large language models against indirect prompt injection requires separ
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="1018" cy="176" r="2" fill="#22D3EE" opacity=".4"/><circle cx="1038" cy="248" r="2" fill="#22D3EE" opacity=".4"/><circle cx="1123" cy="195" r="1" fill="#22D3EE" opacity=".4"/><circle cx="908" cy="152" r="2" fill="#22D3EE" opacity=".4"/><circle cx="1051" cy="86" r="2" fill="#22D3EE" opacity=".4"/><circle cx="1139" cy="209" r="1" fill="#22D3EE" opacity=".4"/><circle cx="968" cy="111" r="2" fill="#22D3EE" opacity=".4"/><circle cx="1102" cy="31" r="2" fill="#22D3EE" opacity=".4"/><circle cx="1118" cy="25" r="1" fill="#22D3EE" opacity=".4"/><circle cx="964" cy="44" r="2" fill="#22D3EE" opacity=".4"/><circle cx="941" cy="45" r="2" fill="#22D3EE" opacity=".4"/><circle cx="867" cy="171" r="2" fill="#22D3EE" opacity=".4"/><circle cx="1027" cy="245" r="2" fill="#22D3EE" opacity=".4"/><circle cx="1080" cy="110" r="1" fill="#22D3EE" opacity=".4"/><circle cx="1026" cy="251" r="2" fill="#22D3EE" opacity=".4"/>
+  <circle cx="1095" cy="145" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1014" cy="81" r="2" fill="#FBBF24" opacity=".4"/><circle cx="954" cy="157" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1068" cy="169" r="1" fill="#FBBF24" opacity=".4"/><circle cx="985" cy="195" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1075" cy="66" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1071" cy="196" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1048" cy="255" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1007" cy="208" r="2" fill="#FBBF24" opacity=".4"/><circle cx="935" cy="102" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1081" cy="70" r="1" fill="#FBBF24" opacity=".4"/><circle cx="896" cy="195" r="1" fill="#FBBF24" opacity=".4"/><circle cx="959" cy="180" r="2" fill="#FBBF24" opacity=".4"/><circle cx="860" cy="143" r="1" fill="#FBBF24" opacity=".4"/><circle cx="969" cy="97" r="1" fill="#FBBF24" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <line x1="920" y1="90" x2="990" y2="65" stroke="#22D3EE" opacity=".4" stroke-width="2"/>
-<line x1="920" y1="90" x2="1060" y2="95" stroke="#22D3EE" opacity=".4" stroke-width="2"/>
-<line x1="920" y1="90" x2="930" y2="165" stroke="#22D3EE" opacity=".4" stroke-width="2"/>
-<line x1="920" y1="90" x2="1000" y2="145" stroke="#22D3EE" opacity=".4" stroke-width="2"/>
-<line x1="990" y1="65" x2="1060" y2="95" stroke="#22D3EE" opacity=".4" stroke-width="2"/>
-<line x1="990" y1="65" x2="930" y2="165" stroke="#22D3EE" opacity=".4" stroke-width="2"/>
-<line x1="990" y1="65" x2="1000" y2="145" stroke="#22D3EE" opacity=".4" stroke-width="2"/>
-<line x1="990" y1="65" x2="990" y2="220" stroke="#22D3EE" opacity=".4" stroke-width="2"/>
-<line x1="1060" y1="95" x2="1000" y2="145" stroke="#22D3EE" opacity=".4" stroke-width="2"/>
-<line x1="1060" y1="95" x2="1070" y2="175" stroke="#22D3EE" opacity=".4" stroke-width="2"/>
-<line x1="930" y1="165" x2="1000" y2="145" stroke="#22D3EE" opacity=".4" stroke-width="2"/>
-<line x1="930" y1="165" x2="1070" y2="175" stroke="#22D3EE" opacity=".4" stroke-width="2"/>
-<line x1="930" y1="165" x2="990" y2="220" stroke="#22D3EE" opacity=".4" stroke-width="2"/>
-<line x1="1000" y1="145" x2="1070" y2="175" stroke="#22D3EE" opacity=".4" stroke-width="2"/>
-<line x1="1000" y1="145" x2="990" y2="220" stroke="#22D3EE" opacity=".4" stroke-width="2"/>
-<line x1="1070" y1="175" x2="990" y2="220" stroke="#22D3EE" opacity=".4" stroke-width="2"/>
-<circle cx="920" cy="90" r="8" fill="#22D3EE"/>
-<circle cx="990" cy="65" r="8" fill="#818CF8"/>
-<circle cx="1060" cy="95" r="8" fill="#22D3EE"/>
-<circle cx="930" cy="165" r="8" fill="#818CF8"/>
-<circle cx="1000" cy="145" r="8" fill="#22D3EE"/>
-<circle cx="1070" cy="175" r="8" fill="#818CF8"/>
-<circle cx="990" cy="220" r="8" fill="#22D3EE"/>
+  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#FBBF24" fill-opacity=".055" stroke="#FBBF24" stroke-width="3"/>
+<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#34D399" stroke-width="3.5"/>
+<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#34D399" stroke-width="3.5"/>
+<circle cx="990" cy="151" r="3" fill="#34D399"/>
 </g>
 
 <!-- Header -->
@@ -128,7 +109,7 @@ Defending large language models against indirect prompt injection requires separ
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#22D3EE"> / </tspan>
+    <tspan fill="#FBBF24"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -140,13 +121,13 @@ Defending large language models against indirect prompt injection requires separ
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#22D3EE">
-    ARTIFICIAL INTELLIGENCE
+    fill="#FBBF24">
+    CYBERSECURITY
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Prompt Injection via</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Structural Output Enforcing</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Byzantine Failures with</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Practical Byzantine Fault Tolerance</text>
 
   <!-- Divider -->
   <line x1="76" y1="298"
@@ -156,24 +137,23 @@ Defending large language models against indirect prompt injection requires separ
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Defending large language models against indirect prompt injection requires separating untrusted</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">external data from executable instructions. Structural output enforcing guarantees that a model</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">response conforms strictly to a predetermined JSON schema or abstract syntax tree, rejecting</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">free-form text generation that often bypasses conversational guardrails. By intercepting raw token</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">generation and constraining logits to valid grammatical paths of a strict grammar, parsers</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">neutralize embedded adversarial directives. For example, when processing untrusted web content or</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">user-submitted emails, an application forces the model to emit output matching a rigid data</text>
-<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">schema, ensuring malicious text payloads remain inert data rather than executed instructions.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Practical Byzantine Fault Tolerance enables distributed networks to reach consensus even when</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">arbitrary nodes fail or act maliciously. This mechanism matters because modern decentralized</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">systems require absolute resilience against corrupted or compromised components without</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">sacrificing finality. It works through structured multi-phase protocols involving pre-prepare,</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">prepare, and commit stages where nodes validate message signatures and establish quorum</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">thresholds. A prominent use case involves enterprise blockchain networks and consortium ledgers</text>
+<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">requiring deterministic transaction finality among distrusting organizational participants.</text>
 
   <!-- Takeaway panel -->
-  <rect x="76" y="640"
+  <rect x="76" y="608"
     width="1048"
     height="175"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
-  <rect x="76" y="640"
+  <rect x="76" y="608"
     width="4"
     height="175"
     rx="2"
@@ -181,42 +161,42 @@ Defending large language models against indirect prompt injection requires separ
     class="accent-line"/>
 
   <text x="101"
-    y="680"
+    y="648"
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#22D3EE">
+    fill="#FBBF24">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="727" font-size="17" font-weight="600" fill="#F8FAFC">Constraining language model generation to strict grammatical schemas neutralizes prompt</text>
-<text x="101" y="755" font-size="17" font-weight="600" fill="#F8FAFC">injection vectors by turning untrusted external input into inert data structures instead</text>
-<text x="101" y="783" font-size="17" font-weight="600" fill="#F8FAFC">of executable instructions.</text>
+  <text x="101" y="695" font-size="17" font-weight="600" fill="#F8FAFC">Implement Byzantine fault-tolerant consensus models to guarantee transaction finality</text>
+<text x="101" y="723" font-size="17" font-weight="600" fill="#F8FAFC">and system integrity in decentralized architectures operating under untrusted network</text>
+<text x="101" y="751" font-size="17" font-weight="600" fill="#F8FAFC">topologies.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="857"
-    x2="1124" y2="857"
+  <line x1="76" y1="825"
+    x2="1124" y2="825"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="900"
+  <text x="76" y="868"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="900"
+  <text x="1124" y="868"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-02 07:24:32 · DHAKA
+    UPDATED 2026-12-03 07:42:04 · DHAKA
   </text>
 
-  <text x="76" y="927"
+  <text x="76" y="895"
     font-size="10"
     letter-spacing="1.2"
-    fill="#22D3EE">
+    fill="#FBBF24">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 
