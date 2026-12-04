@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating Cache Poisoning with Cryptographic Request Smuggling Prevention",
+  "title": "Mitigating Memory Corruption with CheriCaps Capabilities",
   "category": "Cybersecurity",
-  "explanation": "Web cache poisoning occurs when discrepancies in how front-end reverse proxies and back-end origin servers parse HTTP headers allow attackers to inject malicious responses into shared caches. This matters because it enables mass redirection or cross-site scripting attacks against legitimate users without modifying client-side code. It works by exploiting ambiguities in Transfer-Encoding and Content-Length headers, known as HTTP request smuggling. By enforcing strict RFC compliance and adopting cryptographic request normalization at the edge proxy layer, intermediaries reject malformed pipelines before they reach origin servers. A practical use case involves securing multi-tenant cloud application delivery networks against high-impact client-side cache manipulation.",
-  "takeaway": "Enforcing rigorous HTTP header normalization at network boundaries neutralizes parsing ambiguities, effectively preventing attackers from injecting malicious payloads into downstream web caches.",
-  "published_at": "2026-12-04 20:24:45",
+  "explanation": "Capability-based hardware architectures, such as CHERI, fundamentally enhance system security by replacing traditional integer memory pointers with cryptographic capabilities. These capabilities bundle a memory address with explicit bounds, permissions, and validity tags stored in metadata. This mechanism matters because it halts spatial and temporal memory safety violations at the hardware level, neutralizing entire classes of buffer overflow and use-after-free vulnerabilities without relying on probabilistic mitigations like address space layout randomization. The processor validates bounds checks and permission attributes on every single memory access instruction in hardware. A real-world use case involves hardening mission-critical embedded systems and operating system kernels against remote code execution exploits.",
+  "takeaway": "Adopting capability-based hardware extensions shifts memory safety enforcement from error-prone software layers directly into the processor, providing deterministic protection against low-level exploitation.",
+  "published_at": "2026-12-05 04:21:21",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261204202445",
+  "cache_token": "20261205042121",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Zero-Copy Deserialization with FlatBuffers",
     "Mitigating Side-Channel Attacks with Constant-Time Cryptography",
     "Deterministic Simulation Testing in Distributed Systems",
     "Enforcing State Immutability with Software Transactional Memory",
@@ -29,6 +28,7 @@
     "Mitigating Prompt Injection via Structural Output Enforcing",
     "Mitigating Byzantine Failures with Practical Byzantine Fault Tolerance",
     "Enforcing Protocol Invariants with Linear Types",
-    "Mitigating Cache Poisoning with Cryptographic Request Smuggling Prevention"
+    "Mitigating Cache Poisoning with Cryptographic Request Smuggling Prevention",
+    "Mitigating Memory Corruption with CheriCaps Capabilities"
   ]
 }
