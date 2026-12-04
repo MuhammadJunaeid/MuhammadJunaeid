@@ -1,11 +1,11 @@
 {
-  "title": "Enforcing Protocol Invariants with Linear Types",
+  "title": "Mitigating Cache Poisoning with Cryptographic Request Smuggling Prevention",
   "category": "Cybersecurity",
-  "explanation": "Linear types guarantee that a resource is used exactly once, preventing critical lifecycle bugs at compile time. This matters because traditional state management relies on runtime checks, which fail under unexpected execution paths. It works by enforcing restrictions in the type system where variables cannot be implicitly dropped or duplicated, forcing developers to explicitly consume or transfer ownership of every state instance. A practical real-world use case involves network socket programming, where a linear type system ensures a socket is explicitly closed or transitioned, preventing resource leaks and protocol state confusion attacks.",
-  "takeaway": "Leveraging linear types at compile time eliminates entire classes of protocol state vulnerabilities and resource leaks without incurring runtime performance overhead.",
-  "published_at": "2026-12-04 09:57:08",
+  "explanation": "Web cache poisoning occurs when discrepancies in how front-end reverse proxies and back-end origin servers parse HTTP headers allow attackers to inject malicious responses into shared caches. This matters because it enables mass redirection or cross-site scripting attacks against legitimate users without modifying client-side code. It works by exploiting ambiguities in Transfer-Encoding and Content-Length headers, known as HTTP request smuggling. By enforcing strict RFC compliance and adopting cryptographic request normalization at the edge proxy layer, intermediaries reject malformed pipelines before they reach origin servers. A practical use case involves securing multi-tenant cloud application delivery networks against high-impact client-side cache manipulation.",
+  "takeaway": "Enforcing rigorous HTTP header normalization at network boundaries neutralizes parsing ambiguities, effectively preventing attackers from injecting malicious payloads into downstream web caches.",
+  "published_at": "2026-12-04 20:24:45",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261204095708",
+  "cache_token": "20261204202445",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
@@ -28,6 +28,7 @@
     "Mitigating State Drift with Reconciliation Loops",
     "Mitigating Prompt Injection via Structural Output Enforcing",
     "Mitigating Byzantine Failures with Practical Byzantine Fault Tolerance",
-    "Enforcing Protocol Invariants with Linear Types"
+    "Enforcing Protocol Invariants with Linear Types",
+    "Mitigating Cache Poisoning with Cryptographic Request Smuggling Prevention"
   ]
 }

@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="908"
-viewBox="0 0 1200 908"
+height="1049"
+viewBox="0 0 1200 1049"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Enforcing Protocol Invariants with Linear Types</title>
+<title id="svg-title">Mitigating Cache Poisoning with Cryptographic Request Smuggling Prevention</title>
 
 <desc id="svg-description">
-Linear types guarantee that a resource is used exactly once, preventing critical lifecycle bugs at compile time. This matters because traditional state management relies on runtime checks, which fail under unexpected execution paths. It works by enforcing restrictions in the type system where variables cannot be implicitly dropped or duplicated, forcing developers to explicitly consume or transfer ownership of every state instance. A practical real-world use case involves network socket programming, where a linear type system ensures a socket is explicitly closed or transitioned, preventing resource leaks and protocol state confusion attacks.
+Web cache poisoning occurs when discrepancies in how front-end reverse proxies and back-end origin servers parse HTTP headers allow attackers to inject malicious responses into shared caches. This matters because it enables mass redirection or cross-site scripting attacks against legitimate users without modifying client-side code. It works by exploiting ambiguities in Transfer-Encoding and Content-Length headers, known as HTTP request smuggling. By enforcing strict RFC compliance and adopting cryptographic request normalization at the edge proxy layer, intermediaries reject malformed pipelines before they reach origin servers. A practical use case involves securing multi-tenant cloud application delivery networks against high-impact client-side cache manipulation.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#17190C"/>
+    <stop offset="0%" stop-color="#071A1A"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#FBBF24"/>
-    <stop offset="100%" stop-color="#34D399"/>
+    <stop offset="0%" stop-color="#2DD4BF"/>
+    <stop offset="100%" stop-color="#60A5FA"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#FBBF24" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#2DD4BF" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -73,14 +73,14 @@ Linear types guarantee that a resource is used exactly once, preventing critical
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="908"
+<rect width="1200" height="1049"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="908"
+<rect width="1200" height="1049"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="908"
+<rect x="0" y="0" width="7" height="1049"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,15 +89,15 @@ Linear types guarantee that a resource is used exactly once, preventing critical
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="995" cy="197" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1060" cy="248" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1058" cy="217" r="2" fill="#FBBF24" opacity=".4"/><circle cx="884" cy="60" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1122" cy="230" r="2" fill="#FBBF24" opacity=".4"/><circle cx="986" cy="148" r="2" fill="#FBBF24" opacity=".4"/><circle cx="914" cy="146" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1132" cy="102" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1002" cy="230" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1134" cy="168" r="1" fill="#FBBF24" opacity=".4"/><circle cx="923" cy="182" r="2" fill="#FBBF24" opacity=".4"/><circle cx="866" cy="159" r="2" fill="#FBBF24" opacity=".4"/><circle cx="955" cy="116" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1069" cy="185" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1013" cy="59" r="1" fill="#FBBF24" opacity=".4"/>
+  <circle cx="1128" cy="141" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1134" cy="238" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1038" cy="215" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1139" cy="130" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1103" cy="43" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1132" cy="249" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="959" cy="81" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1132" cy="79" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="932" cy="42" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="866" cy="237" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1024" cy="160" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1106" cy="183" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="885" cy="239" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="994" cy="169" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1135" cy="82" r="2" fill="#2DD4BF" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#FBBF24" fill-opacity=".055" stroke="#FBBF24" stroke-width="3"/>
-<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#34D399" stroke-width="3.5"/>
-<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#34D399" stroke-width="3.5"/>
-<circle cx="990" cy="151" r="3" fill="#34D399"/>
+  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#2DD4BF" fill-opacity=".055" stroke="#2DD4BF" stroke-width="3"/>
+<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#60A5FA" stroke-width="3.5"/>
+<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#60A5FA" stroke-width="3.5"/>
+<circle cx="990" cy="151" r="3" fill="#60A5FA"/>
 </g>
 
 <!-- Header -->
@@ -109,7 +109,7 @@ Linear types guarantee that a resource is used exactly once, preventing critical
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#FBBF24"> / </tspan>
+    <tspan fill="#2DD4BF"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -121,81 +121,85 @@ Linear types guarantee that a resource is used exactly once, preventing critical
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#FBBF24">
+    fill="#2DD4BF">
     CYBERSECURITY
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Enforcing Protocol Invariants with</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Linear Types</text>
+  <text x="76" y="204" font-size="34" font-weight="700" fill="#F8FAFC">Mitigating Cache Poisoning with</text>
+<text x="76" y="253" font-size="34" font-weight="700" fill="#F8FAFC">Cryptographic Request Smuggling</text>
+<text x="76" y="302" font-size="34" font-weight="700" fill="#F8FAFC">Prevention</text>
 
   <!-- Divider -->
-  <line x1="76" y1="298"
-    x2="1124" y2="298"
+  <line x1="76" y1="347"
+    x2="1124" y2="347"
     stroke="#64748B"
     stroke-width="1"
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Linear types guarantee that a resource is used exactly once, preventing critical lifecycle bugs at</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">compile time. This matters because traditional state management relies on runtime checks, which</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">fail under unexpected execution paths. It works by enforcing restrictions in the type system where</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">variables cannot be implicitly dropped or duplicated, forcing developers to explicitly consume or</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">transfer ownership of every state instance. A practical real-world use case involves network</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">socket programming, where a linear type system ensures a socket is explicitly closed or</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">transitioned, preventing resource leaks and protocol state confusion attacks.</text>
+  <text x="76" y="407" font-size="18" font-weight="400" fill="#CBD5E1">Web cache poisoning occurs when discrepancies in how front-end reverse proxies and back-end origin</text>
+<text x="76" y="439" font-size="18" font-weight="400" fill="#CBD5E1">servers parse HTTP headers allow attackers to inject malicious responses into shared caches. This</text>
+<text x="76" y="471" font-size="18" font-weight="400" fill="#CBD5E1">matters because it enables mass redirection or cross-site scripting attacks against legitimate</text>
+<text x="76" y="503" font-size="18" font-weight="400" fill="#CBD5E1">users without modifying client-side code. It works by exploiting ambiguities in Transfer-Encoding</text>
+<text x="76" y="535" font-size="18" font-weight="400" fill="#CBD5E1">and Content-Length headers, known as HTTP request smuggling. By enforcing strict RFC compliance</text>
+<text x="76" y="567" font-size="18" font-weight="400" fill="#CBD5E1">and adopting cryptographic request normalization at the edge proxy layer, intermediaries reject</text>
+<text x="76" y="599" font-size="18" font-weight="400" fill="#CBD5E1">malformed pipelines before they reach origin servers. A practical use case involves securing</text>
+<text x="76" y="631" font-size="18" font-weight="400" fill="#CBD5E1">multi-tenant cloud application delivery networks against high-impact client-side cache</text>
+<text x="76" y="663" font-size="18" font-weight="400" fill="#CBD5E1">manipulation.</text>
 
   <!-- Takeaway panel -->
-  <rect x="76" y="608"
+  <rect x="76" y="721"
     width="1048"
-    height="147"
+    height="175"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
-  <rect x="76" y="608"
+  <rect x="76" y="721"
     width="4"
-    height="147"
+    height="175"
     rx="2"
     fill="url(#accent)"
     class="accent-line"/>
 
   <text x="101"
-    y="648"
+    y="761"
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#FBBF24">
+    fill="#2DD4BF">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="695" font-size="17" font-weight="600" fill="#F8FAFC">Leveraging linear types at compile time eliminates entire classes of protocol state</text>
-<text x="101" y="723" font-size="17" font-weight="600" fill="#F8FAFC">vulnerabilities and resource leaks without incurring runtime performance overhead.</text>
+  <text x="101" y="808" font-size="17" font-weight="600" fill="#F8FAFC">Enforcing rigorous HTTP header normalization at network boundaries neutralizes parsing</text>
+<text x="101" y="836" font-size="17" font-weight="600" fill="#F8FAFC">ambiguities, effectively preventing attackers from injecting malicious payloads into</text>
+<text x="101" y="864" font-size="17" font-weight="600" fill="#F8FAFC">downstream web caches.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="797"
-    x2="1124" y2="797"
+  <line x1="76" y1="938"
+    x2="1124" y2="938"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="840"
+  <text x="76" y="981"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="840"
+  <text x="1124" y="981"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-04 09:57:08 · DHAKA
+    UPDATED 2026-12-04 20:24:45 · DHAKA
   </text>
 
-  <text x="76" y="867"
+  <text x="76" y="1008"
     font-size="10"
     letter-spacing="1.2"
-    fill="#FBBF24">
+    fill="#2DD4BF">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 
