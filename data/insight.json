@@ -1,11 +1,11 @@
 {
-  "title": "Mitigating Byzantine Failures with Practical Byzantine Fault Tolerance",
+  "title": "Enforcing Protocol Invariants with Linear Types",
   "category": "Cybersecurity",
-  "explanation": "Practical Byzantine Fault Tolerance enables distributed networks to reach consensus even when arbitrary nodes fail or act maliciously. This mechanism matters because modern decentralized systems require absolute resilience against corrupted or compromised components without sacrificing finality. It works through structured multi-phase protocols involving pre-prepare, prepare, and commit stages where nodes validate message signatures and establish quorum thresholds. A prominent use case involves enterprise blockchain networks and consortium ledgers requiring deterministic transaction finality among distrusting organizational participants.",
-  "takeaway": "Implement Byzantine fault-tolerant consensus models to guarantee transaction finality and system integrity in decentralized architectures operating under untrusted network topologies.",
-  "published_at": "2026-12-03 07:42:04",
+  "explanation": "Linear types guarantee that a resource is used exactly once, preventing critical lifecycle bugs at compile time. This matters because traditional state management relies on runtime checks, which fail under unexpected execution paths. It works by enforcing restrictions in the type system where variables cannot be implicitly dropped or duplicated, forcing developers to explicitly consume or transfer ownership of every state instance. A practical real-world use case involves network socket programming, where a linear type system ensures a socket is explicitly closed or transitioned, preventing resource leaks and protocol state confusion attacks.",
+  "takeaway": "Leveraging linear types at compile time eliminates entire classes of protocol state vulnerabilities and resource leaks without incurring runtime performance overhead.",
+  "published_at": "2026-12-04 09:57:08",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261203074204",
+  "cache_token": "20261204095708",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
@@ -27,6 +27,7 @@
     "Enforcing Access Control with Attribute-Based Encryption",
     "Mitigating State Drift with Reconciliation Loops",
     "Mitigating Prompt Injection via Structural Output Enforcing",
-    "Mitigating Byzantine Failures with Practical Byzantine Fault Tolerance"
+    "Mitigating Byzantine Failures with Practical Byzantine Fault Tolerance",
+    "Enforcing Protocol Invariants with Linear Types"
   ]
 }

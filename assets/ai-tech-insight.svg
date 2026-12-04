@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="936"
-viewBox="0 0 1200 936"
+height="908"
+viewBox="0 0 1200 908"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Byzantine Failures with Practical Byzantine Fault Tolerance</title>
+<title id="svg-title">Enforcing Protocol Invariants with Linear Types</title>
 
 <desc id="svg-description">
-Practical Byzantine Fault Tolerance enables distributed networks to reach consensus even when arbitrary nodes fail or act maliciously. This mechanism matters because modern decentralized systems require absolute resilience against corrupted or compromised components without sacrificing finality. It works through structured multi-phase protocols involving pre-prepare, prepare, and commit stages where nodes validate message signatures and establish quorum thresholds. A prominent use case involves enterprise blockchain networks and consortium ledgers requiring deterministic transaction finality among distrusting organizational participants.
+Linear types guarantee that a resource is used exactly once, preventing critical lifecycle bugs at compile time. This matters because traditional state management relies on runtime checks, which fail under unexpected execution paths. It works by enforcing restrictions in the type system where variables cannot be implicitly dropped or duplicated, forcing developers to explicitly consume or transfer ownership of every state instance. A practical real-world use case involves network socket programming, where a linear type system ensures a socket is explicitly closed or transitioned, preventing resource leaks and protocol state confusion attacks.
 </desc>
 
 <defs>
@@ -73,14 +73,14 @@ Practical Byzantine Fault Tolerance enables distributed networks to reach consen
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="936"
+<rect width="1200" height="908"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="936"
+<rect width="1200" height="908"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="936"
+<rect x="0" y="0" width="7" height="908"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,7 +89,7 @@ Practical Byzantine Fault Tolerance enables distributed networks to reach consen
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="1095" cy="145" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1014" cy="81" r="2" fill="#FBBF24" opacity=".4"/><circle cx="954" cy="157" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1068" cy="169" r="1" fill="#FBBF24" opacity=".4"/><circle cx="985" cy="195" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1075" cy="66" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1071" cy="196" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1048" cy="255" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1007" cy="208" r="2" fill="#FBBF24" opacity=".4"/><circle cx="935" cy="102" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1081" cy="70" r="1" fill="#FBBF24" opacity=".4"/><circle cx="896" cy="195" r="1" fill="#FBBF24" opacity=".4"/><circle cx="959" cy="180" r="2" fill="#FBBF24" opacity=".4"/><circle cx="860" cy="143" r="1" fill="#FBBF24" opacity=".4"/><circle cx="969" cy="97" r="1" fill="#FBBF24" opacity=".4"/>
+  <circle cx="995" cy="197" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1060" cy="248" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1058" cy="217" r="2" fill="#FBBF24" opacity=".4"/><circle cx="884" cy="60" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1122" cy="230" r="2" fill="#FBBF24" opacity=".4"/><circle cx="986" cy="148" r="2" fill="#FBBF24" opacity=".4"/><circle cx="914" cy="146" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1132" cy="102" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1002" cy="230" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1134" cy="168" r="1" fill="#FBBF24" opacity=".4"/><circle cx="923" cy="182" r="2" fill="#FBBF24" opacity=".4"/><circle cx="866" cy="159" r="2" fill="#FBBF24" opacity=".4"/><circle cx="955" cy="116" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1069" cy="185" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1013" cy="59" r="1" fill="#FBBF24" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
@@ -126,8 +126,8 @@ Practical Byzantine Fault Tolerance enables distributed networks to reach consen
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Byzantine Failures with</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Practical Byzantine Fault Tolerance</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Enforcing Protocol Invariants with</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Linear Types</text>
 
   <!-- Divider -->
   <line x1="76" y1="298"
@@ -137,25 +137,25 @@ Practical Byzantine Fault Tolerance enables distributed networks to reach consen
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Practical Byzantine Fault Tolerance enables distributed networks to reach consensus even when</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">arbitrary nodes fail or act maliciously. This mechanism matters because modern decentralized</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">systems require absolute resilience against corrupted or compromised components without</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">sacrificing finality. It works through structured multi-phase protocols involving pre-prepare,</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">prepare, and commit stages where nodes validate message signatures and establish quorum</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">thresholds. A prominent use case involves enterprise blockchain networks and consortium ledgers</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">requiring deterministic transaction finality among distrusting organizational participants.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Linear types guarantee that a resource is used exactly once, preventing critical lifecycle bugs at</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">compile time. This matters because traditional state management relies on runtime checks, which</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">fail under unexpected execution paths. It works by enforcing restrictions in the type system where</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">variables cannot be implicitly dropped or duplicated, forcing developers to explicitly consume or</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">transfer ownership of every state instance. A practical real-world use case involves network</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">socket programming, where a linear type system ensures a socket is explicitly closed or</text>
+<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">transitioned, preventing resource leaks and protocol state confusion attacks.</text>
 
   <!-- Takeaway panel -->
   <rect x="76" y="608"
     width="1048"
-    height="175"
+    height="147"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
   <rect x="76" y="608"
     width="4"
-    height="175"
+    height="147"
     rx="2"
     fill="url(#accent)"
     class="accent-line"/>
@@ -169,31 +169,30 @@ Practical Byzantine Fault Tolerance enables distributed networks to reach consen
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="695" font-size="17" font-weight="600" fill="#F8FAFC">Implement Byzantine fault-tolerant consensus models to guarantee transaction finality</text>
-<text x="101" y="723" font-size="17" font-weight="600" fill="#F8FAFC">and system integrity in decentralized architectures operating under untrusted network</text>
-<text x="101" y="751" font-size="17" font-weight="600" fill="#F8FAFC">topologies.</text>
+  <text x="101" y="695" font-size="17" font-weight="600" fill="#F8FAFC">Leveraging linear types at compile time eliminates entire classes of protocol state</text>
+<text x="101" y="723" font-size="17" font-weight="600" fill="#F8FAFC">vulnerabilities and resource leaks without incurring runtime performance overhead.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="825"
-    x2="1124" y2="825"
+  <line x1="76" y1="797"
+    x2="1124" y2="797"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="868"
+  <text x="76" y="840"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="868"
+  <text x="1124" y="840"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-03 07:42:04 · DHAKA
+    UPDATED 2026-12-04 09:57:08 · DHAKA
   </text>
 
-  <text x="76" y="895"
+  <text x="76" y="867"
     font-size="10"
     letter-spacing="1.2"
     fill="#FBBF24">
