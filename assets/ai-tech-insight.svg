@@ -6,26 +6,26 @@ preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Floating-Point Nondeterminism with Stochastic Rounding</title>
+<title id="svg-title">Mitigating Timing Attacks with Constant-Time Cryptographic Execution</title>
 
 <desc id="svg-description">
-Floating-point arithmetic is inherently non-associative due to rounding errors, causing divergent execution paths in distributed simulations or neural network training across disparate hardware architectures. Stochastic rounding addresses this by probabilistic rounding up or down, weighted by the distance to the nearest representable values. This preserves expected values across operations and prevents accumulation bias. Developers implement stochastic rounding in high-performance scientific computing and machine learning quantization pipelines to ensure numerical stability and reproducible outcomes across heterogeneous CPU and GPU targets without sacrificing throughput.
+Timing attacks exploit microarchitectural side channels where the execution duration of cryptographic operations varies based on secret data, such as private keys. This vulnerability matters because attackers can statistically reconstruct secrets by measuring minute response time discrepancies over network endpoints or shared hardware. Constant-time execution mitigates this by structuring algorithms to process sensitive branches and memory accesses uniformly, eliminating data-dependent execution paths. Developers implement this practice using hardware-agnostic bitwise operations and compiler intrinsics that avoid conditional branching or lookups into caches based on secret values.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#091625"/>
+    <stop offset="0%" stop-color="#17190C"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#60A5FA"/>
+    <stop offset="0%" stop-color="#FBBF24"/>
     <stop offset="100%" stop-color="#34D399"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#60A5FA" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#FBBF24" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -89,16 +89,15 @@ Floating-point arithmetic is inherently non-associative due to rounding errors, 
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="946" cy="49" r="1" fill="#60A5FA" opacity=".4"/><circle cx="943" cy="141" r="2" fill="#60A5FA" opacity=".4"/><circle cx="950" cy="154" r="2" fill="#60A5FA" opacity=".4"/><circle cx="948" cy="231" r="1" fill="#60A5FA" opacity=".4"/><circle cx="954" cy="206" r="2" fill="#60A5FA" opacity=".4"/><circle cx="947" cy="240" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1105" cy="197" r="2" fill="#60A5FA" opacity=".4"/><circle cx="988" cy="251" r="1" fill="#60A5FA" opacity=".4"/><circle cx="903" cy="223" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1080" cy="78" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1064" cy="83" r="1" fill="#60A5FA" opacity=".4"/><circle cx="929" cy="92" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1035" cy="30" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1094" cy="232" r="2" fill="#60A5FA" opacity=".4"/><circle cx="942" cy="248" r="2" fill="#60A5FA" opacity=".4"/>
+  <circle cx="985" cy="160" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1067" cy="55" r="2" fill="#FBBF24" opacity=".4"/><circle cx="986" cy="56" r="1" fill="#FBBF24" opacity=".4"/><circle cx="882" cy="201" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1069" cy="173" r="2" fill="#FBBF24" opacity=".4"/><circle cx="868" cy="68" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1133" cy="143" r="1" fill="#FBBF24" opacity=".4"/><circle cx="863" cy="150" r="2" fill="#FBBF24" opacity=".4"/><circle cx="883" cy="116" r="1" fill="#FBBF24" opacity=".4"/><circle cx="857" cy="193" r="1" fill="#FBBF24" opacity=".4"/><circle cx="910" cy="112" r="1" fill="#FBBF24" opacity=".4"/><circle cx="863" cy="179" r="1" fill="#FBBF24" opacity=".4"/><circle cx="856" cy="185" r="2" fill="#FBBF24" opacity=".4"/><circle cx="920" cy="35" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1047" cy="53" r="1" fill="#FBBF24" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <rect x="900" y="75" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#60A5FA" stroke-width="2"/>
-<rect x="1000" y="75" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#34D399" stroke-width="2"/>
-<rect x="900" y="170" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#60A5FA" stroke-width="2"/>
-<rect x="1000" y="170" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#34D399" stroke-width="2"/>
-<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#60A5FA" stroke-width="2" fill="none"/>
+  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#FBBF24" fill-opacity=".055" stroke="#FBBF24" stroke-width="3"/>
+<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#34D399" stroke-width="3.5"/>
+<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#34D399" stroke-width="3.5"/>
+<circle cx="990" cy="151" r="3" fill="#34D399"/>
 </g>
 
 <!-- Header -->
@@ -110,7 +109,7 @@ Floating-point arithmetic is inherently non-associative due to rounding errors, 
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#60A5FA"> / </tspan>
+    <tspan fill="#FBBF24"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -122,14 +121,14 @@ Floating-point arithmetic is inherently non-associative due to rounding errors, 
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#60A5FA">
-    SOFTWARE ENGINEERING
+    fill="#FBBF24">
+    CYBERSECURITY
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="34" font-weight="700" fill="#F8FAFC">Mitigating Floating-Point</text>
-<text x="76" y="253" font-size="34" font-weight="700" fill="#F8FAFC">Nondeterminism with Stochastic</text>
-<text x="76" y="302" font-size="34" font-weight="700" fill="#F8FAFC">Rounding</text>
+  <text x="76" y="204" font-size="34" font-weight="700" fill="#F8FAFC">Mitigating Timing Attacks with</text>
+<text x="76" y="253" font-size="34" font-weight="700" fill="#F8FAFC">Constant-Time Cryptographic</text>
+<text x="76" y="302" font-size="34" font-weight="700" fill="#F8FAFC">Execution</text>
 
   <!-- Divider -->
   <line x1="76" y1="347"
@@ -139,14 +138,14 @@ Floating-point arithmetic is inherently non-associative due to rounding errors, 
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="407" font-size="18" font-weight="400" fill="#CBD5E1">Floating-point arithmetic is inherently non-associative due to rounding errors, causing divergent</text>
-<text x="76" y="439" font-size="18" font-weight="400" fill="#CBD5E1">execution paths in distributed simulations or neural network training across disparate hardware</text>
-<text x="76" y="471" font-size="18" font-weight="400" fill="#CBD5E1">architectures. Stochastic rounding addresses this by probabilistic rounding up or down, weighted</text>
-<text x="76" y="503" font-size="18" font-weight="400" fill="#CBD5E1">by the distance to the nearest representable values. This preserves expected values across</text>
-<text x="76" y="535" font-size="18" font-weight="400" fill="#CBD5E1">operations and prevents accumulation bias. Developers implement stochastic rounding in</text>
-<text x="76" y="567" font-size="18" font-weight="400" fill="#CBD5E1">high-performance scientific computing and machine learning quantization pipelines to ensure</text>
-<text x="76" y="599" font-size="18" font-weight="400" fill="#CBD5E1">numerical stability and reproducible outcomes across heterogeneous CPU and GPU targets without</text>
-<text x="76" y="631" font-size="18" font-weight="400" fill="#CBD5E1">sacrificing throughput.</text>
+  <text x="76" y="407" font-size="18" font-weight="400" fill="#CBD5E1">Timing attacks exploit microarchitectural side channels where the execution duration of</text>
+<text x="76" y="439" font-size="18" font-weight="400" fill="#CBD5E1">cryptographic operations varies based on secret data, such as private keys. This vulnerability</text>
+<text x="76" y="471" font-size="18" font-weight="400" fill="#CBD5E1">matters because attackers can statistically reconstruct secrets by measuring minute response time</text>
+<text x="76" y="503" font-size="18" font-weight="400" fill="#CBD5E1">discrepancies over network endpoints or shared hardware. Constant-time execution mitigates this by</text>
+<text x="76" y="535" font-size="18" font-weight="400" fill="#CBD5E1">structuring algorithms to process sensitive branches and memory accesses uniformly, eliminating</text>
+<text x="76" y="567" font-size="18" font-weight="400" fill="#CBD5E1">data-dependent execution paths. Developers implement this practice using hardware-agnostic bitwise</text>
+<text x="76" y="599" font-size="18" font-weight="400" fill="#CBD5E1">operations and compiler intrinsics that avoid conditional branching or lookups into caches based</text>
+<text x="76" y="631" font-size="18" font-weight="400" fill="#CBD5E1">on secret values.</text>
 
   <!-- Takeaway panel -->
   <rect x="76" y="689"
@@ -168,13 +167,13 @@ Floating-point arithmetic is inherently non-associative due to rounding errors, 
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#60A5FA">
+    fill="#FBBF24">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="776" font-size="17" font-weight="600" fill="#F8FAFC">Adopt stochastic rounding in distributed numerical pipelines to eliminate</text>
-<text x="101" y="804" font-size="17" font-weight="600" fill="#F8FAFC">hardware-dependent drift, guaranteeing consistent calculation results and reproducible</text>
-<text x="101" y="832" font-size="17" font-weight="600" fill="#F8FAFC">state synchronization across diverse execution environments.</text>
+  <text x="101" y="776" font-size="17" font-weight="600" fill="#F8FAFC">Always replace conditional logic dependent on secrets with constant-time bitwise</text>
+<text x="101" y="804" font-size="17" font-weight="600" fill="#F8FAFC">operations to protect cryptographic implementations from side-channel telemetry</text>
+<text x="101" y="832" font-size="17" font-weight="600" fill="#F8FAFC">analysis.</text>
 
   <!-- Footer -->
   <line x1="76" y1="906"
@@ -193,13 +192,13 @@ Floating-point arithmetic is inherently non-associative due to rounding errors, 
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-05 12:20:12 · DHAKA
+    UPDATED 2026-12-05 23:46:47 · DHAKA
   </text>
 
   <text x="76" y="976"
     font-size="10"
     letter-spacing="1.2"
-    fill="#60A5FA">
+    fill="#FBBF24">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 

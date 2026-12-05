@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating Floating-Point Nondeterminism with Stochastic Rounding",
-  "category": "Software Engineering",
-  "explanation": "Floating-point arithmetic is inherently non-associative due to rounding errors, causing divergent execution paths in distributed simulations or neural network training across disparate hardware architectures. Stochastic rounding addresses this by probabilistic rounding up or down, weighted by the distance to the nearest representable values. This preserves expected values across operations and prevents accumulation bias. Developers implement stochastic rounding in high-performance scientific computing and machine learning quantization pipelines to ensure numerical stability and reproducible outcomes across heterogeneous CPU and GPU targets without sacrificing throughput.",
-  "takeaway": "Adopt stochastic rounding in distributed numerical pipelines to eliminate hardware-dependent drift, guaranteeing consistent calculation results and reproducible state synchronization across diverse execution environments.",
-  "published_at": "2026-12-05 12:20:12",
+  "title": "Mitigating Timing Attacks with Constant-Time Cryptographic Execution",
+  "category": "Cybersecurity",
+  "explanation": "Timing attacks exploit microarchitectural side channels where the execution duration of cryptographic operations varies based on secret data, such as private keys. This vulnerability matters because attackers can statistically reconstruct secrets by measuring minute response time discrepancies over network endpoints or shared hardware. Constant-time execution mitigates this by structuring algorithms to process sensitive branches and memory accesses uniformly, eliminating data-dependent execution paths. Developers implement this practice using hardware-agnostic bitwise operations and compiler intrinsics that avoid conditional branching or lookups into caches based on secret values.",
+  "takeaway": "Always replace conditional logic dependent on secrets with constant-time bitwise operations to protect cryptographic implementations from side-channel telemetry analysis.",
+  "published_at": "2026-12-05 23:46:47",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261205122012",
+  "cache_token": "20261205234647",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Deterministic Simulation Testing in Distributed Systems",
     "Enforcing State Immutability with Software Transactional Memory",
     "Enforcing Access Control with Property-Based Testing",
     "Mitigating Prompt Injection via Dual-LLM Control Flow",
@@ -29,6 +28,7 @@
     "Enforcing Protocol Invariants with Linear Types",
     "Mitigating Cache Poisoning with Cryptographic Request Smuggling Prevention",
     "Mitigating Memory Corruption with CheriCaps Capabilities",
-    "Mitigating Floating-Point Nondeterminism with Stochastic Rounding"
+    "Mitigating Floating-Point Nondeterminism with Stochastic Rounding",
+    "Mitigating Timing Attacks with Constant-Time Cryptographic Execution"
   ]
 }
