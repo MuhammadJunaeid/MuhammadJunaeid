@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating Timing Attacks with Constant-Time Cryptographic Execution",
-  "category": "Cybersecurity",
-  "explanation": "Timing attacks exploit microarchitectural side channels where the execution duration of cryptographic operations varies based on secret data, such as private keys. This vulnerability matters because attackers can statistically reconstruct secrets by measuring minute response time discrepancies over network endpoints or shared hardware. Constant-time execution mitigates this by structuring algorithms to process sensitive branches and memory accesses uniformly, eliminating data-dependent execution paths. Developers implement this practice using hardware-agnostic bitwise operations and compiler intrinsics that avoid conditional branching or lookups into caches based on secret values.",
-  "takeaway": "Always replace conditional logic dependent on secrets with constant-time bitwise operations to protect cryptographic implementations from side-channel telemetry analysis.",
-  "published_at": "2026-12-05 23:46:47",
+  "title": "Mitigating Garbage Collection Pauses with Generational ZGC",
+  "category": "Software Engineering",
+  "explanation": "Low-latency applications require predictable memory management without unpredictable stop-the-world pauses. Generational Z Garbage Collector addresses this by separating objects into young and old generations, collecting newly allocated short-lived objects more frequently. Because young objects die quickly, this approach reclaims significant memory rapidly while minimizing the computational overhead of scanning long-lived heap data. By integrating colored pointers and load barriers, it performs concurrent compaction and reference updating while application threads continue execution, ensuring sub-millisecond pause times regardless of heap sizing.",
+  "takeaway": "Adopting generational concurrent garbage collection eliminates unpredictable latency spikes in high-throughput backend services, enabling strict service-level agreements for memory-intensive enterprise Java applications.",
+  "published_at": "2026-12-06 05:52:37",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261205234647",
+  "cache_token": "20261206055237",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Enforcing State Immutability with Software Transactional Memory",
     "Enforcing Access Control with Property-Based Testing",
     "Mitigating Prompt Injection via Dual-LLM Control Flow",
     "Optimizing Database Performance with Covert Index Scanning",
@@ -29,6 +28,7 @@
     "Mitigating Cache Poisoning with Cryptographic Request Smuggling Prevention",
     "Mitigating Memory Corruption with CheriCaps Capabilities",
     "Mitigating Floating-Point Nondeterminism with Stochastic Rounding",
-    "Mitigating Timing Attacks with Constant-Time Cryptographic Execution"
+    "Mitigating Timing Attacks with Constant-Time Cryptographic Execution",
+    "Mitigating Garbage Collection Pauses with Generational ZGC"
   ]
 }
