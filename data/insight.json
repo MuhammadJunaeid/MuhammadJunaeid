@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating Memory Corruption with CheriCaps Capabilities",
-  "category": "Cybersecurity",
-  "explanation": "Capability-based hardware architectures, such as CHERI, fundamentally enhance system security by replacing traditional integer memory pointers with cryptographic capabilities. These capabilities bundle a memory address with explicit bounds, permissions, and validity tags stored in metadata. This mechanism matters because it halts spatial and temporal memory safety violations at the hardware level, neutralizing entire classes of buffer overflow and use-after-free vulnerabilities without relying on probabilistic mitigations like address space layout randomization. The processor validates bounds checks and permission attributes on every single memory access instruction in hardware. A real-world use case involves hardening mission-critical embedded systems and operating system kernels against remote code execution exploits.",
-  "takeaway": "Adopting capability-based hardware extensions shifts memory safety enforcement from error-prone software layers directly into the processor, providing deterministic protection against low-level exploitation.",
-  "published_at": "2026-12-05 04:21:21",
+  "title": "Mitigating Floating-Point Nondeterminism with Stochastic Rounding",
+  "category": "Software Engineering",
+  "explanation": "Floating-point arithmetic is inherently non-associative due to rounding errors, causing divergent execution paths in distributed simulations or neural network training across disparate hardware architectures. Stochastic rounding addresses this by probabilistic rounding up or down, weighted by the distance to the nearest representable values. This preserves expected values across operations and prevents accumulation bias. Developers implement stochastic rounding in high-performance scientific computing and machine learning quantization pipelines to ensure numerical stability and reproducible outcomes across heterogeneous CPU and GPU targets without sacrificing throughput.",
+  "takeaway": "Adopt stochastic rounding in distributed numerical pipelines to eliminate hardware-dependent drift, guaranteeing consistent calculation results and reproducible state synchronization across diverse execution environments.",
+  "published_at": "2026-12-05 12:20:12",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261205042121",
+  "cache_token": "20261205122012",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Mitigating Side-Channel Attacks with Constant-Time Cryptography",
     "Deterministic Simulation Testing in Distributed Systems",
     "Enforcing State Immutability with Software Transactional Memory",
     "Enforcing Access Control with Property-Based Testing",
@@ -29,6 +28,7 @@
     "Mitigating Byzantine Failures with Practical Byzantine Fault Tolerance",
     "Enforcing Protocol Invariants with Linear Types",
     "Mitigating Cache Poisoning with Cryptographic Request Smuggling Prevention",
-    "Mitigating Memory Corruption with CheriCaps Capabilities"
+    "Mitigating Memory Corruption with CheriCaps Capabilities",
+    "Mitigating Floating-Point Nondeterminism with Stochastic Rounding"
   ]
 }

@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="1000"
-viewBox="0 0 1200 1000"
+height="1017"
+viewBox="0 0 1200 1017"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Memory Corruption with CheriCaps Capabilities</title>
+<title id="svg-title">Mitigating Floating-Point Nondeterminism with Stochastic Rounding</title>
 
 <desc id="svg-description">
-Capability-based hardware architectures, such as CHERI, fundamentally enhance system security by replacing traditional integer memory pointers with cryptographic capabilities. These capabilities bundle a memory address with explicit bounds, permissions, and validity tags stored in metadata. This mechanism matters because it halts spatial and temporal memory safety violations at the hardware level, neutralizing entire classes of buffer overflow and use-after-free vulnerabilities without relying on probabilistic mitigations like address space layout randomization. The processor validates bounds checks and permission attributes on every single memory access instruction in hardware. A real-world use case involves hardening mission-critical embedded systems and operating system kernels against remote code execution exploits.
+Floating-point arithmetic is inherently non-associative due to rounding errors, causing divergent execution paths in distributed simulations or neural network training across disparate hardware architectures. Stochastic rounding addresses this by probabilistic rounding up or down, weighted by the distance to the nearest representable values. This preserves expected values across operations and prevents accumulation bias. Developers implement stochastic rounding in high-performance scientific computing and machine learning quantization pipelines to ensure numerical stability and reproducible outcomes across heterogeneous CPU and GPU targets without sacrificing throughput.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#17190C"/>
+    <stop offset="0%" stop-color="#091625"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#FBBF24"/>
+    <stop offset="0%" stop-color="#60A5FA"/>
     <stop offset="100%" stop-color="#34D399"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#FBBF24" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#60A5FA" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -73,14 +73,14 @@ Capability-based hardware architectures, such as CHERI, fundamentally enhance sy
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="1000"
+<rect width="1200" height="1017"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="1000"
+<rect width="1200" height="1017"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="1000"
+<rect x="0" y="0" width="7" height="1017"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,15 +89,16 @@ Capability-based hardware architectures, such as CHERI, fundamentally enhance sy
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="1110" cy="252" r="1" fill="#FBBF24" opacity=".4"/><circle cx="868" cy="64" r="1" fill="#FBBF24" opacity=".4"/><circle cx="952" cy="104" r="2" fill="#FBBF24" opacity=".4"/><circle cx="919" cy="194" r="1" fill="#FBBF24" opacity=".4"/><circle cx="953" cy="27" r="1" fill="#FBBF24" opacity=".4"/><circle cx="951" cy="137" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1017" cy="211" r="1" fill="#FBBF24" opacity=".4"/><circle cx="866" cy="144" r="2" fill="#FBBF24" opacity=".4"/><circle cx="886" cy="191" r="1" fill="#FBBF24" opacity=".4"/><circle cx="885" cy="83" r="2" fill="#FBBF24" opacity=".4"/><circle cx="864" cy="171" r="2" fill="#FBBF24" opacity=".4"/><circle cx="930" cy="128" r="2" fill="#FBBF24" opacity=".4"/><circle cx="919" cy="142" r="1" fill="#FBBF24" opacity=".4"/><circle cx="887" cy="44" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1106" cy="172" r="1" fill="#FBBF24" opacity=".4"/>
+  <circle cx="946" cy="49" r="1" fill="#60A5FA" opacity=".4"/><circle cx="943" cy="141" r="2" fill="#60A5FA" opacity=".4"/><circle cx="950" cy="154" r="2" fill="#60A5FA" opacity=".4"/><circle cx="948" cy="231" r="1" fill="#60A5FA" opacity=".4"/><circle cx="954" cy="206" r="2" fill="#60A5FA" opacity=".4"/><circle cx="947" cy="240" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1105" cy="197" r="2" fill="#60A5FA" opacity=".4"/><circle cx="988" cy="251" r="1" fill="#60A5FA" opacity=".4"/><circle cx="903" cy="223" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1080" cy="78" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1064" cy="83" r="1" fill="#60A5FA" opacity=".4"/><circle cx="929" cy="92" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1035" cy="30" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1094" cy="232" r="2" fill="#60A5FA" opacity=".4"/><circle cx="942" cy="248" r="2" fill="#60A5FA" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#FBBF24" fill-opacity=".055" stroke="#FBBF24" stroke-width="3"/>
-<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#34D399" stroke-width="3.5"/>
-<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#34D399" stroke-width="3.5"/>
-<circle cx="990" cy="151" r="3" fill="#34D399"/>
+  <rect x="900" y="75" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#60A5FA" stroke-width="2"/>
+<rect x="1000" y="75" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#34D399" stroke-width="2"/>
+<rect x="900" y="170" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#60A5FA" stroke-width="2"/>
+<rect x="1000" y="170" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#34D399" stroke-width="2"/>
+<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#60A5FA" stroke-width="2" fill="none"/>
 </g>
 
 <!-- Header -->
@@ -109,7 +110,7 @@ Capability-based hardware architectures, such as CHERI, fundamentally enhance sy
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#FBBF24"> / </tspan>
+    <tspan fill="#60A5FA"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -121,41 +122,41 @@ Capability-based hardware architectures, such as CHERI, fundamentally enhance sy
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#FBBF24">
-    CYBERSECURITY
+    fill="#60A5FA">
+    SOFTWARE ENGINEERING
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Memory Corruption with</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">CheriCaps Capabilities</text>
+  <text x="76" y="204" font-size="34" font-weight="700" fill="#F8FAFC">Mitigating Floating-Point</text>
+<text x="76" y="253" font-size="34" font-weight="700" fill="#F8FAFC">Nondeterminism with Stochastic</text>
+<text x="76" y="302" font-size="34" font-weight="700" fill="#F8FAFC">Rounding</text>
 
   <!-- Divider -->
-  <line x1="76" y1="298"
-    x2="1124" y2="298"
+  <line x1="76" y1="347"
+    x2="1124" y2="347"
     stroke="#64748B"
     stroke-width="1"
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Capability-based hardware architectures, such as CHERI, fundamentally enhance system security by</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">replacing traditional integer memory pointers with cryptographic capabilities. These capabilities</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">bundle a memory address with explicit bounds, permissions, and validity tags stored in metadata.</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">This mechanism matters because it halts spatial and temporal memory safety violations at the</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">hardware level, neutralizing entire classes of buffer overflow and use-after-free vulnerabilities</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">without relying on probabilistic mitigations like address space layout randomization. The</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">processor validates bounds checks and permission attributes on every single memory access</text>
-<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">instruction in hardware. A real-world use case involves hardening mission-critical embedded</text>
-<text x="76" y="614" font-size="18" font-weight="400" fill="#CBD5E1">systems and operating system kernels against remote code execution exploits.</text>
+  <text x="76" y="407" font-size="18" font-weight="400" fill="#CBD5E1">Floating-point arithmetic is inherently non-associative due to rounding errors, causing divergent</text>
+<text x="76" y="439" font-size="18" font-weight="400" fill="#CBD5E1">execution paths in distributed simulations or neural network training across disparate hardware</text>
+<text x="76" y="471" font-size="18" font-weight="400" fill="#CBD5E1">architectures. Stochastic rounding addresses this by probabilistic rounding up or down, weighted</text>
+<text x="76" y="503" font-size="18" font-weight="400" fill="#CBD5E1">by the distance to the nearest representable values. This preserves expected values across</text>
+<text x="76" y="535" font-size="18" font-weight="400" fill="#CBD5E1">operations and prevents accumulation bias. Developers implement stochastic rounding in</text>
+<text x="76" y="567" font-size="18" font-weight="400" fill="#CBD5E1">high-performance scientific computing and machine learning quantization pipelines to ensure</text>
+<text x="76" y="599" font-size="18" font-weight="400" fill="#CBD5E1">numerical stability and reproducible outcomes across heterogeneous CPU and GPU targets without</text>
+<text x="76" y="631" font-size="18" font-weight="400" fill="#CBD5E1">sacrificing throughput.</text>
 
   <!-- Takeaway panel -->
-  <rect x="76" y="672"
+  <rect x="76" y="689"
     width="1048"
     height="175"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
-  <rect x="76" y="672"
+  <rect x="76" y="689"
     width="4"
     height="175"
     rx="2"
@@ -163,42 +164,42 @@ Capability-based hardware architectures, such as CHERI, fundamentally enhance sy
     class="accent-line"/>
 
   <text x="101"
-    y="712"
+    y="729"
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#FBBF24">
+    fill="#60A5FA">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="759" font-size="17" font-weight="600" fill="#F8FAFC">Adopting capability-based hardware extensions shifts memory safety enforcement from</text>
-<text x="101" y="787" font-size="17" font-weight="600" fill="#F8FAFC">error-prone software layers directly into the processor, providing deterministic</text>
-<text x="101" y="815" font-size="17" font-weight="600" fill="#F8FAFC">protection against low-level exploitation.</text>
+  <text x="101" y="776" font-size="17" font-weight="600" fill="#F8FAFC">Adopt stochastic rounding in distributed numerical pipelines to eliminate</text>
+<text x="101" y="804" font-size="17" font-weight="600" fill="#F8FAFC">hardware-dependent drift, guaranteeing consistent calculation results and reproducible</text>
+<text x="101" y="832" font-size="17" font-weight="600" fill="#F8FAFC">state synchronization across diverse execution environments.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="889"
-    x2="1124" y2="889"
+  <line x1="76" y1="906"
+    x2="1124" y2="906"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="932"
+  <text x="76" y="949"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="932"
+  <text x="1124" y="949"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-05 04:21:21 · DHAKA
+    UPDATED 2026-12-05 12:20:12 · DHAKA
   </text>
 
-  <text x="76" y="959"
+  <text x="76" y="976"
     font-size="10"
     letter-spacing="1.2"
-    fill="#FBBF24">
+    fill="#60A5FA">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 
