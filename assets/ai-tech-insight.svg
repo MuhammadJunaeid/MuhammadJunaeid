@@ -6,10 +6,10 @@ preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Garbage Collection Pauses with Generational ZGC</title>
+<title id="svg-title">Mitigating API Drift with Contract Testing</title>
 
 <desc id="svg-description">
-Low-latency applications require predictable memory management without unpredictable stop-the-world pauses. Generational Z Garbage Collector addresses this by separating objects into young and old generations, collecting newly allocated short-lived objects more frequently. Because young objects die quickly, this approach reclaims significant memory rapidly while minimizing the computational overhead of scanning long-lived heap data. By integrating colored pointers and load barriers, it performs concurrent compaction and reference updating while application threads continue execution, ensuring sub-millisecond pause times regardless of heap sizing.
+API drift occurs when microservices evolve independently, breaking downstream consumers due to undocumented payload or schema changes. Contract testing prevents this by capturing consumer expectations as executable specifications that providers must satisfy before deployment. Instead of relying on brittle end-to-end integration tests, teams write consumer-driven contracts defining expected request and response structures. The provider runs these contracts in its CI pipeline as a verification suite. This decouples service deployment lifecycles while guaranteeing backward compatibility, enabling rapid and safe microservice evolution at scale.
 </desc>
 
 <defs>
@@ -89,7 +89,7 @@ Low-latency applications require predictable memory management without unpredict
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="933" cy="222" r="1" fill="#818CF8" opacity=".4"/><circle cx="1108" cy="195" r="1" fill="#818CF8" opacity=".4"/><circle cx="961" cy="59" r="2" fill="#818CF8" opacity=".4"/><circle cx="1088" cy="108" r="1" fill="#818CF8" opacity=".4"/><circle cx="1039" cy="97" r="1" fill="#818CF8" opacity=".4"/><circle cx="967" cy="49" r="1" fill="#818CF8" opacity=".4"/><circle cx="1077" cy="183" r="2" fill="#818CF8" opacity=".4"/><circle cx="998" cy="211" r="1" fill="#818CF8" opacity=".4"/><circle cx="1139" cy="162" r="2" fill="#818CF8" opacity=".4"/><circle cx="1088" cy="252" r="2" fill="#818CF8" opacity=".4"/><circle cx="1004" cy="66" r="1" fill="#818CF8" opacity=".4"/><circle cx="950" cy="237" r="1" fill="#818CF8" opacity=".4"/><circle cx="1087" cy="193" r="1" fill="#818CF8" opacity=".4"/><circle cx="1031" cy="159" r="2" fill="#818CF8" opacity=".4"/><circle cx="1102" cy="86" r="1" fill="#818CF8" opacity=".4"/>
+  <circle cx="909" cy="203" r="2" fill="#818CF8" opacity=".4"/><circle cx="1060" cy="174" r="2" fill="#818CF8" opacity=".4"/><circle cx="1128" cy="25" r="2" fill="#818CF8" opacity=".4"/><circle cx="1083" cy="86" r="1" fill="#818CF8" opacity=".4"/><circle cx="1077" cy="142" r="1" fill="#818CF8" opacity=".4"/><circle cx="979" cy="188" r="2" fill="#818CF8" opacity=".4"/><circle cx="940" cy="137" r="1" fill="#818CF8" opacity=".4"/><circle cx="1008" cy="239" r="2" fill="#818CF8" opacity=".4"/><circle cx="1083" cy="243" r="2" fill="#818CF8" opacity=".4"/><circle cx="1130" cy="77" r="2" fill="#818CF8" opacity=".4"/><circle cx="1006" cy="181" r="2" fill="#818CF8" opacity=".4"/><circle cx="1078" cy="162" r="2" fill="#818CF8" opacity=".4"/><circle cx="1031" cy="84" r="1" fill="#818CF8" opacity=".4"/><circle cx="909" cy="216" r="2" fill="#818CF8" opacity=".4"/><circle cx="925" cy="62" r="2" fill="#818CF8" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
@@ -127,8 +127,8 @@ Low-latency applications require predictable memory management without unpredict
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Garbage Collection Pauses</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">with Generational ZGC</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating API Drift with Contract</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Testing</text>
 
   <!-- Divider -->
   <line x1="76" y1="298"
@@ -138,13 +138,13 @@ Low-latency applications require predictable memory management without unpredict
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Low-latency applications require predictable memory management without unpredictable</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">stop-the-world pauses. Generational Z Garbage Collector addresses this by separating objects into</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">young and old generations, collecting newly allocated short-lived objects more frequently. Because</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">young objects die quickly, this approach reclaims significant memory rapidly while minimizing the</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">computational overhead of scanning long-lived heap data. By integrating colored pointers and load</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">barriers, it performs concurrent compaction and reference updating while application threads</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">continue execution, ensuring sub-millisecond pause times regardless of heap sizing.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">API drift occurs when microservices evolve independently, breaking downstream consumers due to</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">undocumented payload or schema changes. Contract testing prevents this by capturing consumer</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">expectations as executable specifications that providers must satisfy before deployment. Instead</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">of relying on brittle end-to-end integration tests, teams write consumer-driven contracts defining</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">expected request and response structures. The provider runs these contracts in its CI pipeline as</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">a verification suite. This decouples service deployment lifecycles while guaranteeing backward</text>
+<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">compatibility, enabling rapid and safe microservice evolution at scale.</text>
 
   <!-- Takeaway panel -->
   <rect x="76" y="608"
@@ -170,9 +170,9 @@ Low-latency applications require predictable memory management without unpredict
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="695" font-size="17" font-weight="600" fill="#F8FAFC">Adopting generational concurrent garbage collection eliminates unpredictable latency</text>
-<text x="101" y="723" font-size="17" font-weight="600" fill="#F8FAFC">spikes in high-throughput backend services, enabling strict service-level agreements for</text>
-<text x="101" y="751" font-size="17" font-weight="600" fill="#F8FAFC">memory-intensive enterprise Java applications.</text>
+  <text x="101" y="695" font-size="17" font-weight="600" fill="#F8FAFC">Adopt consumer-driven contract testing to decouple microservice releases, catch breaking</text>
+<text x="101" y="723" font-size="17" font-weight="600" fill="#F8FAFC">schema changes during CI, and eliminate the reliability risks of end-to-end integration</text>
+<text x="101" y="751" font-size="17" font-weight="600" fill="#F8FAFC">environments.</text>
 
   <!-- Footer -->
   <line x1="76" y1="825"
@@ -191,7 +191,7 @@ Low-latency applications require predictable memory management without unpredict
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-06 05:52:37 · DHAKA
+    UPDATED 2026-12-06 12:04:54 · DHAKA
   </text>
 
   <text x="76" y="895"

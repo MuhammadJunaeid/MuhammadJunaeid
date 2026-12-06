@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating Garbage Collection Pauses with Generational ZGC",
+  "title": "Mitigating API Drift with Contract Testing",
   "category": "Software Engineering",
-  "explanation": "Low-latency applications require predictable memory management without unpredictable stop-the-world pauses. Generational Z Garbage Collector addresses this by separating objects into young and old generations, collecting newly allocated short-lived objects more frequently. Because young objects die quickly, this approach reclaims significant memory rapidly while minimizing the computational overhead of scanning long-lived heap data. By integrating colored pointers and load barriers, it performs concurrent compaction and reference updating while application threads continue execution, ensuring sub-millisecond pause times regardless of heap sizing.",
-  "takeaway": "Adopting generational concurrent garbage collection eliminates unpredictable latency spikes in high-throughput backend services, enabling strict service-level agreements for memory-intensive enterprise Java applications.",
-  "published_at": "2026-12-06 05:52:37",
+  "explanation": "API drift occurs when microservices evolve independently, breaking downstream consumers due to undocumented payload or schema changes. Contract testing prevents this by capturing consumer expectations as executable specifications that providers must satisfy before deployment. Instead of relying on brittle end-to-end integration tests, teams write consumer-driven contracts defining expected request and response structures. The provider runs these contracts in its CI pipeline as a verification suite. This decouples service deployment lifecycles while guaranteeing backward compatibility, enabling rapid and safe microservice evolution at scale.",
+  "takeaway": "Adopt consumer-driven contract testing to decouple microservice releases, catch breaking schema changes during CI, and eliminate the reliability risks of end-to-end integration environments.",
+  "published_at": "2026-12-06 12:04:54",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261206055237",
+  "cache_token": "20261206120454",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Enforcing Access Control with Property-Based Testing",
     "Mitigating Prompt Injection via Dual-LLM Control Flow",
     "Optimizing Database Performance with Covert Index Scanning",
     "Enforcing Compile-Time Resource Safety with Rust Lifetimes",
@@ -29,6 +28,7 @@
     "Mitigating Memory Corruption with CheriCaps Capabilities",
     "Mitigating Floating-Point Nondeterminism with Stochastic Rounding",
     "Mitigating Timing Attacks with Constant-Time Cryptographic Execution",
-    "Mitigating Garbage Collection Pauses with Generational ZGC"
+    "Mitigating Garbage Collection Pauses with Generational ZGC",
+    "Mitigating API Drift with Contract Testing"
   ]
 }
