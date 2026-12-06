@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="904"
-viewBox="0 0 1200 904"
+height="1000"
+viewBox="0 0 1200 1000"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Side-Channel Leakage with Oblivious RAM</title>
+<title id="svg-title">Mitigating Distributed Deadlocks with Wait-For Graph Analysis</title>
 
 <desc id="svg-description">
-Oblivious RAM is a cryptographic primitive that hides memory access patterns from untrusted hardware observers. Standard memory reads and writes reveal access sequences that enable side-channel inference attacks to reconstruct cryptographic keys. ORAM thwarts this by continuously shuffling and re-encrypting data blocks on every access, ensuring that the sequence of memory addresses is statistically independent of the actual data being processed. This guarantees semantic security even against adversaries with physical access to the memory bus.
+Distributed deadlocks occur silently across microservice architectures when concurrent transactions acquire interdependent locks over network boundaries, causing thread starvation and cascading system failures. This issue matters because standard local mutexes cannot detect cross-node cyclic dependencies. It works by continuously aggregating transactional lock-wait states into a centralized or decentralized global Wait-For Graph, then applying cycle detection algorithms like Tarjan&#x27;s strongly connected components to identify and preemptively abort circular dependencies. A practical use case is in distributed financial ledgers, where concurrent cross-account transfers across independent database shards risk infinite blocking without automated cycle resolution.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#17190C"/>
+    <stop offset="0%" stop-color="#081713"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#FBBF24"/>
-    <stop offset="100%" stop-color="#34D399"/>
+    <stop offset="0%" stop-color="#34D399"/>
+    <stop offset="100%" stop-color="#22D3EE"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#FBBF24" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#34D399" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -73,14 +73,14 @@ Oblivious RAM is a cryptographic primitive that hides memory access patterns fro
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="904"
+<rect width="1200" height="1000"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="904"
+<rect width="1200" height="1000"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="904"
+<rect x="0" y="0" width="7" height="1000"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,15 +89,15 @@ Oblivious RAM is a cryptographic primitive that hides memory access patterns fro
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="965" cy="197" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1018" cy="192" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1019" cy="120" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1004" cy="156" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1109" cy="223" r="2" fill="#FBBF24" opacity=".4"/><circle cx="932" cy="153" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1040" cy="72" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1098" cy="71" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1065" cy="145" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1094" cy="47" r="1" fill="#FBBF24" opacity=".4"/><circle cx="851" cy="210" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1058" cy="192" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1138" cy="161" r="1" fill="#FBBF24" opacity=".4"/><circle cx="926" cy="55" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1050" cy="212" r="2" fill="#FBBF24" opacity=".4"/>
+  <circle cx="880" cy="148" r="2" fill="#34D399" opacity=".4"/><circle cx="985" cy="124" r="2" fill="#34D399" opacity=".4"/><circle cx="1134" cy="73" r="2" fill="#34D399" opacity=".4"/><circle cx="938" cy="218" r="1" fill="#34D399" opacity=".4"/><circle cx="977" cy="244" r="1" fill="#34D399" opacity=".4"/><circle cx="988" cy="76" r="2" fill="#34D399" opacity=".4"/><circle cx="1002" cy="126" r="1" fill="#34D399" opacity=".4"/><circle cx="995" cy="214" r="2" fill="#34D399" opacity=".4"/><circle cx="1080" cy="245" r="1" fill="#34D399" opacity=".4"/><circle cx="870" cy="125" r="2" fill="#34D399" opacity=".4"/><circle cx="912" cy="109" r="2" fill="#34D399" opacity=".4"/><circle cx="1085" cy="54" r="2" fill="#34D399" opacity=".4"/><circle cx="875" cy="137" r="1" fill="#34D399" opacity=".4"/><circle cx="933" cy="43" r="2" fill="#34D399" opacity=".4"/><circle cx="952" cy="245" r="2" fill="#34D399" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#FBBF24" fill-opacity=".055" stroke="#FBBF24" stroke-width="3"/>
-<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#34D399" stroke-width="3.5"/>
-<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#34D399" stroke-width="3.5"/>
-<circle cx="990" cy="151" r="3" fill="#34D399"/>
+  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#34D399" fill-opacity=".055" stroke="#34D399" stroke-width="3"/>
+<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#22D3EE" stroke-width="3.5"/>
+<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#22D3EE" stroke-width="3.5"/>
+<circle cx="990" cy="151" r="3" fill="#22D3EE"/>
 </g>
 
 <!-- Header -->
@@ -109,7 +109,7 @@ Oblivious RAM is a cryptographic primitive that hides memory access patterns fro
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#FBBF24"> / </tspan>
+    <tspan fill="#34D399"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -121,13 +121,13 @@ Oblivious RAM is a cryptographic primitive that hides memory access patterns fro
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#FBBF24">
+    fill="#34D399">
     CYBERSECURITY
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Side-Channel Leakage with</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Oblivious RAM</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Distributed Deadlocks</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">with Wait-For Graph Analysis</text>
 
   <!-- Divider -->
   <line x1="76" y1="298"
@@ -137,22 +137,25 @@ Oblivious RAM is a cryptographic primitive that hides memory access patterns fro
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Oblivious RAM is a cryptographic primitive that hides memory access patterns from untrusted</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">hardware observers. Standard memory reads and writes reveal access sequences that enable</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">side-channel inference attacks to reconstruct cryptographic keys. ORAM thwarts this by</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">continuously shuffling and re-encrypting data blocks on every access, ensuring that the sequence</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">of memory addresses is statistically independent of the actual data being processed. This</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">guarantees semantic security even against adversaries with physical access to the memory bus.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Distributed deadlocks occur silently across microservice architectures when concurrent</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">transactions acquire interdependent locks over network boundaries, causing thread starvation and</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">cascading system failures. This issue matters because standard local mutexes cannot detect</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">cross-node cyclic dependencies. It works by continuously aggregating transactional lock-wait</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">states into a centralized or decentralized global Wait-For Graph, then applying cycle detection</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">algorithms like Tarjan&#x27;s strongly connected components to identify and preemptively abort circular</text>
+<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">dependencies. A practical use case is in distributed financial ledgers, where concurrent</text>
+<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">cross-account transfers across independent database shards risk infinite blocking without</text>
+<text x="76" y="614" font-size="18" font-weight="400" fill="#CBD5E1">automated cycle resolution.</text>
 
   <!-- Takeaway panel -->
-  <rect x="76" y="576"
+  <rect x="76" y="672"
     width="1048"
     height="175"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
-  <rect x="76" y="576"
+  <rect x="76" y="672"
     width="4"
     height="175"
     rx="2"
@@ -160,42 +163,42 @@ Oblivious RAM is a cryptographic primitive that hides memory access patterns fro
     class="accent-line"/>
 
   <text x="101"
-    y="616"
+    y="712"
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#FBBF24">
+    fill="#34D399">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="663" font-size="17" font-weight="600" fill="#F8FAFC">Implement Oblivious RAM in multi-tenant cloud enclaves to protect sensitive</text>
-<text x="101" y="691" font-size="17" font-weight="600" fill="#F8FAFC">cryptographic operations from malicious hypervisors analyzing physical memory access</text>
-<text x="101" y="719" font-size="17" font-weight="600" fill="#F8FAFC">traces.</text>
+  <text x="101" y="759" font-size="17" font-weight="600" fill="#F8FAFC">Implementing runtime global Wait-For Graph analysis transforms unpredictable distributed</text>
+<text x="101" y="787" font-size="17" font-weight="600" fill="#F8FAFC">deadlocks into deterministic transaction rollbacks, safeguarding system availability</text>
+<text x="101" y="815" font-size="17" font-weight="600" fill="#F8FAFC">across highly concurrent microservice topologies.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="793"
-    x2="1124" y2="793"
+  <line x1="76" y1="889"
+    x2="1124" y2="889"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="836"
+  <text x="76" y="932"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="836"
+  <text x="1124" y="932"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-06 23:41:26 · DHAKA
+    UPDATED 2026-12-07 05:57:54 · DHAKA
   </text>
 
-  <text x="76" y="863"
+  <text x="76" y="959"
     font-size="10"
     letter-spacing="1.2"
-    fill="#FBBF24">
+    fill="#34D399">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 
