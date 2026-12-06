@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="936"
-viewBox="0 0 1200 936"
+height="904"
+viewBox="0 0 1200 904"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating API Drift with Contract Testing</title>
+<title id="svg-title">Mitigating Side-Channel Leakage with Oblivious RAM</title>
 
 <desc id="svg-description">
-API drift occurs when microservices evolve independently, breaking downstream consumers due to undocumented payload or schema changes. Contract testing prevents this by capturing consumer expectations as executable specifications that providers must satisfy before deployment. Instead of relying on brittle end-to-end integration tests, teams write consumer-driven contracts defining expected request and response structures. The provider runs these contracts in its CI pipeline as a verification suite. This decouples service deployment lifecycles while guaranteeing backward compatibility, enabling rapid and safe microservice evolution at scale.
+Oblivious RAM is a cryptographic primitive that hides memory access patterns from untrusted hardware observers. Standard memory reads and writes reveal access sequences that enable side-channel inference attacks to reconstruct cryptographic keys. ORAM thwarts this by continuously shuffling and re-encrypting data blocks on every access, ensuring that the sequence of memory addresses is statistically independent of the actual data being processed. This guarantees semantic security even against adversaries with physical access to the memory bus.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#160D25"/>
+    <stop offset="0%" stop-color="#17190C"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#818CF8"/>
-    <stop offset="100%" stop-color="#F472B6"/>
+    <stop offset="0%" stop-color="#FBBF24"/>
+    <stop offset="100%" stop-color="#34D399"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#818CF8" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#FBBF24" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -73,14 +73,14 @@ API drift occurs when microservices evolve independently, breaking downstream co
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="936"
+<rect width="1200" height="904"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="936"
+<rect width="1200" height="904"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="936"
+<rect x="0" y="0" width="7" height="904"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,16 +89,15 @@ API drift occurs when microservices evolve independently, breaking downstream co
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="909" cy="203" r="2" fill="#818CF8" opacity=".4"/><circle cx="1060" cy="174" r="2" fill="#818CF8" opacity=".4"/><circle cx="1128" cy="25" r="2" fill="#818CF8" opacity=".4"/><circle cx="1083" cy="86" r="1" fill="#818CF8" opacity=".4"/><circle cx="1077" cy="142" r="1" fill="#818CF8" opacity=".4"/><circle cx="979" cy="188" r="2" fill="#818CF8" opacity=".4"/><circle cx="940" cy="137" r="1" fill="#818CF8" opacity=".4"/><circle cx="1008" cy="239" r="2" fill="#818CF8" opacity=".4"/><circle cx="1083" cy="243" r="2" fill="#818CF8" opacity=".4"/><circle cx="1130" cy="77" r="2" fill="#818CF8" opacity=".4"/><circle cx="1006" cy="181" r="2" fill="#818CF8" opacity=".4"/><circle cx="1078" cy="162" r="2" fill="#818CF8" opacity=".4"/><circle cx="1031" cy="84" r="1" fill="#818CF8" opacity=".4"/><circle cx="909" cy="216" r="2" fill="#818CF8" opacity=".4"/><circle cx="925" cy="62" r="2" fill="#818CF8" opacity=".4"/>
+  <circle cx="965" cy="197" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1018" cy="192" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1019" cy="120" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1004" cy="156" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1109" cy="223" r="2" fill="#FBBF24" opacity=".4"/><circle cx="932" cy="153" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1040" cy="72" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1098" cy="71" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1065" cy="145" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1094" cy="47" r="1" fill="#FBBF24" opacity=".4"/><circle cx="851" cy="210" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1058" cy="192" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1138" cy="161" r="1" fill="#FBBF24" opacity=".4"/><circle cx="926" cy="55" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1050" cy="212" r="2" fill="#FBBF24" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <rect x="900" y="75" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#818CF8" stroke-width="2"/>
-<rect x="1000" y="75" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#F472B6" stroke-width="2"/>
-<rect x="900" y="170" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#818CF8" stroke-width="2"/>
-<rect x="1000" y="170" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#F472B6" stroke-width="2"/>
-<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#818CF8" stroke-width="2" fill="none"/>
+  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#FBBF24" fill-opacity=".055" stroke="#FBBF24" stroke-width="3"/>
+<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#34D399" stroke-width="3.5"/>
+<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#34D399" stroke-width="3.5"/>
+<circle cx="990" cy="151" r="3" fill="#34D399"/>
 </g>
 
 <!-- Header -->
@@ -110,7 +109,7 @@ API drift occurs when microservices evolve independently, breaking downstream co
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#818CF8"> / </tspan>
+    <tspan fill="#FBBF24"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -122,13 +121,13 @@ API drift occurs when microservices evolve independently, breaking downstream co
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#818CF8">
-    SOFTWARE ENGINEERING
+    fill="#FBBF24">
+    CYBERSECURITY
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating API Drift with Contract</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Testing</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Side-Channel Leakage with</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Oblivious RAM</text>
 
   <!-- Divider -->
   <line x1="76" y1="298"
@@ -138,23 +137,22 @@ API drift occurs when microservices evolve independently, breaking downstream co
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">API drift occurs when microservices evolve independently, breaking downstream consumers due to</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">undocumented payload or schema changes. Contract testing prevents this by capturing consumer</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">expectations as executable specifications that providers must satisfy before deployment. Instead</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">of relying on brittle end-to-end integration tests, teams write consumer-driven contracts defining</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">expected request and response structures. The provider runs these contracts in its CI pipeline as</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">a verification suite. This decouples service deployment lifecycles while guaranteeing backward</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">compatibility, enabling rapid and safe microservice evolution at scale.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Oblivious RAM is a cryptographic primitive that hides memory access patterns from untrusted</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">hardware observers. Standard memory reads and writes reveal access sequences that enable</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">side-channel inference attacks to reconstruct cryptographic keys. ORAM thwarts this by</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">continuously shuffling and re-encrypting data blocks on every access, ensuring that the sequence</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">of memory addresses is statistically independent of the actual data being processed. This</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">guarantees semantic security even against adversaries with physical access to the memory bus.</text>
 
   <!-- Takeaway panel -->
-  <rect x="76" y="608"
+  <rect x="76" y="576"
     width="1048"
     height="175"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
-  <rect x="76" y="608"
+  <rect x="76" y="576"
     width="4"
     height="175"
     rx="2"
@@ -162,42 +160,42 @@ API drift occurs when microservices evolve independently, breaking downstream co
     class="accent-line"/>
 
   <text x="101"
-    y="648"
+    y="616"
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#818CF8">
+    fill="#FBBF24">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="695" font-size="17" font-weight="600" fill="#F8FAFC">Adopt consumer-driven contract testing to decouple microservice releases, catch breaking</text>
-<text x="101" y="723" font-size="17" font-weight="600" fill="#F8FAFC">schema changes during CI, and eliminate the reliability risks of end-to-end integration</text>
-<text x="101" y="751" font-size="17" font-weight="600" fill="#F8FAFC">environments.</text>
+  <text x="101" y="663" font-size="17" font-weight="600" fill="#F8FAFC">Implement Oblivious RAM in multi-tenant cloud enclaves to protect sensitive</text>
+<text x="101" y="691" font-size="17" font-weight="600" fill="#F8FAFC">cryptographic operations from malicious hypervisors analyzing physical memory access</text>
+<text x="101" y="719" font-size="17" font-weight="600" fill="#F8FAFC">traces.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="825"
-    x2="1124" y2="825"
+  <line x1="76" y1="793"
+    x2="1124" y2="793"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="868"
+  <text x="76" y="836"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="868"
+  <text x="1124" y="836"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-06 12:04:54 · DHAKA
+    UPDATED 2026-12-06 23:41:26 · DHAKA
   </text>
 
-  <text x="76" y="895"
+  <text x="76" y="863"
     font-size="10"
     letter-spacing="1.2"
-    fill="#818CF8">
+    fill="#FBBF24">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 

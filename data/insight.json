@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating API Drift with Contract Testing",
-  "category": "Software Engineering",
-  "explanation": "API drift occurs when microservices evolve independently, breaking downstream consumers due to undocumented payload or schema changes. Contract testing prevents this by capturing consumer expectations as executable specifications that providers must satisfy before deployment. Instead of relying on brittle end-to-end integration tests, teams write consumer-driven contracts defining expected request and response structures. The provider runs these contracts in its CI pipeline as a verification suite. This decouples service deployment lifecycles while guaranteeing backward compatibility, enabling rapid and safe microservice evolution at scale.",
-  "takeaway": "Adopt consumer-driven contract testing to decouple microservice releases, catch breaking schema changes during CI, and eliminate the reliability risks of end-to-end integration environments.",
-  "published_at": "2026-12-06 12:04:54",
+  "title": "Mitigating Side-Channel Leakage with Oblivious RAM",
+  "category": "Cybersecurity",
+  "explanation": "Oblivious RAM is a cryptographic primitive that hides memory access patterns from untrusted hardware observers. Standard memory reads and writes reveal access sequences that enable side-channel inference attacks to reconstruct cryptographic keys. ORAM thwarts this by continuously shuffling and re-encrypting data blocks on every access, ensuring that the sequence of memory addresses is statistically independent of the actual data being processed. This guarantees semantic security even against adversaries with physical access to the memory bus.",
+  "takeaway": "Implement Oblivious RAM in multi-tenant cloud enclaves to protect sensitive cryptographic operations from malicious hypervisors analyzing physical memory access traces.",
+  "published_at": "2026-12-06 23:41:26",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261206120454",
+  "cache_token": "20261206234126",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Mitigating Prompt Injection via Dual-LLM Control Flow",
     "Optimizing Database Performance with Covert Index Scanning",
     "Enforcing Compile-Time Resource Safety with Rust Lifetimes",
     "Mitigating Supply Chain Vulnerabilities with Software Bill of Materials",
@@ -29,6 +28,7 @@
     "Mitigating Floating-Point Nondeterminism with Stochastic Rounding",
     "Mitigating Timing Attacks with Constant-Time Cryptographic Execution",
     "Mitigating Garbage Collection Pauses with Generational ZGC",
-    "Mitigating API Drift with Contract Testing"
+    "Mitigating API Drift with Contract Testing",
+    "Mitigating Side-Channel Leakage with Oblivious RAM"
   ]
 }
