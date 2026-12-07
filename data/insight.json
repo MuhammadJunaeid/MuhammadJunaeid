@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating Distributed Deadlocks with Wait-For Graph Analysis",
-  "category": "Cybersecurity",
-  "explanation": "Distributed deadlocks occur silently across microservice architectures when concurrent transactions acquire interdependent locks over network boundaries, causing thread starvation and cascading system failures. This issue matters because standard local mutexes cannot detect cross-node cyclic dependencies. It works by continuously aggregating transactional lock-wait states into a centralized or decentralized global Wait-For Graph, then applying cycle detection algorithms like Tarjan's strongly connected components to identify and preemptively abort circular dependencies. A practical use case is in distributed financial ledgers, where concurrent cross-account transfers across independent database shards risk infinite blocking without automated cycle resolution.",
-  "takeaway": "Implementing runtime global Wait-For Graph analysis transforms unpredictable distributed deadlocks into deterministic transaction rollbacks, safeguarding system availability across highly concurrent microservice topologies.",
-  "published_at": "2026-12-07 05:57:54",
+  "title": "Mitigating State Inconsistency with Functional Reactive Programming",
+  "category": "Software Engineering",
+  "explanation": "Functional Reactive Programming models asynchronous data streams as time-varying values, eliminating messy imperative event listeners and hidden mutable states. This matters because traditional state management across distributed components frequently introduces race conditions, UI flickering, and synchronization bugs. It works by propagating immutable data transformations downstream automatically through a declarative dependency graph whenever an event source updates. A practical real-world use case involves building high-frequency financial trading dashboards where multiple concurrent market feeds must synchronize instantaneously without dropping events or rendering stale visual artifacts.",
+  "takeaway": "Adopt functional reactive paradigms to declare exact data dependencies, ensuring predictable state propagation and eliminating asynchronous race conditions across complex application architectures.",
+  "published_at": "2026-12-07 13:45:04",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261207055754",
+  "cache_token": "20261207134504",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Enforcing Compile-Time Resource Safety with Rust Lifetimes",
     "Mitigating Supply Chain Vulnerabilities with Software Bill of Materials",
     "Mitigating Race Conditions with Ownership-Based Concurrency",
     "Enforcing Protocol Invariants with Session Types",
@@ -29,6 +28,7 @@
     "Mitigating Garbage Collection Pauses with Generational ZGC",
     "Mitigating API Drift with Contract Testing",
     "Mitigating Side-Channel Leakage with Oblivious RAM",
-    "Mitigating Distributed Deadlocks with Wait-For Graph Analysis"
+    "Mitigating Distributed Deadlocks with Wait-For Graph Analysis",
+    "Mitigating State Inconsistency with Functional Reactive Programming"
   ]
 }
