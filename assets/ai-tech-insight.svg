@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="968"
-viewBox="0 0 1200 968"
+height="1000"
+viewBox="0 0 1200 1000"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating State Inconsistency with Functional Reactive Programming</title>
+<title id="svg-title">Mitigating State Exploitation with Homomorphic Encryption</title>
 
 <desc id="svg-description">
-Functional Reactive Programming models asynchronous data streams as time-varying values, eliminating messy imperative event listeners and hidden mutable states. This matters because traditional state management across distributed components frequently introduces race conditions, UI flickering, and synchronization bugs. It works by propagating immutable data transformations downstream automatically through a declarative dependency graph whenever an event source updates. A practical real-world use case involves building high-frequency financial trading dashboards where multiple concurrent market feeds must synchronize instantaneously without dropping events or rendering stale visual artifacts.
+Fully homomorphic encryption allows arbitrary computations on ciphertext without requiring decryption first. This paradigm matters because it fundamentally secures sensitive data during third-party cloud processing, ensuring confidentiality even if the hosting infrastructure is entirely compromised. It works by applying algebraic structures like lattice-based cryptography, where mathematical operations performed on encrypted ciphertexts yield an encrypted result that, when decrypted, matches the output of operations performed on plaintext. A practical use case is privacy-preserving machine learning inference, where a client submits encrypted medical data to a cloud diagnostic model, receives an encrypted prediction, and decrypts the result locally without the cloud provider ever accessing the raw data.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#091625"/>
+    <stop offset="0%" stop-color="#081713"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#60A5FA"/>
-    <stop offset="100%" stop-color="#34D399"/>
+    <stop offset="0%" stop-color="#34D399"/>
+    <stop offset="100%" stop-color="#22D3EE"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#60A5FA" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#34D399" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -73,14 +73,14 @@ Functional Reactive Programming models asynchronous data streams as time-varying
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="968"
+<rect width="1200" height="1000"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="968"
+<rect width="1200" height="1000"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="968"
+<rect x="0" y="0" width="7" height="1000"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,16 +89,15 @@ Functional Reactive Programming models asynchronous data streams as time-varying
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="908" cy="123" r="2" fill="#60A5FA" opacity=".4"/><circle cx="916" cy="173" r="1" fill="#60A5FA" opacity=".4"/><circle cx="872" cy="61" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1009" cy="210" r="1" fill="#60A5FA" opacity=".4"/><circle cx="931" cy="161" r="1" fill="#60A5FA" opacity=".4"/><circle cx="857" cy="193" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1056" cy="226" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1015" cy="83" r="1" fill="#60A5FA" opacity=".4"/><circle cx="871" cy="221" r="2" fill="#60A5FA" opacity=".4"/><circle cx="918" cy="58" r="1" fill="#60A5FA" opacity=".4"/><circle cx="948" cy="72" r="2" fill="#60A5FA" opacity=".4"/><circle cx="974" cy="46" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1070" cy="133" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1025" cy="63" r="2" fill="#60A5FA" opacity=".4"/><circle cx="860" cy="94" r="2" fill="#60A5FA" opacity=".4"/>
+  <circle cx="1087" cy="179" r="2" fill="#34D399" opacity=".4"/><circle cx="1114" cy="74" r="2" fill="#34D399" opacity=".4"/><circle cx="997" cy="224" r="2" fill="#34D399" opacity=".4"/><circle cx="921" cy="27" r="1" fill="#34D399" opacity=".4"/><circle cx="1038" cy="33" r="2" fill="#34D399" opacity=".4"/><circle cx="1115" cy="138" r="2" fill="#34D399" opacity=".4"/><circle cx="958" cy="147" r="2" fill="#34D399" opacity=".4"/><circle cx="1087" cy="45" r="1" fill="#34D399" opacity=".4"/><circle cx="1082" cy="151" r="1" fill="#34D399" opacity=".4"/><circle cx="1094" cy="102" r="1" fill="#34D399" opacity=".4"/><circle cx="1040" cy="52" r="1" fill="#34D399" opacity=".4"/><circle cx="970" cy="77" r="1" fill="#34D399" opacity=".4"/><circle cx="967" cy="115" r="1" fill="#34D399" opacity=".4"/><circle cx="1047" cy="46" r="1" fill="#34D399" opacity=".4"/><circle cx="1049" cy="92" r="1" fill="#34D399" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <rect x="900" y="75" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#60A5FA" stroke-width="2"/>
-<rect x="1000" y="75" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#34D399" stroke-width="2"/>
-<rect x="900" y="170" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#60A5FA" stroke-width="2"/>
-<rect x="1000" y="170" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#34D399" stroke-width="2"/>
-<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#60A5FA" stroke-width="2" fill="none"/>
+  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#34D399" fill-opacity=".055" stroke="#34D399" stroke-width="3"/>
+<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#22D3EE" stroke-width="3.5"/>
+<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#22D3EE" stroke-width="3.5"/>
+<circle cx="990" cy="151" r="3" fill="#22D3EE"/>
 </g>
 
 <!-- Header -->
@@ -110,7 +109,7 @@ Functional Reactive Programming models asynchronous data streams as time-varying
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#60A5FA"> / </tspan>
+    <tspan fill="#34D399"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -122,13 +121,13 @@ Functional Reactive Programming models asynchronous data streams as time-varying
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#60A5FA">
-    SOFTWARE ENGINEERING
+    fill="#34D399">
+    CYBERSECURITY
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating State Inconsistency with</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Functional Reactive Programming</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating State Exploitation with</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Homomorphic Encryption</text>
 
   <!-- Divider -->
   <line x1="76" y1="298"
@@ -138,24 +137,25 @@ Functional Reactive Programming models asynchronous data streams as time-varying
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Functional Reactive Programming models asynchronous data streams as time-varying values,</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">eliminating messy imperative event listeners and hidden mutable states. This matters because</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">traditional state management across distributed components frequently introduces race conditions,</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">UI flickering, and synchronization bugs. It works by propagating immutable data transformations</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">downstream automatically through a declarative dependency graph whenever an event source updates.</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">A practical real-world use case involves building high-frequency financial trading dashboards</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">where multiple concurrent market feeds must synchronize instantaneously without dropping events or</text>
-<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">rendering stale visual artifacts.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Fully homomorphic encryption allows arbitrary computations on ciphertext without requiring</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">decryption first. This paradigm matters because it fundamentally secures sensitive data during</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">third-party cloud processing, ensuring confidentiality even if the hosting infrastructure is</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">entirely compromised. It works by applying algebraic structures like lattice-based cryptography,</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">where mathematical operations performed on encrypted ciphertexts yield an encrypted result that,</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">when decrypted, matches the output of operations performed on plaintext. A practical use case is</text>
+<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">privacy-preserving machine learning inference, where a client submits encrypted medical data to a</text>
+<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">cloud diagnostic model, receives an encrypted prediction, and decrypts the result locally without</text>
+<text x="76" y="614" font-size="18" font-weight="400" fill="#CBD5E1">the cloud provider ever accessing the raw data.</text>
 
   <!-- Takeaway panel -->
-  <rect x="76" y="640"
+  <rect x="76" y="672"
     width="1048"
     height="175"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
-  <rect x="76" y="640"
+  <rect x="76" y="672"
     width="4"
     height="175"
     rx="2"
@@ -163,42 +163,42 @@ Functional Reactive Programming models asynchronous data streams as time-varying
     class="accent-line"/>
 
   <text x="101"
-    y="680"
+    y="712"
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#60A5FA">
+    fill="#34D399">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="727" font-size="17" font-weight="600" fill="#F8FAFC">Adopt functional reactive paradigms to declare exact data dependencies, ensuring</text>
-<text x="101" y="755" font-size="17" font-weight="600" fill="#F8FAFC">predictable state propagation and eliminating asynchronous race conditions across</text>
-<text x="101" y="783" font-size="17" font-weight="600" fill="#F8FAFC">complex application architectures.</text>
+  <text x="101" y="759" font-size="17" font-weight="600" fill="#F8FAFC">Adopt homomorphic encryption to process sensitive user data in untrusted cloud</text>
+<text x="101" y="787" font-size="17" font-weight="600" fill="#F8FAFC">environments, completely eliminating exposure risks while preserving application</text>
+<text x="101" y="815" font-size="17" font-weight="600" fill="#F8FAFC">functionality and regulatory compliance.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="857"
-    x2="1124" y2="857"
+  <line x1="76" y1="889"
+    x2="1124" y2="889"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="900"
+  <text x="76" y="932"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="900"
+  <text x="1124" y="932"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-07 13:45:04 · DHAKA
+    UPDATED 2026-12-08 04:32:29 · DHAKA
   </text>
 
-  <text x="76" y="927"
+  <text x="76" y="959"
     font-size="10"
     letter-spacing="1.2"
-    fill="#60A5FA">
+    fill="#34D399">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 
