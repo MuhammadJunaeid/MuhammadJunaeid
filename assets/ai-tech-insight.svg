@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="1000"
-viewBox="0 0 1200 1000"
+height="1017"
+viewBox="0 0 1200 1017"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating State Exploitation with Homomorphic Encryption</title>
+<title id="svg-title">Mitigating Supply Chain Vulnerabilities with Software Bill of Materials</title>
 
 <desc id="svg-description">
-Fully homomorphic encryption allows arbitrary computations on ciphertext without requiring decryption first. This paradigm matters because it fundamentally secures sensitive data during third-party cloud processing, ensuring confidentiality even if the hosting infrastructure is entirely compromised. It works by applying algebraic structures like lattice-based cryptography, where mathematical operations performed on encrypted ciphertexts yield an encrypted result that, when decrypted, matches the output of operations performed on plaintext. A practical use case is privacy-preserving machine learning inference, where a client submits encrypted medical data to a cloud diagnostic model, receives an encrypted prediction, and decrypts the result locally without the cloud provider ever accessing the raw data.
+A Software Bill of Materials functions as a formal, structured inventory of software components and dependencies, detailing their supply chain relationships. It matters because modern applications inherit extensive transitive vulnerabilities from open-source packages, making manual tracking impossible. It works by automatically parsing build manifests to generate cryptographic hashes and version identifiers for every integrated library, creating a machine-readable dependency tree. In practice, security teams use SBOMs during CI pipeline executions to instantly cross-reference newly disclosed zero-day vulnerabilities against active production deployments without requiring manual code audits.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#081713"/>
+    <stop offset="0%" stop-color="#17190C"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#34D399"/>
-    <stop offset="100%" stop-color="#22D3EE"/>
+    <stop offset="0%" stop-color="#FBBF24"/>
+    <stop offset="100%" stop-color="#34D399"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#34D399" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#FBBF24" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -73,14 +73,14 @@ Fully homomorphic encryption allows arbitrary computations on ciphertext without
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="1000"
+<rect width="1200" height="1017"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="1000"
+<rect width="1200" height="1017"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="1000"
+<rect x="0" y="0" width="7" height="1017"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,15 +89,15 @@ Fully homomorphic encryption allows arbitrary computations on ciphertext without
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="1087" cy="179" r="2" fill="#34D399" opacity=".4"/><circle cx="1114" cy="74" r="2" fill="#34D399" opacity=".4"/><circle cx="997" cy="224" r="2" fill="#34D399" opacity=".4"/><circle cx="921" cy="27" r="1" fill="#34D399" opacity=".4"/><circle cx="1038" cy="33" r="2" fill="#34D399" opacity=".4"/><circle cx="1115" cy="138" r="2" fill="#34D399" opacity=".4"/><circle cx="958" cy="147" r="2" fill="#34D399" opacity=".4"/><circle cx="1087" cy="45" r="1" fill="#34D399" opacity=".4"/><circle cx="1082" cy="151" r="1" fill="#34D399" opacity=".4"/><circle cx="1094" cy="102" r="1" fill="#34D399" opacity=".4"/><circle cx="1040" cy="52" r="1" fill="#34D399" opacity=".4"/><circle cx="970" cy="77" r="1" fill="#34D399" opacity=".4"/><circle cx="967" cy="115" r="1" fill="#34D399" opacity=".4"/><circle cx="1047" cy="46" r="1" fill="#34D399" opacity=".4"/><circle cx="1049" cy="92" r="1" fill="#34D399" opacity=".4"/>
+  <circle cx="1048" cy="112" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1086" cy="225" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1066" cy="49" r="1" fill="#FBBF24" opacity=".4"/><circle cx="977" cy="92" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1000" cy="247" r="1" fill="#FBBF24" opacity=".4"/><circle cx="884" cy="99" r="1" fill="#FBBF24" opacity=".4"/><circle cx="973" cy="222" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1115" cy="74" r="2" fill="#FBBF24" opacity=".4"/><circle cx="919" cy="239" r="2" fill="#FBBF24" opacity=".4"/><circle cx="964" cy="129" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1079" cy="174" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1126" cy="213" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1066" cy="233" r="1" fill="#FBBF24" opacity=".4"/><circle cx="966" cy="199" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1062" cy="72" r="2" fill="#FBBF24" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#34D399" fill-opacity=".055" stroke="#34D399" stroke-width="3"/>
-<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#22D3EE" stroke-width="3.5"/>
-<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#22D3EE" stroke-width="3.5"/>
-<circle cx="990" cy="151" r="3" fill="#22D3EE"/>
+  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#FBBF24" fill-opacity=".055" stroke="#FBBF24" stroke-width="3"/>
+<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#34D399" stroke-width="3.5"/>
+<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#34D399" stroke-width="3.5"/>
+<circle cx="990" cy="151" r="3" fill="#34D399"/>
 </g>
 
 <!-- Header -->
@@ -109,7 +109,7 @@ Fully homomorphic encryption allows arbitrary computations on ciphertext without
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#34D399"> / </tspan>
+    <tspan fill="#FBBF24"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -121,41 +121,41 @@ Fully homomorphic encryption allows arbitrary computations on ciphertext without
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#34D399">
+    fill="#FBBF24">
     CYBERSECURITY
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating State Exploitation with</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Homomorphic Encryption</text>
+  <text x="76" y="204" font-size="34" font-weight="700" fill="#F8FAFC">Mitigating Supply Chain</text>
+<text x="76" y="253" font-size="34" font-weight="700" fill="#F8FAFC">Vulnerabilities with Software Bill</text>
+<text x="76" y="302" font-size="34" font-weight="700" fill="#F8FAFC">of Materials</text>
 
   <!-- Divider -->
-  <line x1="76" y1="298"
-    x2="1124" y2="298"
+  <line x1="76" y1="347"
+    x2="1124" y2="347"
     stroke="#64748B"
     stroke-width="1"
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Fully homomorphic encryption allows arbitrary computations on ciphertext without requiring</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">decryption first. This paradigm matters because it fundamentally secures sensitive data during</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">third-party cloud processing, ensuring confidentiality even if the hosting infrastructure is</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">entirely compromised. It works by applying algebraic structures like lattice-based cryptography,</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">where mathematical operations performed on encrypted ciphertexts yield an encrypted result that,</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">when decrypted, matches the output of operations performed on plaintext. A practical use case is</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">privacy-preserving machine learning inference, where a client submits encrypted medical data to a</text>
-<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">cloud diagnostic model, receives an encrypted prediction, and decrypts the result locally without</text>
-<text x="76" y="614" font-size="18" font-weight="400" fill="#CBD5E1">the cloud provider ever accessing the raw data.</text>
+  <text x="76" y="407" font-size="18" font-weight="400" fill="#CBD5E1">A Software Bill of Materials functions as a formal, structured inventory of software components</text>
+<text x="76" y="439" font-size="18" font-weight="400" fill="#CBD5E1">and dependencies, detailing their supply chain relationships. It matters because modern</text>
+<text x="76" y="471" font-size="18" font-weight="400" fill="#CBD5E1">applications inherit extensive transitive vulnerabilities from open-source packages, making manual</text>
+<text x="76" y="503" font-size="18" font-weight="400" fill="#CBD5E1">tracking impossible. It works by automatically parsing build manifests to generate cryptographic</text>
+<text x="76" y="535" font-size="18" font-weight="400" fill="#CBD5E1">hashes and version identifiers for every integrated library, creating a machine-readable</text>
+<text x="76" y="567" font-size="18" font-weight="400" fill="#CBD5E1">dependency tree. In practice, security teams use SBOMs during CI pipeline executions to instantly</text>
+<text x="76" y="599" font-size="18" font-weight="400" fill="#CBD5E1">cross-reference newly disclosed zero-day vulnerabilities against active production deployments</text>
+<text x="76" y="631" font-size="18" font-weight="400" fill="#CBD5E1">without requiring manual code audits.</text>
 
   <!-- Takeaway panel -->
-  <rect x="76" y="672"
+  <rect x="76" y="689"
     width="1048"
     height="175"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
-  <rect x="76" y="672"
+  <rect x="76" y="689"
     width="4"
     height="175"
     rx="2"
@@ -163,42 +163,42 @@ Fully homomorphic encryption allows arbitrary computations on ciphertext without
     class="accent-line"/>
 
   <text x="101"
-    y="712"
+    y="729"
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#34D399">
+    fill="#FBBF24">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="759" font-size="17" font-weight="600" fill="#F8FAFC">Adopt homomorphic encryption to process sensitive user data in untrusted cloud</text>
-<text x="101" y="787" font-size="17" font-weight="600" fill="#F8FAFC">environments, completely eliminating exposure risks while preserving application</text>
-<text x="101" y="815" font-size="17" font-weight="600" fill="#F8FAFC">functionality and regulatory compliance.</text>
+  <text x="101" y="776" font-size="17" font-weight="600" fill="#F8FAFC">Integrate automated SBOM generation directly into your continuous integration pipeline</text>
+<text x="101" y="804" font-size="17" font-weight="600" fill="#F8FAFC">to achieve real-time visibility into transitive dependencies and accelerate</text>
+<text x="101" y="832" font-size="17" font-weight="600" fill="#F8FAFC">vulnerability remediation workflows.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="889"
-    x2="1124" y2="889"
+  <line x1="76" y1="906"
+    x2="1124" y2="906"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="932"
+  <text x="76" y="949"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="932"
+  <text x="1124" y="949"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-08 04:32:29 · DHAKA
+    UPDATED 2026-12-08 16:00:19 · DHAKA
   </text>
 
-  <text x="76" y="959"
+  <text x="76" y="976"
     font-size="10"
     letter-spacing="1.2"
-    fill="#34D399">
+    fill="#FBBF24">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 
