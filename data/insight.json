@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating Supply Chain Vulnerabilities with Software Bill of Materials",
-  "category": "Cybersecurity",
-  "explanation": "A Software Bill of Materials functions as a formal, structured inventory of software components and dependencies, detailing their supply chain relationships. It matters because modern applications inherit extensive transitive vulnerabilities from open-source packages, making manual tracking impossible. It works by automatically parsing build manifests to generate cryptographic hashes and version identifiers for every integrated library, creating a machine-readable dependency tree. In practice, security teams use SBOMs during CI pipeline executions to instantly cross-reference newly disclosed zero-day vulnerabilities against active production deployments without requiring manual code audits.",
-  "takeaway": "Integrate automated SBOM generation directly into your continuous integration pipeline to achieve real-time visibility into transitive dependencies and accelerate vulnerability remediation workflows.",
-  "published_at": "2026-12-08 16:00:19",
+  "title": "Mitigating Race Conditions with Software Transactional Memory",
+  "category": "Software Engineering",
+  "explanation": "Software Transactional Memory simplifies concurrent programming by treating memory updates like database transactions. It matters because traditional lock-based synchronization frequently introduces deadlocks, priority inversions, and scaling bottlenecks under high thread contention. It works by executing critical sections in an isolated thread-local buffer, tracking read and write sets dynamically. If no conflicting memory modifications occur from other threads during execution, the transaction commits atomically; otherwise, it automatically aborts and retries. A practical real-world use case involves high-throughput in-memory caching systems where multiple background workers concurrently mutate shared state without explicit mutex management.",
+  "takeaway": "Adopt Software Transactional Memory to eliminate manual lock management, prevent deadlocks, and simplify thread-safe state mutations in highly concurrent systems.",
+  "published_at": "2026-12-09 05:11:25",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261208160019",
+  "cache_token": "20261209051125",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Enforcing Protocol Invariants with Session Types",
     "Mitigating DOM-Based XSS with Trusted Types",
     "Mitigating Insecure Deserialization with Object Type Tagging",
     "Enforcing Architectural Boundaries with Dependency Directed Acyclicity",
@@ -29,6 +28,7 @@
     "Mitigating Distributed Deadlocks with Wait-For Graph Analysis",
     "Mitigating State Inconsistency with Functional Reactive Programming",
     "Mitigating State Exploitation with Homomorphic Encryption",
-    "Mitigating Supply Chain Vulnerabilities with Software Bill of Materials"
+    "Mitigating Supply Chain Vulnerabilities with Software Bill of Materials",
+    "Mitigating Race Conditions with Software Transactional Memory"
   ]
 }
