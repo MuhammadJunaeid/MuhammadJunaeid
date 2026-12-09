@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="940"
-viewBox="0 0 1200 940"
+height="936"
+viewBox="0 0 1200 936"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Race Conditions with Software Transactional Memory</title>
+<title id="svg-title">Mitigating Concurrency Bottlenecks with Rust Ownership and Send Sync</title>
 
 <desc id="svg-description">
-Software Transactional Memory simplifies concurrent programming by treating memory updates like database transactions. It matters because traditional lock-based synchronization frequently introduces deadlocks, priority inversions, and scaling bottlenecks under high thread contention. It works by executing critical sections in an isolated thread-local buffer, tracking read and write sets dynamically. If no conflicting memory modifications occur from other threads during execution, the transaction commits atomically; otherwise, it automatically aborts and retries. A practical real-world use case involves high-throughput in-memory caching systems where multiple background workers concurrently mutate shared state without explicit mutex management.
+Safe concurrent programming traditionally forces a difficult choice between data races and runtime overhead from garbage collection or locks. Rust eliminates this dilemma at compile time through the ownership model and the Send and Sync marker traits. The Send trait indicates that ownership of a type can be safely transferred across thread boundaries, while Sync ensures that references to a type can be safely shared between multiple threads. By enforcing these constraints statically during compilation, the type system prevents data races before code execution begins, maximizing throughput without requiring heavy locking primitives.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#100D20"/>
+    <stop offset="0%" stop-color="#091625"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#A78BFA"/>
-    <stop offset="100%" stop-color="#22D3EE"/>
+    <stop offset="0%" stop-color="#60A5FA"/>
+    <stop offset="100%" stop-color="#34D399"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#A78BFA" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#60A5FA" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -73,14 +73,14 @@ Software Transactional Memory simplifies concurrent programming by treating memo
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="940"
+<rect width="1200" height="936"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="940"
+<rect width="1200" height="936"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="940"
+<rect x="0" y="0" width="7" height="936"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,16 +89,16 @@ Software Transactional Memory simplifies concurrent programming by treating memo
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="967" cy="204" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1019" cy="230" r="2" fill="#A78BFA" opacity=".4"/><circle cx="996" cy="134" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1006" cy="83" r="1" fill="#A78BFA" opacity=".4"/><circle cx="985" cy="86" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1053" cy="30" r="1" fill="#A78BFA" opacity=".4"/><circle cx="939" cy="228" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1018" cy="154" r="1" fill="#A78BFA" opacity=".4"/><circle cx="872" cy="197" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1134" cy="71" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1100" cy="92" r="2" fill="#A78BFA" opacity=".4"/><circle cx="853" cy="43" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1070" cy="110" r="1" fill="#A78BFA" opacity=".4"/><circle cx="903" cy="38" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1076" cy="85" r="1" fill="#A78BFA" opacity=".4"/>
+  <circle cx="955" cy="64" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1149" cy="112" r="1" fill="#60A5FA" opacity=".4"/><circle cx="932" cy="224" r="2" fill="#60A5FA" opacity=".4"/><circle cx="924" cy="223" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1053" cy="96" r="2" fill="#60A5FA" opacity=".4"/><circle cx="998" cy="251" r="1" fill="#60A5FA" opacity=".4"/><circle cx="898" cy="204" r="2" fill="#60A5FA" opacity=".4"/><circle cx="961" cy="55" r="2" fill="#60A5FA" opacity=".4"/><circle cx="984" cy="90" r="2" fill="#60A5FA" opacity=".4"/><circle cx="987" cy="208" r="1" fill="#60A5FA" opacity=".4"/><circle cx="910" cy="207" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1076" cy="245" r="2" fill="#60A5FA" opacity=".4"/><circle cx="863" cy="190" r="2" fill="#60A5FA" opacity=".4"/><circle cx="956" cy="227" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1047" cy="255" r="2" fill="#60A5FA" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <rect x="900" y="75" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#A78BFA" stroke-width="2"/>
-<rect x="1000" y="75" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#22D3EE" stroke-width="2"/>
-<rect x="900" y="170" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#A78BFA" stroke-width="2"/>
-<rect x="1000" y="170" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#22D3EE" stroke-width="2"/>
-<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#A78BFA" stroke-width="2" fill="none"/>
+  <rect x="900" y="75" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#60A5FA" stroke-width="2"/>
+<rect x="1000" y="75" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#34D399" stroke-width="2"/>
+<rect x="900" y="170" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#60A5FA" stroke-width="2"/>
+<rect x="1000" y="170" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#34D399" stroke-width="2"/>
+<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#60A5FA" stroke-width="2" fill="none"/>
 </g>
 
 <!-- Header -->
@@ -110,7 +110,7 @@ Software Transactional Memory simplifies concurrent programming by treating memo
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#A78BFA"> / </tspan>
+    <tspan fill="#60A5FA"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -122,13 +122,13 @@ Software Transactional Memory simplifies concurrent programming by treating memo
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#A78BFA">
+    fill="#60A5FA">
     SOFTWARE ENGINEERING
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Race Conditions with</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Software Transactional Memory</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Concurrency Bottlenecks</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">with Rust Ownership and Send Sync</text>
 
   <!-- Divider -->
   <line x1="76" y1="298"
@@ -138,66 +138,66 @@ Software Transactional Memory simplifies concurrent programming by treating memo
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Software Transactional Memory simplifies concurrent programming by treating memory updates like</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">database transactions. It matters because traditional lock-based synchronization frequently</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">introduces deadlocks, priority inversions, and scaling bottlenecks under high thread contention.</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">It works by executing critical sections in an isolated thread-local buffer, tracking read and</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">write sets dynamically. If no conflicting memory modifications occur from other threads during</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">execution, the transaction commits atomically; otherwise, it automatically aborts and retries. A</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">practical real-world use case involves high-throughput in-memory caching systems where multiple</text>
-<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">background workers concurrently mutate shared state without explicit mutex management.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Safe concurrent programming traditionally forces a difficult choice between data races and runtime</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">overhead from garbage collection or locks. Rust eliminates this dilemma at compile time through</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">the ownership model and the Send and Sync marker traits. The Send trait indicates that ownership</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">of a type can be safely transferred across thread boundaries, while Sync ensures that references</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">to a type can be safely shared between multiple threads. By enforcing these constraints statically</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">during compilation, the type system prevents data races before code execution begins, maximizing</text>
+<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">throughput without requiring heavy locking primitives.</text>
 
   <!-- Takeaway panel -->
-  <rect x="76" y="640"
+  <rect x="76" y="608"
     width="1048"
-    height="147"
+    height="175"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
-  <rect x="76" y="640"
+  <rect x="76" y="608"
     width="4"
-    height="147"
+    height="175"
     rx="2"
     fill="url(#accent)"
     class="accent-line"/>
 
   <text x="101"
-    y="680"
+    y="648"
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#A78BFA">
+    fill="#60A5FA">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="727" font-size="17" font-weight="600" fill="#F8FAFC">Adopt Software Transactional Memory to eliminate manual lock management, prevent</text>
-<text x="101" y="755" font-size="17" font-weight="600" fill="#F8FAFC">deadlocks, and simplify thread-safe state mutations in highly concurrent systems.</text>
+  <text x="101" y="695" font-size="17" font-weight="600" fill="#F8FAFC">Leverage Rust marker traits to guarantee thread safety at compile time, eliminating data</text>
+<text x="101" y="723" font-size="17" font-weight="600" fill="#F8FAFC">races and unlocking high-performance concurrent systems without runtime synchronization</text>
+<text x="101" y="751" font-size="17" font-weight="600" fill="#F8FAFC">overhead.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="829"
-    x2="1124" y2="829"
+  <line x1="76" y1="825"
+    x2="1124" y2="825"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="872"
+  <text x="76" y="868"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="872"
+  <text x="1124" y="868"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-09 05:11:25 · DHAKA
+    UPDATED 2026-12-09 15:58:14 · DHAKA
   </text>
 
-  <text x="76" y="899"
+  <text x="76" y="895"
     font-size="10"
     letter-spacing="1.2"
-    fill="#A78BFA">
+    fill="#60A5FA">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 
