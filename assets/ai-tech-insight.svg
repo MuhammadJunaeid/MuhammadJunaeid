@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="968"
-viewBox="0 0 1200 968"
+height="989"
+viewBox="0 0 1200 989"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating API Latency with Edge Compute Caching</title>
+<title id="svg-title">Mitigating Serialization Vulnerabilities with Safe Schema-Driven Deserialization</title>
 
 <desc id="svg-description">
-Edge compute caching moves data storage and processing from centralized servers to nodes physically closer to end users. This architecture matters because it drastically reduces network latency and minimizes origin server load during traffic spikes. It works by intercepting client requests at distributed points of presence, serving static assets directly, and executing lightweight serverless functions to dynamically assemble personalized content from cached micro-fragments. A practical real-world use case involves global e-commerce platforms caching localized product catalogs and pricing tiers at regional edge locations to ensure sub-millisecond page rendering.
+Safe schema-driven deserialization protects applications by enforcing strict type definitions before instantiating objects from untrusted byte streams. Traditional deserialization routines often allow dynamic class loading, which threat actors exploit to achieve remote code execution via malicious payloads. This approach matters because it closes critical vulnerability vectors inherent in complex object graphs. It works by intercepting the parsing pipeline, validating incoming data structures against a cryptographically signed schema, and rejecting unexpected types or methods before memory allocation occurs. A real-world use case involves hardening microservices that ingest serialized Java or Python objects across network boundaries.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#081625"/>
+    <stop offset="0%" stop-color="#081713"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#38BDF8"/>
-    <stop offset="100%" stop-color="#818CF8"/>
+    <stop offset="0%" stop-color="#34D399"/>
+    <stop offset="100%" stop-color="#22D3EE"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#38BDF8" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#34D399" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -73,14 +73,14 @@ Edge compute caching moves data storage and processing from centralized servers 
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="968"
+<rect width="1200" height="989"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="968"
+<rect width="1200" height="989"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="968"
+<rect x="0" y="0" width="7" height="989"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,13 +89,15 @@ Edge compute caching moves data storage and processing from centralized servers 
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="1089" cy="255" r="1" fill="#38BDF8" opacity=".4"/><circle cx="1069" cy="192" r="1" fill="#38BDF8" opacity=".4"/><circle cx="979" cy="37" r="1" fill="#38BDF8" opacity=".4"/><circle cx="985" cy="147" r="1" fill="#38BDF8" opacity=".4"/><circle cx="1102" cy="121" r="2" fill="#38BDF8" opacity=".4"/><circle cx="908" cy="199" r="1" fill="#38BDF8" opacity=".4"/><circle cx="974" cy="35" r="2" fill="#38BDF8" opacity=".4"/><circle cx="866" cy="56" r="1" fill="#38BDF8" opacity=".4"/><circle cx="1017" cy="84" r="1" fill="#38BDF8" opacity=".4"/><circle cx="914" cy="120" r="2" fill="#38BDF8" opacity=".4"/><circle cx="917" cy="241" r="1" fill="#38BDF8" opacity=".4"/><circle cx="914" cy="103" r="2" fill="#38BDF8" opacity=".4"/><circle cx="961" cy="62" r="2" fill="#38BDF8" opacity=".4"/><circle cx="967" cy="65" r="2" fill="#38BDF8" opacity=".4"/><circle cx="1081" cy="152" r="2" fill="#38BDF8" opacity=".4"/>
+  <circle cx="990" cy="63" r="1" fill="#34D399" opacity=".4"/><circle cx="1048" cy="238" r="2" fill="#34D399" opacity=".4"/><circle cx="922" cy="56" r="1" fill="#34D399" opacity=".4"/><circle cx="943" cy="108" r="2" fill="#34D399" opacity=".4"/><circle cx="979" cy="60" r="1" fill="#34D399" opacity=".4"/><circle cx="1062" cy="45" r="2" fill="#34D399" opacity=".4"/><circle cx="1095" cy="29" r="2" fill="#34D399" opacity=".4"/><circle cx="886" cy="114" r="1" fill="#34D399" opacity=".4"/><circle cx="1080" cy="184" r="1" fill="#34D399" opacity=".4"/><circle cx="1011" cy="221" r="2" fill="#34D399" opacity=".4"/><circle cx="939" cy="180" r="1" fill="#34D399" opacity=".4"/><circle cx="1054" cy="108" r="1" fill="#34D399" opacity=".4"/><circle cx="893" cy="176" r="1" fill="#34D399" opacity=".4"/><circle cx="1133" cy="176" r="2" fill="#34D399" opacity=".4"/><circle cx="893" cy="75" r="2" fill="#34D399" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <path d="M905 165 A35 35 0 0 1 944 120 A55 55 0 0 1 1040 110 A40 40 0 0 1 1070 170 Z" fill="#38BDF8" fill-opacity=".10" stroke="#818CF8" stroke-width="3"/>
-<path d="M990 140 V185 M970 165 L990 185 L1010 165" fill="none" stroke="#818CF8" stroke-width="3" stroke-linecap="round"/>
+  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#34D399" fill-opacity=".055" stroke="#34D399" stroke-width="3"/>
+<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#22D3EE" stroke-width="3.5"/>
+<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#22D3EE" stroke-width="3.5"/>
+<circle cx="990" cy="151" r="3" fill="#22D3EE"/>
 </g>
 
 <!-- Header -->
@@ -107,7 +109,7 @@ Edge compute caching moves data storage and processing from centralized servers 
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#38BDF8"> / </tspan>
+    <tspan fill="#34D399"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -119,83 +121,83 @@ Edge compute caching moves data storage and processing from centralized servers 
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#38BDF8">
-    CLOUD COMPUTING
+    fill="#34D399">
+    CYBERSECURITY
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating API Latency with Edge</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Compute Caching</text>
+  <text x="76" y="204" font-size="34" font-weight="700" fill="#F8FAFC">Mitigating Serialization</text>
+<text x="76" y="253" font-size="34" font-weight="700" fill="#F8FAFC">Vulnerabilities with Safe</text>
+<text x="76" y="302" font-size="34" font-weight="700" fill="#F8FAFC">Schema-Driven Deserialization</text>
 
   <!-- Divider -->
-  <line x1="76" y1="298"
-    x2="1124" y2="298"
+  <line x1="76" y1="347"
+    x2="1124" y2="347"
     stroke="#64748B"
     stroke-width="1"
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Edge compute caching moves data storage and processing from centralized servers to nodes</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">physically closer to end users. This architecture matters because it drastically reduces network</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">latency and minimizes origin server load during traffic spikes. It works by intercepting client</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">requests at distributed points of presence, serving static assets directly, and executing</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">lightweight serverless functions to dynamically assemble personalized content from cached</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">micro-fragments. A practical real-world use case involves global e-commerce platforms caching</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">localized product catalogs and pricing tiers at regional edge locations to ensure sub-millisecond</text>
-<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">page rendering.</text>
+  <text x="76" y="407" font-size="18" font-weight="400" fill="#CBD5E1">Safe schema-driven deserialization protects applications by enforcing strict type definitions</text>
+<text x="76" y="439" font-size="18" font-weight="400" fill="#CBD5E1">before instantiating objects from untrusted byte streams. Traditional deserialization routines</text>
+<text x="76" y="471" font-size="18" font-weight="400" fill="#CBD5E1">often allow dynamic class loading, which threat actors exploit to achieve remote code execution</text>
+<text x="76" y="503" font-size="18" font-weight="400" fill="#CBD5E1">via malicious payloads. This approach matters because it closes critical vulnerability vectors</text>
+<text x="76" y="535" font-size="18" font-weight="400" fill="#CBD5E1">inherent in complex object graphs. It works by intercepting the parsing pipeline, validating</text>
+<text x="76" y="567" font-size="18" font-weight="400" fill="#CBD5E1">incoming data structures against a cryptographically signed schema, and rejecting unexpected types</text>
+<text x="76" y="599" font-size="18" font-weight="400" fill="#CBD5E1">or methods before memory allocation occurs. A real-world use case involves hardening microservices</text>
+<text x="76" y="631" font-size="18" font-weight="400" fill="#CBD5E1">that ingest serialized Java or Python objects across network boundaries.</text>
 
   <!-- Takeaway panel -->
-  <rect x="76" y="640"
+  <rect x="76" y="689"
     width="1048"
-    height="175"
+    height="147"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
-  <rect x="76" y="640"
+  <rect x="76" y="689"
     width="4"
-    height="175"
+    height="147"
     rx="2"
     fill="url(#accent)"
     class="accent-line"/>
 
   <text x="101"
-    y="680"
+    y="729"
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#38BDF8">
+    fill="#34D399">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="727" font-size="17" font-weight="600" fill="#F8FAFC">Leveraging edge compute caching decouples geographic distance from application</text>
-<text x="101" y="755" font-size="17" font-weight="600" fill="#F8FAFC">performance, ensuring resilient, low-latency user experiences across distributed global</text>
-<text x="101" y="783" font-size="17" font-weight="600" fill="#F8FAFC">infrastructure.</text>
+  <text x="101" y="776" font-size="17" font-weight="600" fill="#F8FAFC">Enforce strict schema validation at system boundaries to neutralize remote code</text>
+<text x="101" y="804" font-size="17" font-weight="600" fill="#F8FAFC">execution risks hidden within complex serialized payloads.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="857"
-    x2="1124" y2="857"
+  <line x1="76" y1="878"
+    x2="1124" y2="878"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="900"
+  <text x="76" y="921"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="900"
+  <text x="1124" y="921"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-10 08:30:50 · DHAKA
+    UPDATED 2026-12-10 23:47:35 · DHAKA
   </text>
 
-  <text x="76" y="927"
+  <text x="76" y="948"
     font-size="10"
     letter-spacing="1.2"
-    fill="#38BDF8">
+    fill="#34D399">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 
