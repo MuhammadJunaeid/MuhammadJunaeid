@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating Concurrency Bottlenecks with Rust Ownership and Send Sync",
-  "category": "Software Engineering",
-  "explanation": "Safe concurrent programming traditionally forces a difficult choice between data races and runtime overhead from garbage collection or locks. Rust eliminates this dilemma at compile time through the ownership model and the Send and Sync marker traits. The Send trait indicates that ownership of a type can be safely transferred across thread boundaries, while Sync ensures that references to a type can be safely shared between multiple threads. By enforcing these constraints statically during compilation, the type system prevents data races before code execution begins, maximizing throughput without requiring heavy locking primitives.",
-  "takeaway": "Leverage Rust marker traits to guarantee thread safety at compile time, eliminating data races and unlocking high-performance concurrent systems without runtime synchronization overhead.",
-  "published_at": "2026-12-09 15:58:14",
+  "title": "Mitigating API Latency with Edge Compute Caching",
+  "category": "Cloud Computing",
+  "explanation": "Edge compute caching moves data storage and processing from centralized servers to nodes physically closer to end users. This architecture matters because it drastically reduces network latency and minimizes origin server load during traffic spikes. It works by intercepting client requests at distributed points of presence, serving static assets directly, and executing lightweight serverless functions to dynamically assemble personalized content from cached micro-fragments. A practical real-world use case involves global e-commerce platforms caching localized product catalogs and pricing tiers at regional edge locations to ensure sub-millisecond page rendering.",
+  "takeaway": "Leveraging edge compute caching decouples geographic distance from application performance, ensuring resilient, low-latency user experiences across distributed global infrastructure.",
+  "published_at": "2026-12-10 08:30:50",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261209155814",
+  "cache_token": "20261210083050",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Mitigating Insecure Deserialization with Object Type Tagging",
     "Enforcing Architectural Boundaries with Dependency Directed Acyclicity",
     "Enforcing Access Control with Attribute-Based Encryption",
     "Mitigating State Drift with Reconciliation Loops",
@@ -29,6 +28,7 @@
     "Mitigating State Exploitation with Homomorphic Encryption",
     "Mitigating Supply Chain Vulnerabilities with Software Bill of Materials",
     "Mitigating Race Conditions with Software Transactional Memory",
-    "Mitigating Concurrency Bottlenecks with Rust Ownership and Send Sync"
+    "Mitigating Concurrency Bottlenecks with Rust Ownership and Send Sync",
+    "Mitigating API Latency with Edge Compute Caching"
   ]
 }
