@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating Privilege Escalation with Capability-Based Access Control",
-  "category": "Cybersecurity",
-  "explanation": "Capability-based access control shifts authorization from identity-based permissions to unforgeable tokens representing explicit rights to specific resources. This matters because traditional Access Control Lists suffer from the confused deputy problem, where a program is tricked into misusing its authority. It works by decoupling authority from the execution context; a process can only perform operations on objects for which it holds a valid, cryptographically bound capability reference. A practical use case involves microservice architectures, where internal APIs pass cryptographically signed capability tokens rather than trusting ambient user sessions, thereby limiting lateral movement during a security breach.",
-  "takeaway": "Adopt capability-based authorization tokens in distributed architectures to eliminate ambient authority vulnerabilities and enforce strict, principle-of-least-privilege boundaries across services.",
-  "published_at": "2026-12-12 08:19:50",
+  "title": "Mitigating State Divergence with Event Sourcing",
+  "category": "Software Engineering",
+  "explanation": "Event sourcing reimagines data persistence by storing every state change as an immutable sequence of domain events rather than overwriting current record values. This architecture matters because it provides a complete, verifiable audit trail, simplifies temporal debugging, and enables deterministic system state reconstruction at any historical point in time. It works by appending append-only event logs to an event store, which downstream projection handlers then consume to build optimized read models asynchronously. A practical use case is financial ledger systems, where exact chronological transaction histories are legally required to prevent balance discrepancies and resolve concurrent write conflicts.",
+  "takeaway": "Adopt event sourcing to transform fragile CRUD databases into robust, auditable systems where history is immutable and state is always reliably reproducible.",
+  "published_at": "2026-12-12 23:47:11",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261212081950",
+  "cache_token": "20261212234711",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Mitigating Prompt Injection via Structural Output Enforcing",
     "Mitigating Byzantine Failures with Practical Byzantine Fault Tolerance",
     "Enforcing Protocol Invariants with Linear Types",
     "Mitigating Cache Poisoning with Cryptographic Request Smuggling Prevention",
@@ -29,6 +28,7 @@
     "Mitigating API Latency with Edge Compute Caching",
     "Mitigating Serialization Vulnerabilities with Safe Schema-Driven Deserialization",
     "Mitigating Single Points of Failure with CRDTs",
-    "Mitigating Privilege Escalation with Capability-Based Access Control"
+    "Mitigating Privilege Escalation with Capability-Based Access Control",
+    "Mitigating State Divergence with Event Sourcing"
   ]
 }
