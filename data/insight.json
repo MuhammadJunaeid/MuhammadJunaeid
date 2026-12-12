@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating Single Points of Failure with CRDTs",
-  "category": "Software Engineering",
-  "explanation": "Conflict-free Replicated Data Types enable distributed systems to maintain data consistency across multiple nodes without requiring central coordination or distributed locks. By structuring data types to obey algebraic lattice properties, concurrent updates on disparate replicas merge deterministically and autonomously. This mathematical guarantee eliminates single points of failure and reduces network latency, allowing applications to achieve high availability and seamless offline-first synchronization. Developers implement CRDTs to build resilient real-time collaborative editing platforms and multi-region databases that gracefully handle partitions and eventual consistency.",
-  "takeaway": "Adopt Conflict-free Replicated Data Types to build resilient, distributed systems that achieve autonomous state synchronization without relying on costly consensus protocols or risking catastrophic partition failures.",
-  "published_at": "2026-12-11 14:57:15",
+  "title": "Mitigating Privilege Escalation with Capability-Based Access Control",
+  "category": "Cybersecurity",
+  "explanation": "Capability-based access control shifts authorization from identity-based permissions to unforgeable tokens representing explicit rights to specific resources. This matters because traditional Access Control Lists suffer from the confused deputy problem, where a program is tricked into misusing its authority. It works by decoupling authority from the execution context; a process can only perform operations on objects for which it holds a valid, cryptographically bound capability reference. A practical use case involves microservice architectures, where internal APIs pass cryptographically signed capability tokens rather than trusting ambient user sessions, thereby limiting lateral movement during a security breach.",
+  "takeaway": "Adopt capability-based authorization tokens in distributed architectures to eliminate ambient authority vulnerabilities and enforce strict, principle-of-least-privilege boundaries across services.",
+  "published_at": "2026-12-12 08:19:50",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261211145715",
+  "cache_token": "20261212081950",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Mitigating State Drift with Reconciliation Loops",
     "Mitigating Prompt Injection via Structural Output Enforcing",
     "Mitigating Byzantine Failures with Practical Byzantine Fault Tolerance",
     "Enforcing Protocol Invariants with Linear Types",
@@ -29,6 +28,7 @@
     "Mitigating Concurrency Bottlenecks with Rust Ownership and Send Sync",
     "Mitigating API Latency with Edge Compute Caching",
     "Mitigating Serialization Vulnerabilities with Safe Schema-Driven Deserialization",
-    "Mitigating Single Points of Failure with CRDTs"
+    "Mitigating Single Points of Failure with CRDTs",
+    "Mitigating Privilege Escalation with Capability-Based Access Control"
   ]
 }

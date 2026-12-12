@@ -6,26 +6,26 @@ preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Single Points of Failure with CRDTs</title>
+<title id="svg-title">Mitigating Privilege Escalation with Capability-Based Access Control</title>
 
 <desc id="svg-description">
-Conflict-free Replicated Data Types enable distributed systems to maintain data consistency across multiple nodes without requiring central coordination or distributed locks. By structuring data types to obey algebraic lattice properties, concurrent updates on disparate replicas merge deterministically and autonomously. This mathematical guarantee eliminates single points of failure and reduces network latency, allowing applications to achieve high availability and seamless offline-first synchronization. Developers implement CRDTs to build resilient real-time collaborative editing platforms and multi-region databases that gracefully handle partitions and eventual consistency.
+Capability-based access control shifts authorization from identity-based permissions to unforgeable tokens representing explicit rights to specific resources. This matters because traditional Access Control Lists suffer from the confused deputy problem, where a program is tricked into misusing its authority. It works by decoupling authority from the execution context; a process can only perform operations on objects for which it holds a valid, cryptographically bound capability reference. A practical use case involves microservice architectures, where internal APIs pass cryptographically signed capability tokens rather than trusting ambient user sessions, thereby limiting lateral movement during a security breach.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#100D20"/>
+    <stop offset="0%" stop-color="#071A1A"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#A78BFA"/>
-    <stop offset="100%" stop-color="#22D3EE"/>
+    <stop offset="0%" stop-color="#2DD4BF"/>
+    <stop offset="100%" stop-color="#60A5FA"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#A78BFA" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#2DD4BF" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -89,16 +89,15 @@ Conflict-free Replicated Data Types enable distributed systems to maintain data 
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="1057" cy="178" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1102" cy="194" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1037" cy="143" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1082" cy="152" r="2" fill="#A78BFA" opacity=".4"/><circle cx="949" cy="70" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1019" cy="25" r="2" fill="#A78BFA" opacity=".4"/><circle cx="987" cy="157" r="1" fill="#A78BFA" opacity=".4"/><circle cx="969" cy="199" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1081" cy="67" r="1" fill="#A78BFA" opacity=".4"/><circle cx="921" cy="120" r="1" fill="#A78BFA" opacity=".4"/><circle cx="927" cy="246" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1093" cy="140" r="2" fill="#A78BFA" opacity=".4"/><circle cx="892" cy="249" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1063" cy="72" r="2" fill="#A78BFA" opacity=".4"/><circle cx="933" cy="103" r="2" fill="#A78BFA" opacity=".4"/>
+  <circle cx="887" cy="31" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1124" cy="172" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1096" cy="45" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1024" cy="253" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="971" cy="116" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="956" cy="228" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1134" cy="198" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1079" cy="28" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1147" cy="77" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="997" cy="97" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="873" cy="28" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="997" cy="165" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1016" cy="38" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="917" cy="116" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="855" cy="174" r="2" fill="#2DD4BF" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <rect x="900" y="75" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#A78BFA" stroke-width="2"/>
-<rect x="1000" y="75" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#22D3EE" stroke-width="2"/>
-<rect x="900" y="170" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#A78BFA" stroke-width="2"/>
-<rect x="1000" y="170" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#22D3EE" stroke-width="2"/>
-<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#A78BFA" stroke-width="2" fill="none"/>
+  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#2DD4BF" fill-opacity=".055" stroke="#2DD4BF" stroke-width="3"/>
+<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#60A5FA" stroke-width="3.5"/>
+<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#60A5FA" stroke-width="3.5"/>
+<circle cx="990" cy="151" r="3" fill="#60A5FA"/>
 </g>
 
 <!-- Header -->
@@ -110,7 +109,7 @@ Conflict-free Replicated Data Types enable distributed systems to maintain data 
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#A78BFA"> / </tspan>
+    <tspan fill="#2DD4BF"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -122,13 +121,13 @@ Conflict-free Replicated Data Types enable distributed systems to maintain data 
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#A78BFA">
-    SOFTWARE ENGINEERING
+    fill="#2DD4BF">
+    CYBERSECURITY
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Single Points of Failure</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">with CRDTs</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Privilege Escalation with</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Capability-Based Access Control</text>
 
   <!-- Divider -->
   <line x1="76" y1="298"
@@ -138,14 +137,14 @@ Conflict-free Replicated Data Types enable distributed systems to maintain data 
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Conflict-free Replicated Data Types enable distributed systems to maintain data consistency across</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">multiple nodes without requiring central coordination or distributed locks. By structuring data</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">types to obey algebraic lattice properties, concurrent updates on disparate replicas merge</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">deterministically and autonomously. This mathematical guarantee eliminates single points of</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">failure and reduces network latency, allowing applications to achieve high availability and</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">seamless offline-first synchronization. Developers implement CRDTs to build resilient real-time</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">collaborative editing platforms and multi-region databases that gracefully handle partitions and</text>
-<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">eventual consistency.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Capability-based access control shifts authorization from identity-based permissions to</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">unforgeable tokens representing explicit rights to specific resources. This matters because</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">traditional Access Control Lists suffer from the confused deputy problem, where a program is</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">tricked into misusing its authority. It works by decoupling authority from the execution context;</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">a process can only perform operations on objects for which it holds a valid, cryptographically</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">bound capability reference. A practical use case involves microservice architectures, where</text>
+<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">internal APIs pass cryptographically signed capability tokens rather than trusting ambient user</text>
+<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">sessions, thereby limiting lateral movement during a security breach.</text>
 
   <!-- Takeaway panel -->
   <rect x="76" y="640"
@@ -167,13 +166,13 @@ Conflict-free Replicated Data Types enable distributed systems to maintain data 
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#A78BFA">
+    fill="#2DD4BF">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="727" font-size="17" font-weight="600" fill="#F8FAFC">Adopt Conflict-free Replicated Data Types to build resilient, distributed systems that</text>
-<text x="101" y="755" font-size="17" font-weight="600" fill="#F8FAFC">achieve autonomous state synchronization without relying on costly consensus protocols</text>
-<text x="101" y="783" font-size="17" font-weight="600" fill="#F8FAFC">or risking catastrophic partition failures.</text>
+  <text x="101" y="727" font-size="17" font-weight="600" fill="#F8FAFC">Adopt capability-based authorization tokens in distributed architectures to eliminate</text>
+<text x="101" y="755" font-size="17" font-weight="600" fill="#F8FAFC">ambient authority vulnerabilities and enforce strict, principle-of-least-privilege</text>
+<text x="101" y="783" font-size="17" font-weight="600" fill="#F8FAFC">boundaries across services.</text>
 
   <!-- Footer -->
   <line x1="76" y1="857"
@@ -192,13 +191,13 @@ Conflict-free Replicated Data Types enable distributed systems to maintain data 
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-11 14:57:15 · DHAKA
+    UPDATED 2026-12-12 08:19:50 · DHAKA
   </text>
 
   <text x="76" y="927"
     font-size="10"
     letter-spacing="1.2"
-    fill="#A78BFA">
+    fill="#2DD4BF">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 
