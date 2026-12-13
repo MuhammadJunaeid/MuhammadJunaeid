@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating State Divergence with Event Sourcing",
-  "category": "Software Engineering",
-  "explanation": "Event sourcing reimagines data persistence by storing every state change as an immutable sequence of domain events rather than overwriting current record values. This architecture matters because it provides a complete, verifiable audit trail, simplifies temporal debugging, and enables deterministic system state reconstruction at any historical point in time. It works by appending append-only event logs to an event store, which downstream projection handlers then consume to build optimized read models asynchronously. A practical use case is financial ledger systems, where exact chronological transaction histories are legally required to prevent balance discrepancies and resolve concurrent write conflicts.",
-  "takeaway": "Adopt event sourcing to transform fragile CRUD databases into robust, auditable systems where history is immutable and state is always reliably reproducible.",
-  "published_at": "2026-12-12 23:47:11",
+  "title": "Mitigating Spectral Bias in Neural Networks with Neural Tangent Kernels",
+  "category": "Artificial Intelligence",
+  "explanation": "Standard multilayer perceptrons exhibit spectral bias, meaning they learn low-frequency functions significantly faster than high-frequency details. This limitation hinders their ability to model complex signals with sharp boundaries or high-resolution spatial data. By analyzing training dynamics through the lens of Neural Tangent Kernels, researchers can predict how network width and initialization influence gradient descent. Applying Fourier feature mappings to the input coordinates projects low-dimensional data into a higher-frequency domain before network ingestion. This transformation enables standard architectures to bypass spectral bias and successfully capture fine-grained details.",
+  "takeaway": "Injecting Fourier feature positional encodings into network inputs resolves spectral bias, allowing standard neural architectures to accurately model high-frequency details in scientific machine learning and computer graphics tasks.",
+  "published_at": "2026-12-13 13:21:17",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261212234711",
+  "cache_token": "20261213132117",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Mitigating Byzantine Failures with Practical Byzantine Fault Tolerance",
     "Enforcing Protocol Invariants with Linear Types",
     "Mitigating Cache Poisoning with Cryptographic Request Smuggling Prevention",
     "Mitigating Memory Corruption with CheriCaps Capabilities",
@@ -29,6 +28,7 @@
     "Mitigating Serialization Vulnerabilities with Safe Schema-Driven Deserialization",
     "Mitigating Single Points of Failure with CRDTs",
     "Mitigating Privilege Escalation with Capability-Based Access Control",
-    "Mitigating State Divergence with Event Sourcing"
+    "Mitigating State Divergence with Event Sourcing",
+    "Mitigating Spectral Bias in Neural Networks with Neural Tangent Kernels"
   ]
 }
