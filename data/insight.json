@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating Prompt Injection via Dual-LLM Control-Flow Separation",
-  "category": "Artificial Intelligence",
-  "explanation": "Prompt injection exploits the vulnerability where large language models conflate untrusted user data with system instructions. This failure occurs because instruction-following and content-processing share the same semantic space within a single autoregressive pass. Dual-LLM control-flow separation mitigates this by routing untrusted input through a sanitized, restricted parser model before execution. The parser strips executable directives from the payload, transforming malicious instructions into benign inert text data. This structural isolation guarantees that user-provided strings cannot hijack the primary execution graph.",
-  "takeaway": "Architecting strict control-flow boundaries between untrusted inputs and model instructions neutralizes prompt injection vectors by preserving the integrity of system-level execution contexts.",
-  "published_at": "2026-12-14 06:34:55",
+  "title": "Mitigating Undefined Behavior with Rust Safe Lifetimes",
+  "category": "Software Engineering",
+  "explanation": "Rust leverages an affine type system combined with compile-time borrow checking to track variable lifespans and ownership without a runtime garbage collector. By statically enforcing that references cannot outlive the data they point to, the compiler eliminates entire classes of catastrophic vulnerabilities including use-after-free, double-free, and data races. The borrow checker analyzes the abstract syntax tree to construct control-flow graphs, ensuring single mutable alias rules are strictly maintained across lexical scopes before emitting machine code.",
+  "takeaway": "Adopt compile-time ownership tracking to eliminate memory safety vulnerabilities and data races natively without sacrificing systems-level execution performance or introducing runtime garbage collection overhead.",
+  "published_at": "2026-12-15 00:38:30",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261214063455",
+  "cache_token": "20261215003830",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Mitigating Cache Poisoning with Cryptographic Request Smuggling Prevention",
     "Mitigating Memory Corruption with CheriCaps Capabilities",
     "Mitigating Floating-Point Nondeterminism with Stochastic Rounding",
     "Mitigating Timing Attacks with Constant-Time Cryptographic Execution",
@@ -29,6 +28,7 @@
     "Mitigating Privilege Escalation with Capability-Based Access Control",
     "Mitigating State Divergence with Event Sourcing",
     "Mitigating Spectral Bias in Neural Networks with Neural Tangent Kernels",
-    "Mitigating Prompt Injection via Dual-LLM Control-Flow Separation"
+    "Mitigating Prompt Injection via Dual-LLM Control-Flow Separation",
+    "Mitigating Undefined Behavior with Rust Safe Lifetimes"
   ]
 }

@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="936"
-viewBox="0 0 1200 936"
+height="904"
+viewBox="0 0 1200 904"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Prompt Injection via Dual-LLM Control-Flow Separation</title>
+<title id="svg-title">Mitigating Undefined Behavior with Rust Safe Lifetimes</title>
 
 <desc id="svg-description">
-Prompt injection exploits the vulnerability where large language models conflate untrusted user data with system instructions. This failure occurs because instruction-following and content-processing share the same semantic space within a single autoregressive pass. Dual-LLM control-flow separation mitigates this by routing untrusted input through a sanitized, restricted parser model before execution. The parser strips executable directives from the payload, transforming malicious instructions into benign inert text data. This structural isolation guarantees that user-provided strings cannot hijack the primary execution graph.
+Rust leverages an affine type system combined with compile-time borrow checking to track variable lifespans and ownership without a runtime garbage collector. By statically enforcing that references cannot outlive the data they point to, the compiler eliminates entire classes of catastrophic vulnerabilities including use-after-free, double-free, and data races. The borrow checker analyzes the abstract syntax tree to construct control-flow graphs, ensuring single mutable alias rules are strictly maintained across lexical scopes before emitting machine code.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#0B1020"/>
+    <stop offset="0%" stop-color="#160D25"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#22D3EE"/>
-    <stop offset="100%" stop-color="#818CF8"/>
+    <stop offset="0%" stop-color="#818CF8"/>
+    <stop offset="100%" stop-color="#F472B6"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#22D3EE" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#818CF8" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -73,14 +73,14 @@ Prompt injection exploits the vulnerability where large language models conflate
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="936"
+<rect width="1200" height="904"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="936"
+<rect width="1200" height="904"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="936"
+<rect x="0" y="0" width="7" height="904"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,34 +89,16 @@ Prompt injection exploits the vulnerability where large language models conflate
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="979" cy="171" r="1" fill="#22D3EE" opacity=".4"/><circle cx="899" cy="43" r="1" fill="#22D3EE" opacity=".4"/><circle cx="1042" cy="141" r="1" fill="#22D3EE" opacity=".4"/><circle cx="856" cy="247" r="2" fill="#22D3EE" opacity=".4"/><circle cx="1123" cy="116" r="2" fill="#22D3EE" opacity=".4"/><circle cx="906" cy="54" r="1" fill="#22D3EE" opacity=".4"/><circle cx="963" cy="48" r="2" fill="#22D3EE" opacity=".4"/><circle cx="886" cy="96" r="1" fill="#22D3EE" opacity=".4"/><circle cx="1143" cy="164" r="1" fill="#22D3EE" opacity=".4"/><circle cx="929" cy="34" r="2" fill="#22D3EE" opacity=".4"/><circle cx="941" cy="197" r="2" fill="#22D3EE" opacity=".4"/><circle cx="874" cy="181" r="2" fill="#22D3EE" opacity=".4"/><circle cx="1024" cy="239" r="1" fill="#22D3EE" opacity=".4"/><circle cx="1141" cy="141" r="1" fill="#22D3EE" opacity=".4"/><circle cx="979" cy="91" r="2" fill="#22D3EE" opacity=".4"/>
+  <circle cx="968" cy="209" r="2" fill="#818CF8" opacity=".4"/><circle cx="899" cy="97" r="2" fill="#818CF8" opacity=".4"/><circle cx="947" cy="44" r="2" fill="#818CF8" opacity=".4"/><circle cx="1047" cy="124" r="1" fill="#818CF8" opacity=".4"/><circle cx="1024" cy="115" r="1" fill="#818CF8" opacity=".4"/><circle cx="953" cy="119" r="2" fill="#818CF8" opacity=".4"/><circle cx="964" cy="42" r="1" fill="#818CF8" opacity=".4"/><circle cx="1021" cy="109" r="1" fill="#818CF8" opacity=".4"/><circle cx="926" cy="231" r="2" fill="#818CF8" opacity=".4"/><circle cx="933" cy="236" r="2" fill="#818CF8" opacity=".4"/><circle cx="857" cy="117" r="1" fill="#818CF8" opacity=".4"/><circle cx="1023" cy="245" r="1" fill="#818CF8" opacity=".4"/><circle cx="1144" cy="61" r="1" fill="#818CF8" opacity=".4"/><circle cx="1096" cy="150" r="2" fill="#818CF8" opacity=".4"/><circle cx="954" cy="127" r="2" fill="#818CF8" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <line x1="920" y1="90" x2="990" y2="65" stroke="#22D3EE" opacity=".4" stroke-width="2"/>
-<line x1="920" y1="90" x2="1060" y2="95" stroke="#22D3EE" opacity=".4" stroke-width="2"/>
-<line x1="920" y1="90" x2="930" y2="165" stroke="#22D3EE" opacity=".4" stroke-width="2"/>
-<line x1="920" y1="90" x2="1000" y2="145" stroke="#22D3EE" opacity=".4" stroke-width="2"/>
-<line x1="990" y1="65" x2="1060" y2="95" stroke="#22D3EE" opacity=".4" stroke-width="2"/>
-<line x1="990" y1="65" x2="930" y2="165" stroke="#22D3EE" opacity=".4" stroke-width="2"/>
-<line x1="990" y1="65" x2="1000" y2="145" stroke="#22D3EE" opacity=".4" stroke-width="2"/>
-<line x1="990" y1="65" x2="990" y2="220" stroke="#22D3EE" opacity=".4" stroke-width="2"/>
-<line x1="1060" y1="95" x2="1000" y2="145" stroke="#22D3EE" opacity=".4" stroke-width="2"/>
-<line x1="1060" y1="95" x2="1070" y2="175" stroke="#22D3EE" opacity=".4" stroke-width="2"/>
-<line x1="930" y1="165" x2="1000" y2="145" stroke="#22D3EE" opacity=".4" stroke-width="2"/>
-<line x1="930" y1="165" x2="1070" y2="175" stroke="#22D3EE" opacity=".4" stroke-width="2"/>
-<line x1="930" y1="165" x2="990" y2="220" stroke="#22D3EE" opacity=".4" stroke-width="2"/>
-<line x1="1000" y1="145" x2="1070" y2="175" stroke="#22D3EE" opacity=".4" stroke-width="2"/>
-<line x1="1000" y1="145" x2="990" y2="220" stroke="#22D3EE" opacity=".4" stroke-width="2"/>
-<line x1="1070" y1="175" x2="990" y2="220" stroke="#22D3EE" opacity=".4" stroke-width="2"/>
-<circle cx="920" cy="90" r="8" fill="#22D3EE"/>
-<circle cx="990" cy="65" r="8" fill="#818CF8"/>
-<circle cx="1060" cy="95" r="8" fill="#22D3EE"/>
-<circle cx="930" cy="165" r="8" fill="#818CF8"/>
-<circle cx="1000" cy="145" r="8" fill="#22D3EE"/>
-<circle cx="1070" cy="175" r="8" fill="#818CF8"/>
-<circle cx="990" cy="220" r="8" fill="#22D3EE"/>
+  <rect x="900" y="75" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#818CF8" stroke-width="2"/>
+<rect x="1000" y="75" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#F472B6" stroke-width="2"/>
+<rect x="900" y="170" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#818CF8" stroke-width="2"/>
+<rect x="1000" y="170" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#F472B6" stroke-width="2"/>
+<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#818CF8" stroke-width="2" fill="none"/>
 </g>
 
 <!-- Header -->
@@ -128,7 +110,7 @@ Prompt injection exploits the vulnerability where large language models conflate
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#22D3EE"> / </tspan>
+    <tspan fill="#818CF8"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -140,13 +122,13 @@ Prompt injection exploits the vulnerability where large language models conflate
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#22D3EE">
-    ARTIFICIAL INTELLIGENCE
+    fill="#818CF8">
+    SOFTWARE ENGINEERING
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Prompt Injection via</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Dual-LLM Control-Flow Separation</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Undefined Behavior with</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Rust Safe Lifetimes</text>
 
   <!-- Divider -->
   <line x1="76" y1="298"
@@ -156,23 +138,22 @@ Prompt injection exploits the vulnerability where large language models conflate
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Prompt injection exploits the vulnerability where large language models conflate untrusted user</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">data with system instructions. This failure occurs because instruction-following and</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">content-processing share the same semantic space within a single autoregressive pass. Dual-LLM</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">control-flow separation mitigates this by routing untrusted input through a sanitized, restricted</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">parser model before execution. The parser strips executable directives from the payload,</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">transforming malicious instructions into benign inert text data. This structural isolation</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">guarantees that user-provided strings cannot hijack the primary execution graph.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Rust leverages an affine type system combined with compile-time borrow checking to track variable</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">lifespans and ownership without a runtime garbage collector. By statically enforcing that</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">references cannot outlive the data they point to, the compiler eliminates entire classes of</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">catastrophic vulnerabilities including use-after-free, double-free, and data races. The borrow</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">checker analyzes the abstract syntax tree to construct control-flow graphs, ensuring single</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">mutable alias rules are strictly maintained across lexical scopes before emitting machine code.</text>
 
   <!-- Takeaway panel -->
-  <rect x="76" y="608"
+  <rect x="76" y="576"
     width="1048"
     height="175"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
-  <rect x="76" y="608"
+  <rect x="76" y="576"
     width="4"
     height="175"
     rx="2"
@@ -180,42 +161,42 @@ Prompt injection exploits the vulnerability where large language models conflate
     class="accent-line"/>
 
   <text x="101"
-    y="648"
+    y="616"
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#22D3EE">
+    fill="#818CF8">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="695" font-size="17" font-weight="600" fill="#F8FAFC">Architecting strict control-flow boundaries between untrusted inputs and model</text>
-<text x="101" y="723" font-size="17" font-weight="600" fill="#F8FAFC">instructions neutralizes prompt injection vectors by preserving the integrity of</text>
-<text x="101" y="751" font-size="17" font-weight="600" fill="#F8FAFC">system-level execution contexts.</text>
+  <text x="101" y="663" font-size="17" font-weight="600" fill="#F8FAFC">Adopt compile-time ownership tracking to eliminate memory safety vulnerabilities and</text>
+<text x="101" y="691" font-size="17" font-weight="600" fill="#F8FAFC">data races natively without sacrificing systems-level execution performance or</text>
+<text x="101" y="719" font-size="17" font-weight="600" fill="#F8FAFC">introducing runtime garbage collection overhead.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="825"
-    x2="1124" y2="825"
+  <line x1="76" y1="793"
+    x2="1124" y2="793"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="868"
+  <text x="76" y="836"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="868"
+  <text x="1124" y="836"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-14 06:34:55 · DHAKA
+    UPDATED 2026-12-15 00:38:30 · DHAKA
   </text>
 
-  <text x="76" y="895"
+  <text x="76" y="863"
     font-size="10"
     letter-spacing="1.2"
-    fill="#22D3EE">
+    fill="#818CF8">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 
