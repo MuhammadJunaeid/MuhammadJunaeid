@@ -6,26 +6,26 @@ preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Undefined Behavior with Rust Safe Lifetimes</title>
+<title id="svg-title">Mitigating State Exploitation with Confidential Computing Enclaves</title>
 
 <desc id="svg-description">
-Rust leverages an affine type system combined with compile-time borrow checking to track variable lifespans and ownership without a runtime garbage collector. By statically enforcing that references cannot outlive the data they point to, the compiler eliminates entire classes of catastrophic vulnerabilities including use-after-free, double-free, and data races. The borrow checker analyzes the abstract syntax tree to construct control-flow graphs, ensuring single mutable alias rules are strictly maintained across lexical scopes before emitting machine code.
+Confidential Computing protects sensitive workloads during execution by isolating them within hardware-based Trusted Execution Environments. This prevents unauthorized access by cloud providers, hypervisors, or compromised host kernels. It works by utilizing CPU memory encryption and integrity verification mechanisms to isolate specific instruction and data regions. Only cryptographically attested code running inside the trusted execution boundary can decrypt and process the enclosed data streams.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#160D25"/>
+    <stop offset="0%" stop-color="#071A1A"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#818CF8"/>
-    <stop offset="100%" stop-color="#F472B6"/>
+    <stop offset="0%" stop-color="#2DD4BF"/>
+    <stop offset="100%" stop-color="#60A5FA"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#818CF8" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#2DD4BF" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -89,16 +89,15 @@ Rust leverages an affine type system combined with compile-time borrow checking 
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="968" cy="209" r="2" fill="#818CF8" opacity=".4"/><circle cx="899" cy="97" r="2" fill="#818CF8" opacity=".4"/><circle cx="947" cy="44" r="2" fill="#818CF8" opacity=".4"/><circle cx="1047" cy="124" r="1" fill="#818CF8" opacity=".4"/><circle cx="1024" cy="115" r="1" fill="#818CF8" opacity=".4"/><circle cx="953" cy="119" r="2" fill="#818CF8" opacity=".4"/><circle cx="964" cy="42" r="1" fill="#818CF8" opacity=".4"/><circle cx="1021" cy="109" r="1" fill="#818CF8" opacity=".4"/><circle cx="926" cy="231" r="2" fill="#818CF8" opacity=".4"/><circle cx="933" cy="236" r="2" fill="#818CF8" opacity=".4"/><circle cx="857" cy="117" r="1" fill="#818CF8" opacity=".4"/><circle cx="1023" cy="245" r="1" fill="#818CF8" opacity=".4"/><circle cx="1144" cy="61" r="1" fill="#818CF8" opacity=".4"/><circle cx="1096" cy="150" r="2" fill="#818CF8" opacity=".4"/><circle cx="954" cy="127" r="2" fill="#818CF8" opacity=".4"/>
+  <circle cx="1049" cy="83" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="895" cy="136" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="959" cy="27" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1091" cy="172" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1095" cy="52" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1084" cy="222" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1115" cy="93" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="899" cy="96" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="854" cy="218" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="877" cy="110" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="937" cy="40" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="935" cy="33" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1040" cy="96" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1106" cy="111" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="966" cy="219" r="1" fill="#2DD4BF" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <rect x="900" y="75" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#818CF8" stroke-width="2"/>
-<rect x="1000" y="75" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#F472B6" stroke-width="2"/>
-<rect x="900" y="170" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#818CF8" stroke-width="2"/>
-<rect x="1000" y="170" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#F472B6" stroke-width="2"/>
-<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#818CF8" stroke-width="2" fill="none"/>
+  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#2DD4BF" fill-opacity=".055" stroke="#2DD4BF" stroke-width="3"/>
+<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#60A5FA" stroke-width="3.5"/>
+<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#60A5FA" stroke-width="3.5"/>
+<circle cx="990" cy="151" r="3" fill="#60A5FA"/>
 </g>
 
 <!-- Header -->
@@ -110,7 +109,7 @@ Rust leverages an affine type system combined with compile-time borrow checking 
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#818CF8"> / </tspan>
+    <tspan fill="#2DD4BF"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -122,13 +121,13 @@ Rust leverages an affine type system combined with compile-time borrow checking 
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#818CF8">
-    SOFTWARE ENGINEERING
+    fill="#2DD4BF">
+    CYBERSECURITY
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Undefined Behavior with</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Rust Safe Lifetimes</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating State Exploitation with</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Confidential Computing Enclaves</text>
 
   <!-- Divider -->
   <line x1="76" y1="298"
@@ -138,12 +137,12 @@ Rust leverages an affine type system combined with compile-time borrow checking 
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Rust leverages an affine type system combined with compile-time borrow checking to track variable</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">lifespans and ownership without a runtime garbage collector. By statically enforcing that</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">references cannot outlive the data they point to, the compiler eliminates entire classes of</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">catastrophic vulnerabilities including use-after-free, double-free, and data races. The borrow</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">checker analyzes the abstract syntax tree to construct control-flow graphs, ensuring single</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">mutable alias rules are strictly maintained across lexical scopes before emitting machine code.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Confidential Computing protects sensitive workloads during execution by isolating them within</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">hardware-based Trusted Execution Environments. This prevents unauthorized access by cloud</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">providers, hypervisors, or compromised host kernels. It works by utilizing CPU memory encryption</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">and integrity verification mechanisms to isolate specific instruction and data regions. Only</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">cryptographically attested code running inside the trusted execution boundary can decrypt and</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">process the enclosed data streams.</text>
 
   <!-- Takeaway panel -->
   <rect x="76" y="576"
@@ -165,13 +164,13 @@ Rust leverages an affine type system combined with compile-time borrow checking 
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#818CF8">
+    fill="#2DD4BF">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="663" font-size="17" font-weight="600" fill="#F8FAFC">Adopt compile-time ownership tracking to eliminate memory safety vulnerabilities and</text>
-<text x="101" y="691" font-size="17" font-weight="600" fill="#F8FAFC">data races natively without sacrificing systems-level execution performance or</text>
-<text x="101" y="719" font-size="17" font-weight="600" fill="#F8FAFC">introducing runtime garbage collection overhead.</text>
+  <text x="101" y="663" font-size="17" font-weight="600" fill="#F8FAFC">Implement hardware-enforced memory encryption to secure multi-tenant cloud workloads,</text>
+<text x="101" y="691" font-size="17" font-weight="600" fill="#F8FAFC">ensuring data confidentiality and integrity even when the underlying host operating</text>
+<text x="101" y="719" font-size="17" font-weight="600" fill="#F8FAFC">system is fully compromised.</text>
 
   <!-- Footer -->
   <line x1="76" y1="793"
@@ -190,13 +189,13 @@ Rust leverages an affine type system combined with compile-time borrow checking 
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-15 00:38:30 · DHAKA
+    UPDATED 2026-12-15 21:17:08 · DHAKA
   </text>
 
   <text x="76" y="863"
     font-size="10"
     letter-spacing="1.2"
-    fill="#818CF8">
+    fill="#2DD4BF">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 
