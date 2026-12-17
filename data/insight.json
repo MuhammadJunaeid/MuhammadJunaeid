@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating Memory Bottlenecks with Zero-Copy Deserialization",
+  "title": "Mitigating State Corruption with Linear Types",
   "category": "Software Engineering",
-  "explanation": "Zero-copy deserialization is an advanced parsing technique that maps structured data directly onto underlying byte buffers without allocating heap memory or copying data fields. Traditional parsers allocate new objects and duplicate byte sequences during ingestion, driving up garbage collection pressure and CPU overhead. Zero-copy frameworks achieve extreme efficiency by leveraging memory-mapped files and casting raw byte slices directly into typed, immutable data structures referencing the original buffer. This approach matters because it dramatically reduces memory bandwidth consumption and latency in high-throughput network services. For example, a high-frequency trading platform processing millions of binary packets per second can parse messages with microsecond-level latency while eliminating heap allocations entirely.",
-  "takeaway": "Adopt zero-copy deserialization in high-throughput systems to eliminate redundant memory allocations, drastically reduce garbage collection overhead, and accelerate data parsing performance.",
-  "published_at": "2026-12-16 14:23:24",
+  "explanation": "Linear types enforce at compile time that a resource is used exactly once, preventing critical bugs like double-frees, resource leaks, and invalid state transitions without runtime overhead. Unlike standard affine types which permit dropping a value, linear types demand consumption. This strict tracking matters because it eliminates entire classes of memory safety and protocol violation bugs before code reaches production. The compiler maps out resource lifecycles by embedding ownership rules directly into the type signature, rejecting any execution path that abandons or reuses a tracked resource. A real-world use case involves managing database transactions or network socket states, ensuring a connection is explicitly closed or committed exactly once.",
+  "takeaway": "Leverage linear type systems to enforce strict resource lifecycles at compile time, eliminating whole categories of state corruption and memory management bugs.",
+  "published_at": "2026-12-17 07:43:04",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261216142324",
+  "cache_token": "20261217074304",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Mitigating Timing Attacks with Constant-Time Cryptographic Execution",
     "Mitigating Garbage Collection Pauses with Generational ZGC",
     "Mitigating API Drift with Contract Testing",
     "Mitigating Side-Channel Leakage with Oblivious RAM",
@@ -29,6 +28,7 @@
     "Mitigating Prompt Injection via Dual-LLM Control-Flow Separation",
     "Mitigating Undefined Behavior with Rust Safe Lifetimes",
     "Mitigating State Exploitation with Confidential Computing Enclaves",
-    "Mitigating Memory Bottlenecks with Zero-Copy Deserialization"
+    "Mitigating Memory Bottlenecks with Zero-Copy Deserialization",
+    "Mitigating State Corruption with Linear Types"
   ]
 }

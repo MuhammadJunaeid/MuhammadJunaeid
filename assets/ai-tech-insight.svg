@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="1000"
-viewBox="0 0 1200 1000"
+height="972"
+viewBox="0 0 1200 972"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Memory Bottlenecks with Zero-Copy Deserialization</title>
+<title id="svg-title">Mitigating State Corruption with Linear Types</title>
 
 <desc id="svg-description">
-Zero-copy deserialization is an advanced parsing technique that maps structured data directly onto underlying byte buffers without allocating heap memory or copying data fields. Traditional parsers allocate new objects and duplicate byte sequences during ingestion, driving up garbage collection pressure and CPU overhead. Zero-copy frameworks achieve extreme efficiency by leveraging memory-mapped files and casting raw byte slices directly into typed, immutable data structures referencing the original buffer. This approach matters because it dramatically reduces memory bandwidth consumption and latency in high-throughput network services. For example, a high-frequency trading platform processing millions of binary packets per second can parse messages with microsecond-level latency while eliminating heap allocations entirely.
+Linear types enforce at compile time that a resource is used exactly once, preventing critical bugs like double-frees, resource leaks, and invalid state transitions without runtime overhead. Unlike standard affine types which permit dropping a value, linear types demand consumption. This strict tracking matters because it eliminates entire classes of memory safety and protocol violation bugs before code reaches production. The compiler maps out resource lifecycles by embedding ownership rules directly into the type signature, rejecting any execution path that abandons or reuses a tracked resource. A real-world use case involves managing database transactions or network socket states, ensuring a connection is explicitly closed or committed exactly once.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#091625"/>
+    <stop offset="0%" stop-color="#160D25"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#60A5FA"/>
-    <stop offset="100%" stop-color="#34D399"/>
+    <stop offset="0%" stop-color="#818CF8"/>
+    <stop offset="100%" stop-color="#F472B6"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#60A5FA" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#818CF8" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -73,14 +73,14 @@ Zero-copy deserialization is an advanced parsing technique that maps structured 
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="1000"
+<rect width="1200" height="972"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="1000"
+<rect width="1200" height="972"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="1000"
+<rect x="0" y="0" width="7" height="972"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,16 +89,16 @@ Zero-copy deserialization is an advanced parsing technique that maps structured 
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="1117" cy="46" r="2" fill="#60A5FA" opacity=".4"/><circle cx="954" cy="154" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1103" cy="252" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1042" cy="87" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1117" cy="59" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1038" cy="122" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1144" cy="122" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1147" cy="25" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1064" cy="157" r="2" fill="#60A5FA" opacity=".4"/><circle cx="913" cy="218" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1008" cy="182" r="1" fill="#60A5FA" opacity=".4"/><circle cx="862" cy="27" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1102" cy="64" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1091" cy="83" r="1" fill="#60A5FA" opacity=".4"/><circle cx="857" cy="200" r="2" fill="#60A5FA" opacity=".4"/>
+  <circle cx="972" cy="110" r="2" fill="#818CF8" opacity=".4"/><circle cx="932" cy="45" r="1" fill="#818CF8" opacity=".4"/><circle cx="1048" cy="116" r="2" fill="#818CF8" opacity=".4"/><circle cx="1028" cy="34" r="2" fill="#818CF8" opacity=".4"/><circle cx="861" cy="151" r="1" fill="#818CF8" opacity=".4"/><circle cx="1073" cy="200" r="2" fill="#818CF8" opacity=".4"/><circle cx="934" cy="177" r="2" fill="#818CF8" opacity=".4"/><circle cx="958" cy="137" r="1" fill="#818CF8" opacity=".4"/><circle cx="1024" cy="180" r="2" fill="#818CF8" opacity=".4"/><circle cx="955" cy="97" r="1" fill="#818CF8" opacity=".4"/><circle cx="1024" cy="38" r="1" fill="#818CF8" opacity=".4"/><circle cx="1008" cy="233" r="1" fill="#818CF8" opacity=".4"/><circle cx="1141" cy="144" r="2" fill="#818CF8" opacity=".4"/><circle cx="1129" cy="149" r="2" fill="#818CF8" opacity=".4"/><circle cx="1035" cy="156" r="2" fill="#818CF8" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <rect x="900" y="75" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#60A5FA" stroke-width="2"/>
-<rect x="1000" y="75" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#34D399" stroke-width="2"/>
-<rect x="900" y="170" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#60A5FA" stroke-width="2"/>
-<rect x="1000" y="170" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#34D399" stroke-width="2"/>
-<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#60A5FA" stroke-width="2" fill="none"/>
+  <rect x="900" y="75" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#818CF8" stroke-width="2"/>
+<rect x="1000" y="75" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#F472B6" stroke-width="2"/>
+<rect x="900" y="170" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#818CF8" stroke-width="2"/>
+<rect x="1000" y="170" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#F472B6" stroke-width="2"/>
+<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#818CF8" stroke-width="2" fill="none"/>
 </g>
 
 <!-- Header -->
@@ -110,7 +110,7 @@ Zero-copy deserialization is an advanced parsing technique that maps structured 
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#60A5FA"> / </tspan>
+    <tspan fill="#818CF8"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -122,13 +122,13 @@ Zero-copy deserialization is an advanced parsing technique that maps structured 
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#60A5FA">
+    fill="#818CF8">
     SOFTWARE ENGINEERING
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Memory Bottlenecks with</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Zero-Copy Deserialization</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating State Corruption with</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Linear Types</text>
 
   <!-- Divider -->
   <line x1="76" y1="298"
@@ -138,27 +138,27 @@ Zero-copy deserialization is an advanced parsing technique that maps structured 
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Zero-copy deserialization is an advanced parsing technique that maps structured data directly onto</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">underlying byte buffers without allocating heap memory or copying data fields. Traditional parsers</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">allocate new objects and duplicate byte sequences during ingestion, driving up garbage collection</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">pressure and CPU overhead. Zero-copy frameworks achieve extreme efficiency by leveraging</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">memory-mapped files and casting raw byte slices directly into typed, immutable data structures</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">referencing the original buffer. This approach matters because it dramatically reduces memory</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">bandwidth consumption and latency in high-throughput network services. For example, a</text>
-<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">high-frequency trading platform processing millions of binary packets per second can parse</text>
-<text x="76" y="614" font-size="18" font-weight="400" fill="#CBD5E1">messages with microsecond-level latency while eliminating heap allocations entirely.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Linear types enforce at compile time that a resource is used exactly once, preventing critical</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">bugs like double-frees, resource leaks, and invalid state transitions without runtime overhead.</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">Unlike standard affine types which permit dropping a value, linear types demand consumption. This</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">strict tracking matters because it eliminates entire classes of memory safety and protocol</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">violation bugs before code reaches production. The compiler maps out resource lifecycles by</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">embedding ownership rules directly into the type signature, rejecting any execution path that</text>
+<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">abandons or reuses a tracked resource. A real-world use case involves managing database</text>
+<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">transactions or network socket states, ensuring a connection is explicitly closed or committed</text>
+<text x="76" y="614" font-size="18" font-weight="400" fill="#CBD5E1">exactly once.</text>
 
   <!-- Takeaway panel -->
   <rect x="76" y="672"
     width="1048"
-    height="175"
+    height="147"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
   <rect x="76" y="672"
     width="4"
-    height="175"
+    height="147"
     rx="2"
     fill="url(#accent)"
     class="accent-line"/>
@@ -168,38 +168,37 @@ Zero-copy deserialization is an advanced parsing technique that maps structured 
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#60A5FA">
+    fill="#818CF8">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="759" font-size="17" font-weight="600" fill="#F8FAFC">Adopt zero-copy deserialization in high-throughput systems to eliminate redundant memory</text>
-<text x="101" y="787" font-size="17" font-weight="600" fill="#F8FAFC">allocations, drastically reduce garbage collection overhead, and accelerate data parsing</text>
-<text x="101" y="815" font-size="17" font-weight="600" fill="#F8FAFC">performance.</text>
+  <text x="101" y="759" font-size="17" font-weight="600" fill="#F8FAFC">Leverage linear type systems to enforce strict resource lifecycles at compile time,</text>
+<text x="101" y="787" font-size="17" font-weight="600" fill="#F8FAFC">eliminating whole categories of state corruption and memory management bugs.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="889"
-    x2="1124" y2="889"
+  <line x1="76" y1="861"
+    x2="1124" y2="861"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="932"
+  <text x="76" y="904"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="932"
+  <text x="1124" y="904"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-16 14:23:24 · DHAKA
+    UPDATED 2026-12-17 07:43:04 · DHAKA
   </text>
 
-  <text x="76" y="959"
+  <text x="76" y="931"
     font-size="10"
     letter-spacing="1.2"
-    fill="#60A5FA">
+    fill="#818CF8">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 
