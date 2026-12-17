@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating State Corruption with Linear Types",
-  "category": "Software Engineering",
-  "explanation": "Linear types enforce at compile time that a resource is used exactly once, preventing critical bugs like double-frees, resource leaks, and invalid state transitions without runtime overhead. Unlike standard affine types which permit dropping a value, linear types demand consumption. This strict tracking matters because it eliminates entire classes of memory safety and protocol violation bugs before code reaches production. The compiler maps out resource lifecycles by embedding ownership rules directly into the type signature, rejecting any execution path that abandons or reuses a tracked resource. A real-world use case involves managing database transactions or network socket states, ensuring a connection is explicitly closed or committed exactly once.",
-  "takeaway": "Leverage linear type systems to enforce strict resource lifecycles at compile time, eliminating whole categories of state corruption and memory management bugs.",
-  "published_at": "2026-12-17 07:43:04",
+  "title": "Mitigating Cold Starts with WebAssembly Component Model",
+  "category": "Cloud Computing",
+  "explanation": "Serverless architectures frequently suffer from cold start latency caused by heavy container initialization overhead. The WebAssembly Component Model mitigates this by utilizing lightweight, sandboxed runtimes that instantiate functions in microseconds without operating system virtualization. Using standardized WIT interface definitions, components achieve secure, language-agnostic composition with zero-cost type lifting and lowering across module boundaries. This drastically reduces memory footprints and CPU spikes during scaling events.",
+  "takeaway": "Adopting WebAssembly components eliminates container bloat in serverless environments, enabling instantaneous execution scaling for high-throughput cloud functions.",
+  "published_at": "2026-12-17 15:19:32",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261217074304",
+  "cache_token": "20261217151932",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Mitigating Garbage Collection Pauses with Generational ZGC",
     "Mitigating API Drift with Contract Testing",
     "Mitigating Side-Channel Leakage with Oblivious RAM",
     "Mitigating Distributed Deadlocks with Wait-For Graph Analysis",
@@ -29,6 +28,7 @@
     "Mitigating Undefined Behavior with Rust Safe Lifetimes",
     "Mitigating State Exploitation with Confidential Computing Enclaves",
     "Mitigating Memory Bottlenecks with Zero-Copy Deserialization",
-    "Mitigating State Corruption with Linear Types"
+    "Mitigating State Corruption with Linear Types",
+    "Mitigating Cold Starts with WebAssembly Component Model"
   ]
 }
