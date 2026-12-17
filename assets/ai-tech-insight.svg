@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="1017"
-viewBox="0 0 1200 1017"
+height="936"
+viewBox="0 0 1200 936"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Side-Channel Timing Attacks with Constant-Time Cryptography</title>
+<title id="svg-title">Mitigating Cascading Failures with Circuit Breakers</title>
 
 <desc id="svg-description">
-Side-channel timing attacks exploit microscopic execution time variances in software to deduce secret cryptographic keys. This vulnerability occurs when conditional branching or memory lookups depend on secret data, allowing attackers to measure processing durations remotely. Constant-time cryptography neutralizes this vector by ensuring that code execution paths and memory access patterns remain identical regardless of the input values. Developers achieve this by replacing conditional jumps with bitwise operations, avoiding secret-dependent array indices, and utilizing compiler intrinsics that compile down to predictable, uniform instruction sequences across all execution cycles.
+Cascading failures occur when a failing service causes dependent upstream systems to exhaust resources waiting for unresponsive timeouts. The circuit breaker pattern prevents this by monitoring error rates and transitioning into an open state when thresholds are crossed. While open, requests fail fast immediately without dispatching network calls, preserving system resources and preventing thread pool exhaustion. Once a cooldown period elapses, the breaker enters a half-open state, allowing a limited number of test requests to determine if the underlying dependency has recovered before resuming normal operations.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#071A1A"/>
+    <stop offset="0%" stop-color="#160D25"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#2DD4BF"/>
-    <stop offset="100%" stop-color="#60A5FA"/>
+    <stop offset="0%" stop-color="#818CF8"/>
+    <stop offset="100%" stop-color="#F472B6"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#2DD4BF" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#818CF8" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -73,14 +73,14 @@ Side-channel timing attacks exploit microscopic execution time variances in soft
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="1017"
+<rect width="1200" height="936"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="1017"
+<rect width="1200" height="936"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="1017"
+<rect x="0" y="0" width="7" height="936"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,15 +89,16 @@ Side-channel timing attacks exploit microscopic execution time variances in soft
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="931" cy="248" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="982" cy="129" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="861" cy="234" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="996" cy="82" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1045" cy="28" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1057" cy="38" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1000" cy="42" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1009" cy="226" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="978" cy="77" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="915" cy="229" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="933" cy="26" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1088" cy="249" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1082" cy="135" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="940" cy="48" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="857" cy="247" r="1" fill="#2DD4BF" opacity=".4"/>
+  <circle cx="988" cy="235" r="1" fill="#818CF8" opacity=".4"/><circle cx="858" cy="85" r="1" fill="#818CF8" opacity=".4"/><circle cx="984" cy="71" r="1" fill="#818CF8" opacity=".4"/><circle cx="926" cy="104" r="1" fill="#818CF8" opacity=".4"/><circle cx="888" cy="221" r="1" fill="#818CF8" opacity=".4"/><circle cx="850" cy="201" r="2" fill="#818CF8" opacity=".4"/><circle cx="1074" cy="96" r="1" fill="#818CF8" opacity=".4"/><circle cx="1013" cy="116" r="2" fill="#818CF8" opacity=".4"/><circle cx="961" cy="72" r="2" fill="#818CF8" opacity=".4"/><circle cx="950" cy="34" r="2" fill="#818CF8" opacity=".4"/><circle cx="981" cy="98" r="1" fill="#818CF8" opacity=".4"/><circle cx="904" cy="107" r="1" fill="#818CF8" opacity=".4"/><circle cx="964" cy="154" r="2" fill="#818CF8" opacity=".4"/><circle cx="1107" cy="255" r="1" fill="#818CF8" opacity=".4"/><circle cx="948" cy="47" r="1" fill="#818CF8" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#2DD4BF" fill-opacity=".055" stroke="#2DD4BF" stroke-width="3"/>
-<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#60A5FA" stroke-width="3.5"/>
-<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#60A5FA" stroke-width="3.5"/>
-<circle cx="990" cy="151" r="3" fill="#60A5FA"/>
+  <rect x="900" y="75" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#818CF8" stroke-width="2"/>
+<rect x="1000" y="75" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#F472B6" stroke-width="2"/>
+<rect x="900" y="170" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#818CF8" stroke-width="2"/>
+<rect x="1000" y="170" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#F472B6" stroke-width="2"/>
+<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#818CF8" stroke-width="2" fill="none"/>
 </g>
 
 <!-- Header -->
@@ -109,7 +110,7 @@ Side-channel timing attacks exploit microscopic execution time variances in soft
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#2DD4BF"> / </tspan>
+    <tspan fill="#818CF8"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -121,41 +122,39 @@ Side-channel timing attacks exploit microscopic execution time variances in soft
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#2DD4BF">
-    CYBERSECURITY
+    fill="#818CF8">
+    SOFTWARE ENGINEERING
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="34" font-weight="700" fill="#F8FAFC">Mitigating Side-Channel Timing</text>
-<text x="76" y="253" font-size="34" font-weight="700" fill="#F8FAFC">Attacks with Constant-Time</text>
-<text x="76" y="302" font-size="34" font-weight="700" fill="#F8FAFC">Cryptography</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Cascading Failures with</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Circuit Breakers</text>
 
   <!-- Divider -->
-  <line x1="76" y1="347"
-    x2="1124" y2="347"
+  <line x1="76" y1="298"
+    x2="1124" y2="298"
     stroke="#64748B"
     stroke-width="1"
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="407" font-size="18" font-weight="400" fill="#CBD5E1">Side-channel timing attacks exploit microscopic execution time variances in software to deduce</text>
-<text x="76" y="439" font-size="18" font-weight="400" fill="#CBD5E1">secret cryptographic keys. This vulnerability occurs when conditional branching or memory lookups</text>
-<text x="76" y="471" font-size="18" font-weight="400" fill="#CBD5E1">depend on secret data, allowing attackers to measure processing durations remotely. Constant-time</text>
-<text x="76" y="503" font-size="18" font-weight="400" fill="#CBD5E1">cryptography neutralizes this vector by ensuring that code execution paths and memory access</text>
-<text x="76" y="535" font-size="18" font-weight="400" fill="#CBD5E1">patterns remain identical regardless of the input values. Developers achieve this by replacing</text>
-<text x="76" y="567" font-size="18" font-weight="400" fill="#CBD5E1">conditional jumps with bitwise operations, avoiding secret-dependent array indices, and utilizing</text>
-<text x="76" y="599" font-size="18" font-weight="400" fill="#CBD5E1">compiler intrinsics that compile down to predictable, uniform instruction sequences across all</text>
-<text x="76" y="631" font-size="18" font-weight="400" fill="#CBD5E1">execution cycles.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Cascading failures occur when a failing service causes dependent upstream systems to exhaust</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">resources waiting for unresponsive timeouts. The circuit breaker pattern prevents this by</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">monitoring error rates and transitioning into an open state when thresholds are crossed. While</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">open, requests fail fast immediately without dispatching network calls, preserving system</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">resources and preventing thread pool exhaustion. Once a cooldown period elapses, the breaker</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">enters a half-open state, allowing a limited number of test requests to determine if the</text>
+<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">underlying dependency has recovered before resuming normal operations.</text>
 
   <!-- Takeaway panel -->
-  <rect x="76" y="689"
+  <rect x="76" y="608"
     width="1048"
     height="175"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
-  <rect x="76" y="689"
+  <rect x="76" y="608"
     width="4"
     height="175"
     rx="2"
@@ -163,42 +162,42 @@ Side-channel timing attacks exploit microscopic execution time variances in soft
     class="accent-line"/>
 
   <text x="101"
-    y="729"
+    y="648"
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#2DD4BF">
+    fill="#818CF8">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="776" font-size="17" font-weight="600" fill="#F8FAFC">Implementing constant-time algorithms prevents micro-architectural leakage, securing</text>
-<text x="101" y="804" font-size="17" font-weight="600" fill="#F8FAFC">cryptographic operations against precision timing analysis in high-threat network</text>
-<text x="101" y="832" font-size="17" font-weight="600" fill="#F8FAFC">environments.</text>
+  <text x="101" y="695" font-size="17" font-weight="600" fill="#F8FAFC">Implement circuit breakers in distributed microservices architectures to isolate</text>
+<text x="101" y="723" font-size="17" font-weight="600" fill="#F8FAFC">upstream failures, protect thread pools from resource exhaustion, and ensure graceful</text>
+<text x="101" y="751" font-size="17" font-weight="600" fill="#F8FAFC">degradation under high-load failure scenarios.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="906"
-    x2="1124" y2="906"
+  <line x1="76" y1="825"
+    x2="1124" y2="825"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="949"
+  <text x="76" y="868"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="949"
+  <text x="1124" y="868"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-17 23:42:39 · DHAKA
+    UPDATED 2026-12-18 03:50:03 · DHAKA
   </text>
 
-  <text x="76" y="976"
+  <text x="76" y="895"
     font-size="10"
     letter-spacing="1.2"
-    fill="#2DD4BF">
+    fill="#818CF8">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 
