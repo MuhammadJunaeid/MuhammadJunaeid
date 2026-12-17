@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating Cold Starts with WebAssembly Component Model",
-  "category": "Cloud Computing",
-  "explanation": "Serverless architectures frequently suffer from cold start latency caused by heavy container initialization overhead. The WebAssembly Component Model mitigates this by utilizing lightweight, sandboxed runtimes that instantiate functions in microseconds without operating system virtualization. Using standardized WIT interface definitions, components achieve secure, language-agnostic composition with zero-cost type lifting and lowering across module boundaries. This drastically reduces memory footprints and CPU spikes during scaling events.",
-  "takeaway": "Adopting WebAssembly components eliminates container bloat in serverless environments, enabling instantaneous execution scaling for high-throughput cloud functions.",
-  "published_at": "2026-12-17 15:19:32",
+  "title": "Mitigating Side-Channel Timing Attacks with Constant-Time Cryptography",
+  "category": "Cybersecurity",
+  "explanation": "Side-channel timing attacks exploit microscopic execution time variances in software to deduce secret cryptographic keys. This vulnerability occurs when conditional branching or memory lookups depend on secret data, allowing attackers to measure processing durations remotely. Constant-time cryptography neutralizes this vector by ensuring that code execution paths and memory access patterns remain identical regardless of the input values. Developers achieve this by replacing conditional jumps with bitwise operations, avoiding secret-dependent array indices, and utilizing compiler intrinsics that compile down to predictable, uniform instruction sequences across all execution cycles.",
+  "takeaway": "Implementing constant-time algorithms prevents micro-architectural leakage, securing cryptographic operations against precision timing analysis in high-threat network environments.",
+  "published_at": "2026-12-17 23:42:39",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261217151932",
+  "cache_token": "20261217234239",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Mitigating API Drift with Contract Testing",
     "Mitigating Side-Channel Leakage with Oblivious RAM",
     "Mitigating Distributed Deadlocks with Wait-For Graph Analysis",
     "Mitigating State Inconsistency with Functional Reactive Programming",
@@ -29,6 +28,7 @@
     "Mitigating State Exploitation with Confidential Computing Enclaves",
     "Mitigating Memory Bottlenecks with Zero-Copy Deserialization",
     "Mitigating State Corruption with Linear Types",
-    "Mitigating Cold Starts with WebAssembly Component Model"
+    "Mitigating Cold Starts with WebAssembly Component Model",
+    "Mitigating Side-Channel Timing Attacks with Constant-Time Cryptography"
   ]
 }
