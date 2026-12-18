@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="940"
-viewBox="0 0 1200 940"
+height="968"
+viewBox="0 0 1200 968"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Byzantine Failures with Practical Byzantine Fault Tolerance</title>
+<title id="svg-title">Mitigating Lock Contention with Lock-Free Ring Buffers</title>
 
 <desc id="svg-description">
-Practical Byzantine Fault Tolerance enables distributed systems to reach consensus even when a subset of nodes behaves maliciously or arbitrarily fails. This matters because modern decentralized infrastructures and multi-party ledgers cannot implicitly trust participating nodes without risking catastrophic data corruption. The algorithm works through multi-phase leader-driven rounds consisting of pre-prepare, prepare, and commit phases, requiring a two-thirds majority quorum of honest nodes to validate and append state transitions. A real-world use case involves permissioned enterprise blockchain networks where consortium members require deterministic finality and resilience against compromised validators.
+Lock-free ring buffers eliminate thread synchronization bottlenecks in high-throughput data pipelines by leveraging hardware-level atomic operations and memory barriers. Traditional mutexes introduce severe context-switching overhead and cache invalidation storms under heavy concurrent loads. By utilizing atomic compare-and-swap primitives, single-producer single-consumer or multi-producer multi-consumer architectures can safely share circular memory regions without blocking. This approach guarantees lock-free progress guarantees, prevents priority inversion, and maximizes CPU cache locality, resulting in predictable, ultra-low latency execution profiles for mission-critical systems.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#071A1A"/>
+    <stop offset="0%" stop-color="#160D25"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#2DD4BF"/>
-    <stop offset="100%" stop-color="#60A5FA"/>
+    <stop offset="0%" stop-color="#818CF8"/>
+    <stop offset="100%" stop-color="#F472B6"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#2DD4BF" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#818CF8" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -73,14 +73,14 @@ Practical Byzantine Fault Tolerance enables distributed systems to reach consens
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="940"
+<rect width="1200" height="968"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="940"
+<rect width="1200" height="968"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="940"
+<rect x="0" y="0" width="7" height="968"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,15 +89,16 @@ Practical Byzantine Fault Tolerance enables distributed systems to reach consens
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="919" cy="226" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="859" cy="53" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="953" cy="181" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="907" cy="220" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1104" cy="245" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="960" cy="214" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1144" cy="189" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1051" cy="160" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="989" cy="96" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1138" cy="73" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="881" cy="42" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1112" cy="203" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1138" cy="80" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1017" cy="243" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1022" cy="247" r="2" fill="#2DD4BF" opacity=".4"/>
+  <circle cx="1008" cy="252" r="2" fill="#818CF8" opacity=".4"/><circle cx="1060" cy="168" r="1" fill="#818CF8" opacity=".4"/><circle cx="909" cy="88" r="2" fill="#818CF8" opacity=".4"/><circle cx="992" cy="164" r="2" fill="#818CF8" opacity=".4"/><circle cx="919" cy="173" r="2" fill="#818CF8" opacity=".4"/><circle cx="1016" cy="87" r="2" fill="#818CF8" opacity=".4"/><circle cx="983" cy="115" r="2" fill="#818CF8" opacity=".4"/><circle cx="930" cy="55" r="2" fill="#818CF8" opacity=".4"/><circle cx="935" cy="191" r="2" fill="#818CF8" opacity=".4"/><circle cx="1081" cy="78" r="2" fill="#818CF8" opacity=".4"/><circle cx="902" cy="203" r="1" fill="#818CF8" opacity=".4"/><circle cx="935" cy="174" r="1" fill="#818CF8" opacity=".4"/><circle cx="1150" cy="198" r="1" fill="#818CF8" opacity=".4"/><circle cx="953" cy="214" r="2" fill="#818CF8" opacity=".4"/><circle cx="1121" cy="219" r="1" fill="#818CF8" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#2DD4BF" fill-opacity=".055" stroke="#2DD4BF" stroke-width="3"/>
-<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#60A5FA" stroke-width="3.5"/>
-<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#60A5FA" stroke-width="3.5"/>
-<circle cx="990" cy="151" r="3" fill="#60A5FA"/>
+  <rect x="900" y="75" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#818CF8" stroke-width="2"/>
+<rect x="1000" y="75" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#F472B6" stroke-width="2"/>
+<rect x="900" y="170" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#818CF8" stroke-width="2"/>
+<rect x="1000" y="170" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#F472B6" stroke-width="2"/>
+<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#818CF8" stroke-width="2" fill="none"/>
 </g>
 
 <!-- Header -->
@@ -109,7 +110,7 @@ Practical Byzantine Fault Tolerance enables distributed systems to reach consens
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#2DD4BF"> / </tspan>
+    <tspan fill="#818CF8"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -121,13 +122,13 @@ Practical Byzantine Fault Tolerance enables distributed systems to reach consens
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#2DD4BF">
-    CYBERSECURITY
+    fill="#818CF8">
+    SOFTWARE ENGINEERING
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Byzantine Failures with</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Practical Byzantine Fault Tolerance</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Lock Contention with</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Lock-Free Ring Buffers</text>
 
   <!-- Divider -->
   <line x1="76" y1="298"
@@ -137,26 +138,26 @@ Practical Byzantine Fault Tolerance enables distributed systems to reach consens
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Practical Byzantine Fault Tolerance enables distributed systems to reach consensus even when a</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">subset of nodes behaves maliciously or arbitrarily fails. This matters because modern</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">decentralized infrastructures and multi-party ledgers cannot implicitly trust participating nodes</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">without risking catastrophic data corruption. The algorithm works through multi-phase</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">leader-driven rounds consisting of pre-prepare, prepare, and commit phases, requiring a two-thirds</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">majority quorum of honest nodes to validate and append state transitions. A real-world use case</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">involves permissioned enterprise blockchain networks where consortium members require</text>
-<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">deterministic finality and resilience against compromised validators.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Lock-free ring buffers eliminate thread synchronization bottlenecks in high-throughput data</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">pipelines by leveraging hardware-level atomic operations and memory barriers. Traditional mutexes</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">introduce severe context-switching overhead and cache invalidation storms under heavy concurrent</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">loads. By utilizing atomic compare-and-swap primitives, single-producer single-consumer or</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">multi-producer multi-consumer architectures can safely share circular memory regions without</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">blocking. This approach guarantees lock-free progress guarantees, prevents priority inversion, and</text>
+<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">maximizes CPU cache locality, resulting in predictable, ultra-low latency execution profiles for</text>
+<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">mission-critical systems.</text>
 
   <!-- Takeaway panel -->
   <rect x="76" y="640"
     width="1048"
-    height="147"
+    height="175"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
   <rect x="76" y="640"
     width="4"
-    height="147"
+    height="175"
     rx="2"
     fill="url(#accent)"
     class="accent-line"/>
@@ -166,37 +167,38 @@ Practical Byzantine Fault Tolerance enables distributed systems to reach consens
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#2DD4BF">
+    fill="#818CF8">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="727" font-size="17" font-weight="600" fill="#F8FAFC">Implement deterministic consensus protocols like PBFT in distributed architectures to</text>
-<text x="101" y="755" font-size="17" font-weight="600" fill="#F8FAFC">guarantee data integrity and fault tolerance against active adversarial tampering.</text>
+  <text x="101" y="727" font-size="17" font-weight="600" fill="#F8FAFC">Adopt atomic ring buffers in high-frequency trading engines or telemetry ingestion</text>
+<text x="101" y="755" font-size="17" font-weight="600" fill="#F8FAFC">pipelines to eliminate lock contention, reduce latency spikes, and optimize multi-core</text>
+<text x="101" y="783" font-size="17" font-weight="600" fill="#F8FAFC">CPU utilization.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="829"
-    x2="1124" y2="829"
+  <line x1="76" y1="857"
+    x2="1124" y2="857"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="872"
+  <text x="76" y="900"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="872"
+  <text x="1124" y="900"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-18 18:04:36 · DHAKA
+    UPDATED 2026-12-19 01:30:50 · DHAKA
   </text>
 
-  <text x="76" y="899"
+  <text x="76" y="927"
     font-size="10"
     letter-spacing="1.2"
-    fill="#2DD4BF">
+    fill="#818CF8">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 
