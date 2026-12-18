@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating Memory Bus Contention with Non-Volatile Dual-Inline Memory Modules",
-  "category": "Software Engineering",
-  "explanation": "Non-volatile dual-inline memory modules bridge the performance gap between volatile DRAM and persistent storage by attaching byte-addressable non-volatile memory directly to the memory bus. This architecture matters because it bypasses traditional block I/O storage stacks, drastically reducing latency for persistent data structures. It works by utilizing advanced media controllers that map persistent storage directly into the CPU address space, allowing applications to execute load and store instructions on persistent data without serialization overhead. A practical use case involves high-frequency financial ledgers requiring immediate durability guarantees without the serialization penalties imposed by network-attached storage or solid-state drives.",
-  "takeaway": "Directly mapping non-volatile memory into the CPU address space eliminates traditional block I/O overhead, enabling sub-microsecond persistence for ultra-low latency transactional systems.",
-  "published_at": "2026-12-18 10:10:47",
+  "title": "Mitigating Byzantine Failures with Practical Byzantine Fault Tolerance",
+  "category": "Cybersecurity",
+  "explanation": "Practical Byzantine Fault Tolerance enables distributed systems to reach consensus even when a subset of nodes behaves maliciously or arbitrarily fails. This matters because modern decentralized infrastructures and multi-party ledgers cannot implicitly trust participating nodes without risking catastrophic data corruption. The algorithm works through multi-phase leader-driven rounds consisting of pre-prepare, prepare, and commit phases, requiring a two-thirds majority quorum of honest nodes to validate and append state transitions. A real-world use case involves permissioned enterprise blockchain networks where consortium members require deterministic finality and resilience against compromised validators.",
+  "takeaway": "Implement deterministic consensus protocols like PBFT in distributed architectures to guarantee data integrity and fault tolerance against active adversarial tampering.",
+  "published_at": "2026-12-18 18:04:36",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261218101047",
+  "cache_token": "20261218180436",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Mitigating State Inconsistency with Functional Reactive Programming",
     "Mitigating State Exploitation with Homomorphic Encryption",
     "Mitigating Supply Chain Vulnerabilities with Software Bill of Materials",
     "Mitigating Race Conditions with Software Transactional Memory",
@@ -29,6 +28,7 @@
     "Mitigating Cold Starts with WebAssembly Component Model",
     "Mitigating Side-Channel Timing Attacks with Constant-Time Cryptography",
     "Mitigating Cascading Failures with Circuit Breakers",
-    "Mitigating Memory Bus Contention with Non-Volatile Dual-Inline Memory Modules"
+    "Mitigating Memory Bus Contention with Non-Volatile Dual-Inline Memory Modules",
+    "Mitigating Byzantine Failures with Practical Byzantine Fault Tolerance"
   ]
 }

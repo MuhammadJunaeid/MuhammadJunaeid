@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="1017"
-viewBox="0 0 1200 1017"
+height="940"
+viewBox="0 0 1200 940"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Memory Bus Contention with Non-Volatile Dual-Inline Memory Modules</title>
+<title id="svg-title">Mitigating Byzantine Failures with Practical Byzantine Fault Tolerance</title>
 
 <desc id="svg-description">
-Non-volatile dual-inline memory modules bridge the performance gap between volatile DRAM and persistent storage by attaching byte-addressable non-volatile memory directly to the memory bus. This architecture matters because it bypasses traditional block I/O storage stacks, drastically reducing latency for persistent data structures. It works by utilizing advanced media controllers that map persistent storage directly into the CPU address space, allowing applications to execute load and store instructions on persistent data without serialization overhead. A practical use case involves high-frequency financial ledgers requiring immediate durability guarantees without the serialization penalties imposed by network-attached storage or solid-state drives.
+Practical Byzantine Fault Tolerance enables distributed systems to reach consensus even when a subset of nodes behaves maliciously or arbitrarily fails. This matters because modern decentralized infrastructures and multi-party ledgers cannot implicitly trust participating nodes without risking catastrophic data corruption. The algorithm works through multi-phase leader-driven rounds consisting of pre-prepare, prepare, and commit phases, requiring a two-thirds majority quorum of honest nodes to validate and append state transitions. A real-world use case involves permissioned enterprise blockchain networks where consortium members require deterministic finality and resilience against compromised validators.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#091625"/>
+    <stop offset="0%" stop-color="#071A1A"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#60A5FA"/>
-    <stop offset="100%" stop-color="#34D399"/>
+    <stop offset="0%" stop-color="#2DD4BF"/>
+    <stop offset="100%" stop-color="#60A5FA"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#60A5FA" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#2DD4BF" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -73,14 +73,14 @@ Non-volatile dual-inline memory modules bridge the performance gap between volat
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="1017"
+<rect width="1200" height="940"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="1017"
+<rect width="1200" height="940"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="1017"
+<rect x="0" y="0" width="7" height="940"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,16 +89,15 @@ Non-volatile dual-inline memory modules bridge the performance gap between volat
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="929" cy="245" r="2" fill="#60A5FA" opacity=".4"/><circle cx="909" cy="91" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1065" cy="237" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1020" cy="108" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1012" cy="139" r="1" fill="#60A5FA" opacity=".4"/><circle cx="943" cy="117" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1081" cy="99" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1112" cy="200" r="2" fill="#60A5FA" opacity=".4"/><circle cx="888" cy="101" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1136" cy="77" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1007" cy="35" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1068" cy="68" r="1" fill="#60A5FA" opacity=".4"/><circle cx="861" cy="55" r="2" fill="#60A5FA" opacity=".4"/><circle cx="971" cy="247" r="1" fill="#60A5FA" opacity=".4"/><circle cx="991" cy="29" r="1" fill="#60A5FA" opacity=".4"/>
+  <circle cx="919" cy="226" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="859" cy="53" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="953" cy="181" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="907" cy="220" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1104" cy="245" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="960" cy="214" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1144" cy="189" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1051" cy="160" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="989" cy="96" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1138" cy="73" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="881" cy="42" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1112" cy="203" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1138" cy="80" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1017" cy="243" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1022" cy="247" r="2" fill="#2DD4BF" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <rect x="900" y="75" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#60A5FA" stroke-width="2"/>
-<rect x="1000" y="75" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#34D399" stroke-width="2"/>
-<rect x="900" y="170" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#60A5FA" stroke-width="2"/>
-<rect x="1000" y="170" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#34D399" stroke-width="2"/>
-<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#60A5FA" stroke-width="2" fill="none"/>
+  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#2DD4BF" fill-opacity=".055" stroke="#2DD4BF" stroke-width="3"/>
+<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#60A5FA" stroke-width="3.5"/>
+<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#60A5FA" stroke-width="3.5"/>
+<circle cx="990" cy="151" r="3" fill="#60A5FA"/>
 </g>
 
 <!-- Header -->
@@ -110,7 +109,7 @@ Non-volatile dual-inline memory modules bridge the performance gap between volat
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#60A5FA"> / </tspan>
+    <tspan fill="#2DD4BF"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -122,84 +121,82 @@ Non-volatile dual-inline memory modules bridge the performance gap between volat
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#60A5FA">
-    SOFTWARE ENGINEERING
+    fill="#2DD4BF">
+    CYBERSECURITY
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="34" font-weight="700" fill="#F8FAFC">Mitigating Memory Bus Contention</text>
-<text x="76" y="253" font-size="34" font-weight="700" fill="#F8FAFC">with Non-Volatile Dual-Inline Memory</text>
-<text x="76" y="302" font-size="34" font-weight="700" fill="#F8FAFC">Modules</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Byzantine Failures with</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Practical Byzantine Fault Tolerance</text>
 
   <!-- Divider -->
-  <line x1="76" y1="347"
-    x2="1124" y2="347"
+  <line x1="76" y1="298"
+    x2="1124" y2="298"
     stroke="#64748B"
     stroke-width="1"
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="407" font-size="18" font-weight="400" fill="#CBD5E1">Non-volatile dual-inline memory modules bridge the performance gap between volatile DRAM and</text>
-<text x="76" y="439" font-size="18" font-weight="400" fill="#CBD5E1">persistent storage by attaching byte-addressable non-volatile memory directly to the memory bus.</text>
-<text x="76" y="471" font-size="18" font-weight="400" fill="#CBD5E1">This architecture matters because it bypasses traditional block I/O storage stacks, drastically</text>
-<text x="76" y="503" font-size="18" font-weight="400" fill="#CBD5E1">reducing latency for persistent data structures. It works by utilizing advanced media controllers</text>
-<text x="76" y="535" font-size="18" font-weight="400" fill="#CBD5E1">that map persistent storage directly into the CPU address space, allowing applications to execute</text>
-<text x="76" y="567" font-size="18" font-weight="400" fill="#CBD5E1">load and store instructions on persistent data without serialization overhead. A practical use</text>
-<text x="76" y="599" font-size="18" font-weight="400" fill="#CBD5E1">case involves high-frequency financial ledgers requiring immediate durability guarantees without</text>
-<text x="76" y="631" font-size="18" font-weight="400" fill="#CBD5E1">the serialization penalties imposed by network-attached storage or solid-state drives.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Practical Byzantine Fault Tolerance enables distributed systems to reach consensus even when a</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">subset of nodes behaves maliciously or arbitrarily fails. This matters because modern</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">decentralized infrastructures and multi-party ledgers cannot implicitly trust participating nodes</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">without risking catastrophic data corruption. The algorithm works through multi-phase</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">leader-driven rounds consisting of pre-prepare, prepare, and commit phases, requiring a two-thirds</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">majority quorum of honest nodes to validate and append state transitions. A real-world use case</text>
+<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">involves permissioned enterprise blockchain networks where consortium members require</text>
+<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">deterministic finality and resilience against compromised validators.</text>
 
   <!-- Takeaway panel -->
-  <rect x="76" y="689"
+  <rect x="76" y="640"
     width="1048"
-    height="175"
+    height="147"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
-  <rect x="76" y="689"
+  <rect x="76" y="640"
     width="4"
-    height="175"
+    height="147"
     rx="2"
     fill="url(#accent)"
     class="accent-line"/>
 
   <text x="101"
-    y="729"
+    y="680"
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#60A5FA">
+    fill="#2DD4BF">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="776" font-size="17" font-weight="600" fill="#F8FAFC">Directly mapping non-volatile memory into the CPU address space eliminates traditional</text>
-<text x="101" y="804" font-size="17" font-weight="600" fill="#F8FAFC">block I/O overhead, enabling sub-microsecond persistence for ultra-low latency</text>
-<text x="101" y="832" font-size="17" font-weight="600" fill="#F8FAFC">transactional systems.</text>
+  <text x="101" y="727" font-size="17" font-weight="600" fill="#F8FAFC">Implement deterministic consensus protocols like PBFT in distributed architectures to</text>
+<text x="101" y="755" font-size="17" font-weight="600" fill="#F8FAFC">guarantee data integrity and fault tolerance against active adversarial tampering.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="906"
-    x2="1124" y2="906"
+  <line x1="76" y1="829"
+    x2="1124" y2="829"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="949"
+  <text x="76" y="872"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="949"
+  <text x="1124" y="872"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-18 10:10:47 · DHAKA
+    UPDATED 2026-12-18 18:04:36 · DHAKA
   </text>
 
-  <text x="76" y="976"
+  <text x="76" y="899"
     font-size="10"
     letter-spacing="1.2"
-    fill="#60A5FA">
+    fill="#2DD4BF">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 
