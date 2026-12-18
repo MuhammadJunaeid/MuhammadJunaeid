@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="936"
-viewBox="0 0 1200 936"
+height="1017"
+viewBox="0 0 1200 1017"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Cascading Failures with Circuit Breakers</title>
+<title id="svg-title">Mitigating Memory Bus Contention with Non-Volatile Dual-Inline Memory Modules</title>
 
 <desc id="svg-description">
-Cascading failures occur when a failing service causes dependent upstream systems to exhaust resources waiting for unresponsive timeouts. The circuit breaker pattern prevents this by monitoring error rates and transitioning into an open state when thresholds are crossed. While open, requests fail fast immediately without dispatching network calls, preserving system resources and preventing thread pool exhaustion. Once a cooldown period elapses, the breaker enters a half-open state, allowing a limited number of test requests to determine if the underlying dependency has recovered before resuming normal operations.
+Non-volatile dual-inline memory modules bridge the performance gap between volatile DRAM and persistent storage by attaching byte-addressable non-volatile memory directly to the memory bus. This architecture matters because it bypasses traditional block I/O storage stacks, drastically reducing latency for persistent data structures. It works by utilizing advanced media controllers that map persistent storage directly into the CPU address space, allowing applications to execute load and store instructions on persistent data without serialization overhead. A practical use case involves high-frequency financial ledgers requiring immediate durability guarantees without the serialization penalties imposed by network-attached storage or solid-state drives.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#160D25"/>
+    <stop offset="0%" stop-color="#091625"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#818CF8"/>
-    <stop offset="100%" stop-color="#F472B6"/>
+    <stop offset="0%" stop-color="#60A5FA"/>
+    <stop offset="100%" stop-color="#34D399"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#818CF8" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#60A5FA" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -73,14 +73,14 @@ Cascading failures occur when a failing service causes dependent upstream system
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="936"
+<rect width="1200" height="1017"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="936"
+<rect width="1200" height="1017"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="936"
+<rect x="0" y="0" width="7" height="1017"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,16 +89,16 @@ Cascading failures occur when a failing service causes dependent upstream system
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="988" cy="235" r="1" fill="#818CF8" opacity=".4"/><circle cx="858" cy="85" r="1" fill="#818CF8" opacity=".4"/><circle cx="984" cy="71" r="1" fill="#818CF8" opacity=".4"/><circle cx="926" cy="104" r="1" fill="#818CF8" opacity=".4"/><circle cx="888" cy="221" r="1" fill="#818CF8" opacity=".4"/><circle cx="850" cy="201" r="2" fill="#818CF8" opacity=".4"/><circle cx="1074" cy="96" r="1" fill="#818CF8" opacity=".4"/><circle cx="1013" cy="116" r="2" fill="#818CF8" opacity=".4"/><circle cx="961" cy="72" r="2" fill="#818CF8" opacity=".4"/><circle cx="950" cy="34" r="2" fill="#818CF8" opacity=".4"/><circle cx="981" cy="98" r="1" fill="#818CF8" opacity=".4"/><circle cx="904" cy="107" r="1" fill="#818CF8" opacity=".4"/><circle cx="964" cy="154" r="2" fill="#818CF8" opacity=".4"/><circle cx="1107" cy="255" r="1" fill="#818CF8" opacity=".4"/><circle cx="948" cy="47" r="1" fill="#818CF8" opacity=".4"/>
+  <circle cx="929" cy="245" r="2" fill="#60A5FA" opacity=".4"/><circle cx="909" cy="91" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1065" cy="237" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1020" cy="108" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1012" cy="139" r="1" fill="#60A5FA" opacity=".4"/><circle cx="943" cy="117" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1081" cy="99" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1112" cy="200" r="2" fill="#60A5FA" opacity=".4"/><circle cx="888" cy="101" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1136" cy="77" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1007" cy="35" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1068" cy="68" r="1" fill="#60A5FA" opacity=".4"/><circle cx="861" cy="55" r="2" fill="#60A5FA" opacity=".4"/><circle cx="971" cy="247" r="1" fill="#60A5FA" opacity=".4"/><circle cx="991" cy="29" r="1" fill="#60A5FA" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <rect x="900" y="75" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#818CF8" stroke-width="2"/>
-<rect x="1000" y="75" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#F472B6" stroke-width="2"/>
-<rect x="900" y="170" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#818CF8" stroke-width="2"/>
-<rect x="1000" y="170" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#F472B6" stroke-width="2"/>
-<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#818CF8" stroke-width="2" fill="none"/>
+  <rect x="900" y="75" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#60A5FA" stroke-width="2"/>
+<rect x="1000" y="75" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#34D399" stroke-width="2"/>
+<rect x="900" y="170" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#60A5FA" stroke-width="2"/>
+<rect x="1000" y="170" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#34D399" stroke-width="2"/>
+<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#60A5FA" stroke-width="2" fill="none"/>
 </g>
 
 <!-- Header -->
@@ -110,7 +110,7 @@ Cascading failures occur when a failing service causes dependent upstream system
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#818CF8"> / </tspan>
+    <tspan fill="#60A5FA"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -122,39 +122,41 @@ Cascading failures occur when a failing service causes dependent upstream system
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#818CF8">
+    fill="#60A5FA">
     SOFTWARE ENGINEERING
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Cascading Failures with</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Circuit Breakers</text>
+  <text x="76" y="204" font-size="34" font-weight="700" fill="#F8FAFC">Mitigating Memory Bus Contention</text>
+<text x="76" y="253" font-size="34" font-weight="700" fill="#F8FAFC">with Non-Volatile Dual-Inline Memory</text>
+<text x="76" y="302" font-size="34" font-weight="700" fill="#F8FAFC">Modules</text>
 
   <!-- Divider -->
-  <line x1="76" y1="298"
-    x2="1124" y2="298"
+  <line x1="76" y1="347"
+    x2="1124" y2="347"
     stroke="#64748B"
     stroke-width="1"
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Cascading failures occur when a failing service causes dependent upstream systems to exhaust</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">resources waiting for unresponsive timeouts. The circuit breaker pattern prevents this by</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">monitoring error rates and transitioning into an open state when thresholds are crossed. While</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">open, requests fail fast immediately without dispatching network calls, preserving system</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">resources and preventing thread pool exhaustion. Once a cooldown period elapses, the breaker</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">enters a half-open state, allowing a limited number of test requests to determine if the</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">underlying dependency has recovered before resuming normal operations.</text>
+  <text x="76" y="407" font-size="18" font-weight="400" fill="#CBD5E1">Non-volatile dual-inline memory modules bridge the performance gap between volatile DRAM and</text>
+<text x="76" y="439" font-size="18" font-weight="400" fill="#CBD5E1">persistent storage by attaching byte-addressable non-volatile memory directly to the memory bus.</text>
+<text x="76" y="471" font-size="18" font-weight="400" fill="#CBD5E1">This architecture matters because it bypasses traditional block I/O storage stacks, drastically</text>
+<text x="76" y="503" font-size="18" font-weight="400" fill="#CBD5E1">reducing latency for persistent data structures. It works by utilizing advanced media controllers</text>
+<text x="76" y="535" font-size="18" font-weight="400" fill="#CBD5E1">that map persistent storage directly into the CPU address space, allowing applications to execute</text>
+<text x="76" y="567" font-size="18" font-weight="400" fill="#CBD5E1">load and store instructions on persistent data without serialization overhead. A practical use</text>
+<text x="76" y="599" font-size="18" font-weight="400" fill="#CBD5E1">case involves high-frequency financial ledgers requiring immediate durability guarantees without</text>
+<text x="76" y="631" font-size="18" font-weight="400" fill="#CBD5E1">the serialization penalties imposed by network-attached storage or solid-state drives.</text>
 
   <!-- Takeaway panel -->
-  <rect x="76" y="608"
+  <rect x="76" y="689"
     width="1048"
     height="175"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
-  <rect x="76" y="608"
+  <rect x="76" y="689"
     width="4"
     height="175"
     rx="2"
@@ -162,42 +164,42 @@ Cascading failures occur when a failing service causes dependent upstream system
     class="accent-line"/>
 
   <text x="101"
-    y="648"
+    y="729"
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#818CF8">
+    fill="#60A5FA">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="695" font-size="17" font-weight="600" fill="#F8FAFC">Implement circuit breakers in distributed microservices architectures to isolate</text>
-<text x="101" y="723" font-size="17" font-weight="600" fill="#F8FAFC">upstream failures, protect thread pools from resource exhaustion, and ensure graceful</text>
-<text x="101" y="751" font-size="17" font-weight="600" fill="#F8FAFC">degradation under high-load failure scenarios.</text>
+  <text x="101" y="776" font-size="17" font-weight="600" fill="#F8FAFC">Directly mapping non-volatile memory into the CPU address space eliminates traditional</text>
+<text x="101" y="804" font-size="17" font-weight="600" fill="#F8FAFC">block I/O overhead, enabling sub-microsecond persistence for ultra-low latency</text>
+<text x="101" y="832" font-size="17" font-weight="600" fill="#F8FAFC">transactional systems.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="825"
-    x2="1124" y2="825"
+  <line x1="76" y1="906"
+    x2="1124" y2="906"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="868"
+  <text x="76" y="949"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="868"
+  <text x="1124" y="949"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-18 03:50:03 · DHAKA
+    UPDATED 2026-12-18 10:10:47 · DHAKA
   </text>
 
-  <text x="76" y="895"
+  <text x="76" y="976"
     font-size="10"
     letter-spacing="1.2"
-    fill="#818CF8">
+    fill="#60A5FA">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 

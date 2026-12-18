@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating Cascading Failures with Circuit Breakers",
+  "title": "Mitigating Memory Bus Contention with Non-Volatile Dual-Inline Memory Modules",
   "category": "Software Engineering",
-  "explanation": "Cascading failures occur when a failing service causes dependent upstream systems to exhaust resources waiting for unresponsive timeouts. The circuit breaker pattern prevents this by monitoring error rates and transitioning into an open state when thresholds are crossed. While open, requests fail fast immediately without dispatching network calls, preserving system resources and preventing thread pool exhaustion. Once a cooldown period elapses, the breaker enters a half-open state, allowing a limited number of test requests to determine if the underlying dependency has recovered before resuming normal operations.",
-  "takeaway": "Implement circuit breakers in distributed microservices architectures to isolate upstream failures, protect thread pools from resource exhaustion, and ensure graceful degradation under high-load failure scenarios.",
-  "published_at": "2026-12-18 03:50:03",
+  "explanation": "Non-volatile dual-inline memory modules bridge the performance gap between volatile DRAM and persistent storage by attaching byte-addressable non-volatile memory directly to the memory bus. This architecture matters because it bypasses traditional block I/O storage stacks, drastically reducing latency for persistent data structures. It works by utilizing advanced media controllers that map persistent storage directly into the CPU address space, allowing applications to execute load and store instructions on persistent data without serialization overhead. A practical use case involves high-frequency financial ledgers requiring immediate durability guarantees without the serialization penalties imposed by network-attached storage or solid-state drives.",
+  "takeaway": "Directly mapping non-volatile memory into the CPU address space eliminates traditional block I/O overhead, enabling sub-microsecond persistence for ultra-low latency transactional systems.",
+  "published_at": "2026-12-18 10:10:47",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261218035003",
+  "cache_token": "20261218101047",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Mitigating Distributed Deadlocks with Wait-For Graph Analysis",
     "Mitigating State Inconsistency with Functional Reactive Programming",
     "Mitigating State Exploitation with Homomorphic Encryption",
     "Mitigating Supply Chain Vulnerabilities with Software Bill of Materials",
@@ -29,6 +28,7 @@
     "Mitigating State Corruption with Linear Types",
     "Mitigating Cold Starts with WebAssembly Component Model",
     "Mitigating Side-Channel Timing Attacks with Constant-Time Cryptography",
-    "Mitigating Cascading Failures with Circuit Breakers"
+    "Mitigating Cascading Failures with Circuit Breakers",
+    "Mitigating Memory Bus Contention with Non-Volatile Dual-Inline Memory Modules"
   ]
 }
