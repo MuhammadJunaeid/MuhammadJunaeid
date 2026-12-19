@@ -6,26 +6,26 @@ preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating State Inconsistency with Deterministic Simulation Testing</title>
+<title id="svg-title">Mitigating Resource Exhaustion with eBPF Program Verification</title>
 
 <desc id="svg-description">
-Deterministic simulation testing forces distributed systems to execute within a single-threaded, controlled event loop where network latency, node crashes, and thread interleavings are injected pseudo-randomly. This approach matters because traditional integration tests frequently fail to uncover rare race conditions and concurrency bugs that only manifest under specific production workloads. By seeding the pseudo-random number generator, failing executions can be replayed identically, enabling developers to debug complex state divergences rapidly. A practical use case involves database engine developers simulating millions of hours of cluster operations in minutes to isolate consensus protocol edge cases before deployment.
+Extended Berkeley Packet Filter allows developers to run sandboxed programs directly inside the Linux kernel kernel space without loading traditional kernel modules. This matters because it enables high-performance observability and networking without sacrificing system stability. It works by passing bytecode through an in-kernel static verifier that proves the program will always terminate and never access unauthorized memory before compilation. A real-world use case involves deploying real-time security monitoring agents that inspect system calls and network packets at line rate, intercepting unauthorized execution paths safely before user-space context switches occur.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#091625"/>
+    <stop offset="0%" stop-color="#081713"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#60A5FA"/>
-    <stop offset="100%" stop-color="#34D399"/>
+    <stop offset="0%" stop-color="#34D399"/>
+    <stop offset="100%" stop-color="#22D3EE"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#60A5FA" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#34D399" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -89,16 +89,15 @@ Deterministic simulation testing forces distributed systems to execute within a 
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="923" cy="107" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1096" cy="215" r="1" fill="#60A5FA" opacity=".4"/><circle cx="978" cy="113" r="2" fill="#60A5FA" opacity=".4"/><circle cx="888" cy="105" r="2" fill="#60A5FA" opacity=".4"/><circle cx="896" cy="147" r="1" fill="#60A5FA" opacity=".4"/><circle cx="895" cy="249" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1048" cy="195" r="2" fill="#60A5FA" opacity=".4"/><circle cx="988" cy="142" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1103" cy="61" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1051" cy="73" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1042" cy="160" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1121" cy="149" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1150" cy="142" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1095" cy="47" r="1" fill="#60A5FA" opacity=".4"/><circle cx="989" cy="25" r="2" fill="#60A5FA" opacity=".4"/>
+  <circle cx="1087" cy="116" r="1" fill="#34D399" opacity=".4"/><circle cx="966" cy="151" r="1" fill="#34D399" opacity=".4"/><circle cx="931" cy="30" r="1" fill="#34D399" opacity=".4"/><circle cx="1026" cy="246" r="1" fill="#34D399" opacity=".4"/><circle cx="984" cy="49" r="1" fill="#34D399" opacity=".4"/><circle cx="1094" cy="26" r="2" fill="#34D399" opacity=".4"/><circle cx="949" cy="228" r="1" fill="#34D399" opacity=".4"/><circle cx="967" cy="233" r="2" fill="#34D399" opacity=".4"/><circle cx="941" cy="229" r="1" fill="#34D399" opacity=".4"/><circle cx="1044" cy="246" r="1" fill="#34D399" opacity=".4"/><circle cx="908" cy="192" r="2" fill="#34D399" opacity=".4"/><circle cx="878" cy="25" r="1" fill="#34D399" opacity=".4"/><circle cx="1013" cy="50" r="1" fill="#34D399" opacity=".4"/><circle cx="1072" cy="188" r="2" fill="#34D399" opacity=".4"/><circle cx="895" cy="125" r="2" fill="#34D399" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <rect x="900" y="75" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#60A5FA" stroke-width="2"/>
-<rect x="1000" y="75" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#34D399" stroke-width="2"/>
-<rect x="900" y="170" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#60A5FA" stroke-width="2"/>
-<rect x="1000" y="170" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#34D399" stroke-width="2"/>
-<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#60A5FA" stroke-width="2" fill="none"/>
+  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#34D399" fill-opacity=".055" stroke="#34D399" stroke-width="3"/>
+<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#22D3EE" stroke-width="3.5"/>
+<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#22D3EE" stroke-width="3.5"/>
+<circle cx="990" cy="151" r="3" fill="#22D3EE"/>
 </g>
 
 <!-- Header -->
@@ -110,7 +109,7 @@ Deterministic simulation testing forces distributed systems to execute within a 
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#60A5FA"> / </tspan>
+    <tspan fill="#34D399"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -122,13 +121,13 @@ Deterministic simulation testing forces distributed systems to execute within a 
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#60A5FA">
-    SOFTWARE ENGINEERING
+    fill="#34D399">
+    CYBERSECURITY
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating State Inconsistency with</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Deterministic Simulation Testing</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Resource Exhaustion with</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">eBPF Program Verification</text>
 
   <!-- Divider -->
   <line x1="76" y1="298"
@@ -138,14 +137,14 @@ Deterministic simulation testing forces distributed systems to execute within a 
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Deterministic simulation testing forces distributed systems to execute within a single-threaded,</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">controlled event loop where network latency, node crashes, and thread interleavings are injected</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">pseudo-randomly. This approach matters because traditional integration tests frequently fail to</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">uncover rare race conditions and concurrency bugs that only manifest under specific production</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">workloads. By seeding the pseudo-random number generator, failing executions can be replayed</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">identically, enabling developers to debug complex state divergences rapidly. A practical use case</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">involves database engine developers simulating millions of hours of cluster operations in minutes</text>
-<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">to isolate consensus protocol edge cases before deployment.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Extended Berkeley Packet Filter allows developers to run sandboxed programs directly inside the</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">Linux kernel kernel space without loading traditional kernel modules. This matters because it</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">enables high-performance observability and networking without sacrificing system stability. It</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">works by passing bytecode through an in-kernel static verifier that proves the program will always</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">terminate and never access unauthorized memory before compilation. A real-world use case involves</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">deploying real-time security monitoring agents that inspect system calls and network packets at</text>
+<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">line rate, intercepting unauthorized execution paths safely before user-space context switches</text>
+<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">occur.</text>
 
   <!-- Takeaway panel -->
   <rect x="76" y="640"
@@ -167,12 +166,12 @@ Deterministic simulation testing forces distributed systems to execute within a 
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#60A5FA">
+    fill="#34D399">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="727" font-size="17" font-weight="600" fill="#F8FAFC">Embrace deterministic simulation testing to compress thousands of hours of chaotic</text>
-<text x="101" y="755" font-size="17" font-weight="600" fill="#F8FAFC">distributed system failures into rapid, reproducible local regression tests.</text>
+  <text x="101" y="727" font-size="17" font-weight="600" fill="#F8FAFC">Leverage eBPF verification to execute safe, low-level kernel tracing and network</text>
+<text x="101" y="755" font-size="17" font-weight="600" fill="#F8FAFC">filtering logic without risking operating system crashes or security vulnerabilities.</text>
 
   <!-- Footer -->
   <line x1="76" y1="829"
@@ -191,13 +190,13 @@ Deterministic simulation testing forces distributed systems to execute within a 
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-19 20:53:27 · DHAKA
+    UPDATED 2026-12-20 01:00:13 · DHAKA
   </text>
 
   <text x="76" y="899"
     font-size="10"
     letter-spacing="1.2"
-    fill="#60A5FA">
+    fill="#34D399">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 
