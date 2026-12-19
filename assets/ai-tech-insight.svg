@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="1017"
-viewBox="0 0 1200 1017"
+height="968"
+viewBox="0 0 1200 968"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Garbage Collection Pauses with Generative Region-Based Memory Management</title>
+<title id="svg-title">Mitigating Side-Channel Inference via Oblivious RAM</title>
 
 <desc id="svg-description">
-Generative region-based memory management optimizes application performance by grouping objects into discrete execution regions with shared lifespans, bypassing traditional tracing garbage collection. This approach matters because deterministic deallocation eliminates unpredictable stop-the-world latency spikes in high-throughput systems. It works by associating object allocations with lexical scopes or transactional contexts, allowing the runtime to reclaim entire memory pages instantly when the region exits without traversing object graphs. A practical use case is high-frequency financial trading platforms, where predictable microsecond response times preclude any pause caused by traditional runtime garbage collectors.
+Oblivious RAM is a cryptographic primitive that hides memory access patterns from an observer, preventing side-channel inference attacks. Even if an adversary monitors the exact addresses read or written during execution, ORAM continuously shuffles and re-encrypts data to make every access sequence indistinguishable from random noise. This matters because sophisticated attackers leverage hardware telemetry, cache timings, and bus monitoring to infer sensitive encryption keys or user data from unencrypted memory traces. Developers apply ORAM in secure multi-party computation, cloud outsourcing, and confidential enclaves to ensure that algorithms leak zero information through physical access patterns.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#100D20"/>
+    <stop offset="0%" stop-color="#071A1A"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#A78BFA"/>
-    <stop offset="100%" stop-color="#22D3EE"/>
+    <stop offset="0%" stop-color="#2DD4BF"/>
+    <stop offset="100%" stop-color="#60A5FA"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#A78BFA" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#2DD4BF" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -73,14 +73,14 @@ Generative region-based memory management optimizes application performance by g
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="1017"
+<rect width="1200" height="968"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="1017"
+<rect width="1200" height="968"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="1017"
+<rect x="0" y="0" width="7" height="968"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,16 +89,15 @@ Generative region-based memory management optimizes application performance by g
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="1103" cy="103" r="1" fill="#A78BFA" opacity=".4"/><circle cx="949" cy="235" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1104" cy="94" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1006" cy="217" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1121" cy="196" r="1" fill="#A78BFA" opacity=".4"/><circle cx="946" cy="203" r="2" fill="#A78BFA" opacity=".4"/><circle cx="956" cy="127" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1030" cy="89" r="1" fill="#A78BFA" opacity=".4"/><circle cx="958" cy="61" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1146" cy="113" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1023" cy="116" r="2" fill="#A78BFA" opacity=".4"/><circle cx="895" cy="49" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1103" cy="163" r="2" fill="#A78BFA" opacity=".4"/><circle cx="856" cy="38" r="1" fill="#A78BFA" opacity=".4"/><circle cx="933" cy="161" r="1" fill="#A78BFA" opacity=".4"/>
+  <circle cx="865" cy="49" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="906" cy="115" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="925" cy="194" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1084" cy="186" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="878" cy="34" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="978" cy="25" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="864" cy="196" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="998" cy="40" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1001" cy="210" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="856" cy="181" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1062" cy="85" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="972" cy="135" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="915" cy="140" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="909" cy="56" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="946" cy="216" r="2" fill="#2DD4BF" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <rect x="900" y="75" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#A78BFA" stroke-width="2"/>
-<rect x="1000" y="75" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#22D3EE" stroke-width="2"/>
-<rect x="900" y="170" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#A78BFA" stroke-width="2"/>
-<rect x="1000" y="170" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#22D3EE" stroke-width="2"/>
-<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#A78BFA" stroke-width="2" fill="none"/>
+  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#2DD4BF" fill-opacity=".055" stroke="#2DD4BF" stroke-width="3"/>
+<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#60A5FA" stroke-width="3.5"/>
+<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#60A5FA" stroke-width="3.5"/>
+<circle cx="990" cy="151" r="3" fill="#60A5FA"/>
 </g>
 
 <!-- Header -->
@@ -110,7 +109,7 @@ Generative region-based memory management optimizes application performance by g
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#A78BFA"> / </tspan>
+    <tspan fill="#2DD4BF"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -122,41 +121,40 @@ Generative region-based memory management optimizes application performance by g
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#A78BFA">
-    SOFTWARE ENGINEERING
+    fill="#2DD4BF">
+    CYBERSECURITY
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="34" font-weight="700" fill="#F8FAFC">Mitigating Garbage Collection Pauses</text>
-<text x="76" y="253" font-size="34" font-weight="700" fill="#F8FAFC">with Generative Region-Based Memory</text>
-<text x="76" y="302" font-size="34" font-weight="700" fill="#F8FAFC">Management</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Side-Channel Inference</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">via Oblivious RAM</text>
 
   <!-- Divider -->
-  <line x1="76" y1="347"
-    x2="1124" y2="347"
+  <line x1="76" y1="298"
+    x2="1124" y2="298"
     stroke="#64748B"
     stroke-width="1"
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="407" font-size="18" font-weight="400" fill="#CBD5E1">Generative region-based memory management optimizes application performance by grouping objects</text>
-<text x="76" y="439" font-size="18" font-weight="400" fill="#CBD5E1">into discrete execution regions with shared lifespans, bypassing traditional tracing garbage</text>
-<text x="76" y="471" font-size="18" font-weight="400" fill="#CBD5E1">collection. This approach matters because deterministic deallocation eliminates unpredictable</text>
-<text x="76" y="503" font-size="18" font-weight="400" fill="#CBD5E1">stop-the-world latency spikes in high-throughput systems. It works by associating object</text>
-<text x="76" y="535" font-size="18" font-weight="400" fill="#CBD5E1">allocations with lexical scopes or transactional contexts, allowing the runtime to reclaim entire</text>
-<text x="76" y="567" font-size="18" font-weight="400" fill="#CBD5E1">memory pages instantly when the region exits without traversing object graphs. A practical use</text>
-<text x="76" y="599" font-size="18" font-weight="400" fill="#CBD5E1">case is high-frequency financial trading platforms, where predictable microsecond response times</text>
-<text x="76" y="631" font-size="18" font-weight="400" fill="#CBD5E1">preclude any pause caused by traditional runtime garbage collectors.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Oblivious RAM is a cryptographic primitive that hides memory access patterns from an observer,</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">preventing side-channel inference attacks. Even if an adversary monitors the exact addresses read</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">or written during execution, ORAM continuously shuffles and re-encrypts data to make every access</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">sequence indistinguishable from random noise. This matters because sophisticated attackers</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">leverage hardware telemetry, cache timings, and bus monitoring to infer sensitive encryption keys</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">or user data from unencrypted memory traces. Developers apply ORAM in secure multi-party</text>
+<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">computation, cloud outsourcing, and confidential enclaves to ensure that algorithms leak zero</text>
+<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">information through physical access patterns.</text>
 
   <!-- Takeaway panel -->
-  <rect x="76" y="689"
+  <rect x="76" y="640"
     width="1048"
     height="175"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
-  <rect x="76" y="689"
+  <rect x="76" y="640"
     width="4"
     height="175"
     rx="2"
@@ -164,42 +162,42 @@ Generative region-based memory management optimizes application performance by g
     class="accent-line"/>
 
   <text x="101"
-    y="729"
+    y="680"
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#A78BFA">
+    fill="#2DD4BF">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="776" font-size="17" font-weight="600" fill="#F8FAFC">Adopt region-based memory strategies in performance-critical execution paths to</text>
-<text x="101" y="804" font-size="17" font-weight="600" fill="#F8FAFC">eliminate unpredictable garbage collection pauses and achieve strict deterministic</text>
-<text x="101" y="832" font-size="17" font-weight="600" fill="#F8FAFC">latency bounds.</text>
+  <text x="101" y="727" font-size="17" font-weight="600" fill="#F8FAFC">Integrate Oblivious RAM in untrusted execution environments to neutralize hardware</text>
+<text x="101" y="755" font-size="17" font-weight="600" fill="#F8FAFC">memory profiling and safeguard confidential data against sophisticated side-channel</text>
+<text x="101" y="783" font-size="17" font-weight="600" fill="#F8FAFC">attacks.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="906"
-    x2="1124" y2="906"
+  <line x1="76" y1="857"
+    x2="1124" y2="857"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="949"
+  <text x="76" y="900"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="949"
+  <text x="1124" y="900"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-19 06:07:58 · DHAKA
+    UPDATED 2026-12-19 14:55:35 · DHAKA
   </text>
 
-  <text x="76" y="976"
+  <text x="76" y="927"
     font-size="10"
     letter-spacing="1.2"
-    fill="#A78BFA">
+    fill="#2DD4BF">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 
