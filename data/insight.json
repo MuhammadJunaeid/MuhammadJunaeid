@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating Resource Exhaustion with eBPF Program Verification",
-  "category": "Cybersecurity",
-  "explanation": "Extended Berkeley Packet Filter allows developers to run sandboxed programs directly inside the Linux kernel kernel space without loading traditional kernel modules. This matters because it enables high-performance observability and networking without sacrificing system stability. It works by passing bytecode through an in-kernel static verifier that proves the program will always terminate and never access unauthorized memory before compilation. A real-world use case involves deploying real-time security monitoring agents that inspect system calls and network packets at line rate, intercepting unauthorized execution paths safely before user-space context switches occur.",
-  "takeaway": "Leverage eBPF verification to execute safe, low-level kernel tracing and network filtering logic without risking operating system crashes or security vulnerabilities.",
-  "published_at": "2026-12-20 01:00:13",
+  "title": "Mitigating Distributed Deadlocks with Wait-For Graph Reduction",
+  "category": "Software Engineering",
+  "explanation": "Distributed deadlocks occur when multiple asynchronous nodes acquire interdependent resources across network boundaries, causing thread or process execution to halt indefinitely. Wait-for graph reduction mitigates this failure mode by constructing a global directed graph representing resource allocation and waiting states across all nodes. Periodically running cycle-detection algorithms, such as Tarjan strongly connected components, allows the system to identify circular dependencies. Once detected, the coordinator terminates or rolls back a designated transaction to restore system liveness without manual intervention.",
+  "takeaway": "Implementing asynchronous wait-for graph reduction in distributed databases prevents silent deadlocks across microservices, ensuring high availability and predictable system recovery under heavy transactional contention.",
+  "published_at": "2026-12-20 05:44:25",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261220010013",
+  "cache_token": "20261220054425",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Mitigating Serialization Vulnerabilities with Safe Schema-Driven Deserialization",
     "Mitigating Single Points of Failure with CRDTs",
     "Mitigating Privilege Escalation with Capability-Based Access Control",
     "Mitigating State Divergence with Event Sourcing",
@@ -29,6 +28,7 @@
     "Mitigating Garbage Collection Pauses with Generative Region-Based Memory Management",
     "Mitigating Side-Channel Inference via Oblivious RAM",
     "Mitigating State Inconsistency with Deterministic Simulation Testing",
-    "Mitigating Resource Exhaustion with eBPF Program Verification"
+    "Mitigating Resource Exhaustion with eBPF Program Verification",
+    "Mitigating Distributed Deadlocks with Wait-For Graph Reduction"
   ]
 }
