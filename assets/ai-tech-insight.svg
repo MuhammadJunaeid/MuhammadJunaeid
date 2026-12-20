@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="936"
-viewBox="0 0 1200 936"
+height="1000"
+viewBox="0 0 1200 1000"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Distributed Deadlocks with Wait-For Graph Reduction</title>
+<title id="svg-title">Mitigating Type Incoherence with Abstract Interpretation</title>
 
 <desc id="svg-description">
-Distributed deadlocks occur when multiple asynchronous nodes acquire interdependent resources across network boundaries, causing thread or process execution to halt indefinitely. Wait-for graph reduction mitigates this failure mode by constructing a global directed graph representing resource allocation and waiting states across all nodes. Periodically running cycle-detection algorithms, such as Tarjan strongly connected components, allows the system to identify circular dependencies. Once detected, the coordinator terminates or rolls back a designated transaction to restore system liveness without manual intervention.
+Abstract interpretation is a static analysis framework that proves program correctness by approximating the semantics of a system over a lattice of abstract values. It matters because it enables compilers and verification tools to mathematically guarantee the absence of runtime type errors, null dereferences, and buffer overflows before deployment. The technique works by executing code using abstract domain values instead of concrete inputs, mapping infinite execution traces into finite, computable fixpoints through widening and narrowing operators. A practical use case involves safety-critical embedded systems development, where static analyzers verify adherence to MISRA coding standards by proving that control flow paths cannot trigger undefined behavior.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#091625"/>
+    <stop offset="0%" stop-color="#100D20"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#60A5FA"/>
-    <stop offset="100%" stop-color="#34D399"/>
+    <stop offset="0%" stop-color="#A78BFA"/>
+    <stop offset="100%" stop-color="#22D3EE"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#60A5FA" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#A78BFA" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -73,14 +73,14 @@ Distributed deadlocks occur when multiple asynchronous nodes acquire interdepend
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="936"
+<rect width="1200" height="1000"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="936"
+<rect width="1200" height="1000"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="936"
+<rect x="0" y="0" width="7" height="1000"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,16 +89,16 @@ Distributed deadlocks occur when multiple asynchronous nodes acquire interdepend
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="1037" cy="133" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1026" cy="73" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1074" cy="177" r="2" fill="#60A5FA" opacity=".4"/><circle cx="951" cy="109" r="1" fill="#60A5FA" opacity=".4"/><circle cx="907" cy="217" r="2" fill="#60A5FA" opacity=".4"/><circle cx="894" cy="113" r="2" fill="#60A5FA" opacity=".4"/><circle cx="879" cy="33" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1147" cy="121" r="1" fill="#60A5FA" opacity=".4"/><circle cx="850" cy="182" r="2" fill="#60A5FA" opacity=".4"/><circle cx="958" cy="84" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1048" cy="177" r="2" fill="#60A5FA" opacity=".4"/><circle cx="921" cy="67" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1065" cy="43" r="1" fill="#60A5FA" opacity=".4"/><circle cx="975" cy="128" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1017" cy="127" r="2" fill="#60A5FA" opacity=".4"/>
+  <circle cx="1010" cy="163" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1010" cy="130" r="2" fill="#A78BFA" opacity=".4"/><circle cx="986" cy="59" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1052" cy="172" r="2" fill="#A78BFA" opacity=".4"/><circle cx="985" cy="26" r="2" fill="#A78BFA" opacity=".4"/><circle cx="883" cy="134" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1027" cy="243" r="1" fill="#A78BFA" opacity=".4"/><circle cx="862" cy="243" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1058" cy="117" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1075" cy="121" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1150" cy="169" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1120" cy="93" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1115" cy="192" r="2" fill="#A78BFA" opacity=".4"/><circle cx="990" cy="233" r="1" fill="#A78BFA" opacity=".4"/><circle cx="956" cy="48" r="1" fill="#A78BFA" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <rect x="900" y="75" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#60A5FA" stroke-width="2"/>
-<rect x="1000" y="75" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#34D399" stroke-width="2"/>
-<rect x="900" y="170" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#60A5FA" stroke-width="2"/>
-<rect x="1000" y="170" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#34D399" stroke-width="2"/>
-<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#60A5FA" stroke-width="2" fill="none"/>
+  <rect x="900" y="75" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#A78BFA" stroke-width="2"/>
+<rect x="1000" y="75" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#22D3EE" stroke-width="2"/>
+<rect x="900" y="170" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#A78BFA" stroke-width="2"/>
+<rect x="1000" y="170" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#22D3EE" stroke-width="2"/>
+<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#A78BFA" stroke-width="2" fill="none"/>
 </g>
 
 <!-- Header -->
@@ -110,7 +110,7 @@ Distributed deadlocks occur when multiple asynchronous nodes acquire interdepend
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#60A5FA"> / </tspan>
+    <tspan fill="#A78BFA"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -122,13 +122,13 @@ Distributed deadlocks occur when multiple asynchronous nodes acquire interdepend
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#60A5FA">
+    fill="#A78BFA">
     SOFTWARE ENGINEERING
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Distributed Deadlocks</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">with Wait-For Graph Reduction</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Type Incoherence with</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Abstract Interpretation</text>
 
   <!-- Divider -->
   <line x1="76" y1="298"
@@ -138,23 +138,25 @@ Distributed deadlocks occur when multiple asynchronous nodes acquire interdepend
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Distributed deadlocks occur when multiple asynchronous nodes acquire interdependent resources</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">across network boundaries, causing thread or process execution to halt indefinitely. Wait-for</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">graph reduction mitigates this failure mode by constructing a global directed graph representing</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">resource allocation and waiting states across all nodes. Periodically running cycle-detection</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">algorithms, such as Tarjan strongly connected components, allows the system to identify circular</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">dependencies. Once detected, the coordinator terminates or rolls back a designated transaction to</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">restore system liveness without manual intervention.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Abstract interpretation is a static analysis framework that proves program correctness by</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">approximating the semantics of a system over a lattice of abstract values. It matters because it</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">enables compilers and verification tools to mathematically guarantee the absence of runtime type</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">errors, null dereferences, and buffer overflows before deployment. The technique works by</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">executing code using abstract domain values instead of concrete inputs, mapping infinite execution</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">traces into finite, computable fixpoints through widening and narrowing operators. A practical use</text>
+<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">case involves safety-critical embedded systems development, where static analyzers verify</text>
+<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">adherence to MISRA coding standards by proving that control flow paths cannot trigger undefined</text>
+<text x="76" y="614" font-size="18" font-weight="400" fill="#CBD5E1">behavior.</text>
 
   <!-- Takeaway panel -->
-  <rect x="76" y="608"
+  <rect x="76" y="672"
     width="1048"
     height="175"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
-  <rect x="76" y="608"
+  <rect x="76" y="672"
     width="4"
     height="175"
     rx="2"
@@ -162,42 +164,42 @@ Distributed deadlocks occur when multiple asynchronous nodes acquire interdepend
     class="accent-line"/>
 
   <text x="101"
-    y="648"
+    y="712"
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#60A5FA">
+    fill="#A78BFA">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="695" font-size="17" font-weight="600" fill="#F8FAFC">Implementing asynchronous wait-for graph reduction in distributed databases prevents</text>
-<text x="101" y="723" font-size="17" font-weight="600" fill="#F8FAFC">silent deadlocks across microservices, ensuring high availability and predictable system</text>
-<text x="101" y="751" font-size="17" font-weight="600" fill="#F8FAFC">recovery under heavy transactional contention.</text>
+  <text x="101" y="759" font-size="17" font-weight="600" fill="#F8FAFC">Integrating abstract interpretation into your CI pipeline catches complex state and type</text>
+<text x="101" y="787" font-size="17" font-weight="600" fill="#F8FAFC">errors early, ensuring rigorous software reliability without sacrificing runtime</text>
+<text x="101" y="815" font-size="17" font-weight="600" fill="#F8FAFC">performance.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="825"
-    x2="1124" y2="825"
+  <line x1="76" y1="889"
+    x2="1124" y2="889"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="868"
+  <text x="76" y="932"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="868"
+  <text x="1124" y="932"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-20 05:44:25 · DHAKA
+    UPDATED 2026-12-20 09:51:54 · DHAKA
   </text>
 
-  <text x="76" y="895"
+  <text x="76" y="959"
     font-size="10"
     letter-spacing="1.2"
-    fill="#60A5FA">
+    fill="#A78BFA">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 
