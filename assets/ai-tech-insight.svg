@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="908"
-viewBox="0 0 1200 908"
+height="936"
+viewBox="0 0 1200 936"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Privilege Escalation with Capability-Based Security</title>
+<title id="svg-title">Mitigating API Drift with Contract-First Schema Evolution</title>
 
 <desc id="svg-description">
-Capability-based security shifts access control from identity-based permissions to unforgeable reference tokens called capabilities. This matters because traditional access control lists suffer from the confused deputy problem, where a program is tricked into misusing its authority. Capabilities work by binding permissions strictly to the object reference itself, meaning code can only access resources explicitly passed to it. In practice, modern microkernels and WebAssembly runtimes leverage this model to sandbox untrusted plugins, ensuring that a compromised component cannot escalate privileges or access unauthorized system memory.
+API drift occurs when producer and consumer services fall out of sync regarding data structures, leading to runtime failures and broken integrations. Contract-first schema evolution prevents this by treating interface definitions as the single source of truth prior to implementation. Using semantic versioning and compatibility checkers embedded in the CI pipeline, developers validate modifications against historical schemas before code deployment. This practice matters because it decouples service lifecycles, eliminates integration ambiguities, and enforces backward and forward compatibility guarantees across distributed microservices.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#081713"/>
+    <stop offset="0%" stop-color="#091625"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#34D399"/>
-    <stop offset="100%" stop-color="#22D3EE"/>
+    <stop offset="0%" stop-color="#60A5FA"/>
+    <stop offset="100%" stop-color="#34D399"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#34D399" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#60A5FA" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -73,14 +73,14 @@ Capability-based security shifts access control from identity-based permissions 
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="908"
+<rect width="1200" height="936"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="908"
+<rect width="1200" height="936"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="908"
+<rect x="0" y="0" width="7" height="936"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,15 +89,16 @@ Capability-based security shifts access control from identity-based permissions 
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="911" cy="238" r="1" fill="#34D399" opacity=".4"/><circle cx="1027" cy="216" r="1" fill="#34D399" opacity=".4"/><circle cx="1084" cy="141" r="2" fill="#34D399" opacity=".4"/><circle cx="1075" cy="143" r="2" fill="#34D399" opacity=".4"/><circle cx="992" cy="222" r="1" fill="#34D399" opacity=".4"/><circle cx="1120" cy="123" r="1" fill="#34D399" opacity=".4"/><circle cx="1074" cy="47" r="2" fill="#34D399" opacity=".4"/><circle cx="903" cy="162" r="2" fill="#34D399" opacity=".4"/><circle cx="1100" cy="52" r="2" fill="#34D399" opacity=".4"/><circle cx="929" cy="209" r="1" fill="#34D399" opacity=".4"/><circle cx="1078" cy="188" r="1" fill="#34D399" opacity=".4"/><circle cx="905" cy="178" r="2" fill="#34D399" opacity=".4"/><circle cx="870" cy="87" r="2" fill="#34D399" opacity=".4"/><circle cx="1131" cy="50" r="2" fill="#34D399" opacity=".4"/><circle cx="1077" cy="159" r="2" fill="#34D399" opacity=".4"/>
+  <circle cx="923" cy="251" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1017" cy="51" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1133" cy="47" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1125" cy="248" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1095" cy="150" r="2" fill="#60A5FA" opacity=".4"/><circle cx="950" cy="113" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1053" cy="128" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1001" cy="242" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1125" cy="86" r="1" fill="#60A5FA" opacity=".4"/><circle cx="966" cy="155" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1051" cy="67" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1117" cy="105" r="1" fill="#60A5FA" opacity=".4"/><circle cx="957" cy="70" r="1" fill="#60A5FA" opacity=".4"/><circle cx="879" cy="42" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1006" cy="51" r="2" fill="#60A5FA" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#34D399" fill-opacity=".055" stroke="#34D399" stroke-width="3"/>
-<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#22D3EE" stroke-width="3.5"/>
-<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#22D3EE" stroke-width="3.5"/>
-<circle cx="990" cy="151" r="3" fill="#22D3EE"/>
+  <rect x="900" y="75" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#60A5FA" stroke-width="2"/>
+<rect x="1000" y="75" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#34D399" stroke-width="2"/>
+<rect x="900" y="170" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#60A5FA" stroke-width="2"/>
+<rect x="1000" y="170" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#34D399" stroke-width="2"/>
+<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#60A5FA" stroke-width="2" fill="none"/>
 </g>
 
 <!-- Header -->
@@ -109,7 +110,7 @@ Capability-based security shifts access control from identity-based permissions 
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#34D399"> / </tspan>
+    <tspan fill="#60A5FA"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -121,13 +122,13 @@ Capability-based security shifts access control from identity-based permissions 
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#34D399">
-    CYBERSECURITY
+    fill="#60A5FA">
+    SOFTWARE ENGINEERING
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Privilege Escalation with</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Capability-Based Security</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating API Drift with</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Contract-First Schema Evolution</text>
 
   <!-- Divider -->
   <line x1="76" y1="298"
@@ -137,25 +138,25 @@ Capability-based security shifts access control from identity-based permissions 
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Capability-based security shifts access control from identity-based permissions to unforgeable</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">reference tokens called capabilities. This matters because traditional access control lists suffer</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">from the confused deputy problem, where a program is tricked into misusing its authority.</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">Capabilities work by binding permissions strictly to the object reference itself, meaning code can</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">only access resources explicitly passed to it. In practice, modern microkernels and WebAssembly</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">runtimes leverage this model to sandbox untrusted plugins, ensuring that a compromised component</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">cannot escalate privileges or access unauthorized system memory.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">API drift occurs when producer and consumer services fall out of sync regarding data structures,</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">leading to runtime failures and broken integrations. Contract-first schema evolution prevents this</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">by treating interface definitions as the single source of truth prior to implementation. Using</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">semantic versioning and compatibility checkers embedded in the CI pipeline, developers validate</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">modifications against historical schemas before code deployment. This practice matters because it</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">decouples service lifecycles, eliminates integration ambiguities, and enforces backward and</text>
+<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">forward compatibility guarantees across distributed microservices.</text>
 
   <!-- Takeaway panel -->
   <rect x="76" y="608"
     width="1048"
-    height="147"
+    height="175"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
   <rect x="76" y="608"
     width="4"
-    height="147"
+    height="175"
     rx="2"
     fill="url(#accent)"
     class="accent-line"/>
@@ -165,37 +166,38 @@ Capability-based security shifts access control from identity-based permissions 
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#34D399">
+    fill="#60A5FA">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="695" font-size="17" font-weight="600" fill="#F8FAFC">Adopt capability-based designs in your component architectures to enforce principle of</text>
-<text x="101" y="723" font-size="17" font-weight="600" fill="#F8FAFC">least privilege natively and eliminate whole classes of confused deputy vulnerabilities.</text>
+  <text x="101" y="695" font-size="17" font-weight="600" fill="#F8FAFC">Enforcing automated contract validation in your CI pipeline prevents breaking changes,</text>
+<text x="101" y="723" font-size="17" font-weight="600" fill="#F8FAFC">ensuring seamless inter-service communication and eliminating manual integration</text>
+<text x="101" y="751" font-size="17" font-weight="600" fill="#F8FAFC">overhead.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="797"
-    x2="1124" y2="797"
+  <line x1="76" y1="825"
+    x2="1124" y2="825"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="840"
+  <text x="76" y="868"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="840"
+  <text x="1124" y="868"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-20 22:54:30 · DHAKA
+    UPDATED 2026-12-21 03:09:22 · DHAKA
   </text>
 
-  <text x="76" y="867"
+  <text x="76" y="895"
     font-size="10"
     letter-spacing="1.2"
-    fill="#34D399">
+    fill="#60A5FA">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 

@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating Privilege Escalation with Capability-Based Security",
-  "category": "Cybersecurity",
-  "explanation": "Capability-based security shifts access control from identity-based permissions to unforgeable reference tokens called capabilities. This matters because traditional access control lists suffer from the confused deputy problem, where a program is tricked into misusing its authority. Capabilities work by binding permissions strictly to the object reference itself, meaning code can only access resources explicitly passed to it. In practice, modern microkernels and WebAssembly runtimes leverage this model to sandbox untrusted plugins, ensuring that a compromised component cannot escalate privileges or access unauthorized system memory.",
-  "takeaway": "Adopt capability-based designs in your component architectures to enforce principle of least privilege natively and eliminate whole classes of confused deputy vulnerabilities.",
-  "published_at": "2026-12-20 22:54:30",
+  "title": "Mitigating API Drift with Contract-First Schema Evolution",
+  "category": "Software Engineering",
+  "explanation": "API drift occurs when producer and consumer services fall out of sync regarding data structures, leading to runtime failures and broken integrations. Contract-first schema evolution prevents this by treating interface definitions as the single source of truth prior to implementation. Using semantic versioning and compatibility checkers embedded in the CI pipeline, developers validate modifications against historical schemas before code deployment. This practice matters because it decouples service lifecycles, eliminates integration ambiguities, and enforces backward and forward compatibility guarantees across distributed microservices.",
+  "takeaway": "Enforcing automated contract validation in your CI pipeline prevents breaking changes, ensuring seamless inter-service communication and eliminating manual integration overhead.",
+  "published_at": "2026-12-21 03:09:22",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261220225430",
+  "cache_token": "20261221030922",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Mitigating Spectral Bias in Neural Networks with Neural Tangent Kernels",
     "Mitigating Prompt Injection via Dual-LLM Control-Flow Separation",
     "Mitigating Undefined Behavior with Rust Safe Lifetimes",
     "Mitigating State Exploitation with Confidential Computing Enclaves",
@@ -29,6 +28,7 @@
     "Mitigating Distributed Deadlocks with Wait-For Graph Reduction",
     "Mitigating Type Incoherence with Abstract Interpretation",
     "Mitigating Concurrency Hazards with Software Transactional Memory",
-    "Mitigating Privilege Escalation with Capability-Based Security"
+    "Mitigating Privilege Escalation with Capability-Based Security",
+    "Mitigating API Drift with Contract-First Schema Evolution"
   ]
 }
