@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="1000"
-viewBox="0 0 1200 1000"
+height="904"
+viewBox="0 0 1200 904"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Type Incoherence with Abstract Interpretation</title>
+<title id="svg-title">Mitigating Concurrency Hazards with Software Transactional Memory</title>
 
 <desc id="svg-description">
-Abstract interpretation is a static analysis framework that proves program correctness by approximating the semantics of a system over a lattice of abstract values. It matters because it enables compilers and verification tools to mathematically guarantee the absence of runtime type errors, null dereferences, and buffer overflows before deployment. The technique works by executing code using abstract domain values instead of concrete inputs, mapping infinite execution traces into finite, computable fixpoints through widening and narrowing operators. A practical use case involves safety-critical embedded systems development, where static analyzers verify adherence to MISRA coding standards by proving that control flow paths cannot trigger undefined behavior.
+Software Transactional Memory simplifies concurrent programming by treating memory operations like database transactions. Instead of managing explicit locks which risk deadlocks and priority inversion, developers wrap critical sections in atomic blocks. The runtime tracks read and write sets optimistically. If no conflicts occur, the transaction commits atomically. If another thread modifies the same memory location concurrently, the runtime aborts, rolls back state changes, and automatically retries the operation, ensuring thread safety without lock granularity overhead.
 </desc>
 
 <defs>
@@ -73,14 +73,14 @@ Abstract interpretation is a static analysis framework that proves program corre
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="1000"
+<rect width="1200" height="904"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="1000"
+<rect width="1200" height="904"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="1000"
+<rect x="0" y="0" width="7" height="904"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,7 +89,7 @@ Abstract interpretation is a static analysis framework that proves program corre
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="1010" cy="163" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1010" cy="130" r="2" fill="#A78BFA" opacity=".4"/><circle cx="986" cy="59" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1052" cy="172" r="2" fill="#A78BFA" opacity=".4"/><circle cx="985" cy="26" r="2" fill="#A78BFA" opacity=".4"/><circle cx="883" cy="134" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1027" cy="243" r="1" fill="#A78BFA" opacity=".4"/><circle cx="862" cy="243" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1058" cy="117" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1075" cy="121" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1150" cy="169" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1120" cy="93" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1115" cy="192" r="2" fill="#A78BFA" opacity=".4"/><circle cx="990" cy="233" r="1" fill="#A78BFA" opacity=".4"/><circle cx="956" cy="48" r="1" fill="#A78BFA" opacity=".4"/>
+  <circle cx="895" cy="63" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1092" cy="86" r="2" fill="#A78BFA" opacity=".4"/><circle cx="870" cy="185" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1110" cy="37" r="1" fill="#A78BFA" opacity=".4"/><circle cx="931" cy="253" r="1" fill="#A78BFA" opacity=".4"/><circle cx="869" cy="27" r="1" fill="#A78BFA" opacity=".4"/><circle cx="926" cy="179" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1071" cy="110" r="2" fill="#A78BFA" opacity=".4"/><circle cx="949" cy="215" r="2" fill="#A78BFA" opacity=".4"/><circle cx="875" cy="76" r="1" fill="#A78BFA" opacity=".4"/><circle cx="995" cy="234" r="2" fill="#A78BFA" opacity=".4"/><circle cx="887" cy="150" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1029" cy="49" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1033" cy="45" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1023" cy="95" r="1" fill="#A78BFA" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
@@ -127,8 +127,8 @@ Abstract interpretation is a static analysis framework that proves program corre
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Type Incoherence with</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Abstract Interpretation</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Concurrency Hazards with</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Software Transactional Memory</text>
 
   <!-- Divider -->
   <line x1="76" y1="298"
@@ -138,25 +138,22 @@ Abstract interpretation is a static analysis framework that proves program corre
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Abstract interpretation is a static analysis framework that proves program correctness by</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">approximating the semantics of a system over a lattice of abstract values. It matters because it</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">enables compilers and verification tools to mathematically guarantee the absence of runtime type</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">errors, null dereferences, and buffer overflows before deployment. The technique works by</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">executing code using abstract domain values instead of concrete inputs, mapping infinite execution</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">traces into finite, computable fixpoints through widening and narrowing operators. A practical use</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">case involves safety-critical embedded systems development, where static analyzers verify</text>
-<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">adherence to MISRA coding standards by proving that control flow paths cannot trigger undefined</text>
-<text x="76" y="614" font-size="18" font-weight="400" fill="#CBD5E1">behavior.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Software Transactional Memory simplifies concurrent programming by treating memory operations like</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">database transactions. Instead of managing explicit locks which risk deadlocks and priority</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">inversion, developers wrap critical sections in atomic blocks. The runtime tracks read and write</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">sets optimistically. If no conflicts occur, the transaction commits atomically. If another thread</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">modifies the same memory location concurrently, the runtime aborts, rolls back state changes, and</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">automatically retries the operation, ensuring thread safety without lock granularity overhead.</text>
 
   <!-- Takeaway panel -->
-  <rect x="76" y="672"
+  <rect x="76" y="576"
     width="1048"
     height="175"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
-  <rect x="76" y="672"
+  <rect x="76" y="576"
     width="4"
     height="175"
     rx="2"
@@ -164,7 +161,7 @@ Abstract interpretation is a static analysis framework that proves program corre
     class="accent-line"/>
 
   <text x="101"
-    y="712"
+    y="616"
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
@@ -172,31 +169,31 @@ Abstract interpretation is a static analysis framework that proves program corre
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="759" font-size="17" font-weight="600" fill="#F8FAFC">Integrating abstract interpretation into your CI pipeline catches complex state and type</text>
-<text x="101" y="787" font-size="17" font-weight="600" fill="#F8FAFC">errors early, ensuring rigorous software reliability without sacrificing runtime</text>
-<text x="101" y="815" font-size="17" font-weight="600" fill="#F8FAFC">performance.</text>
+  <text x="101" y="663" font-size="17" font-weight="600" fill="#F8FAFC">Adopt Software Transactional Memory to compose concurrent operations safely, eliminating</text>
+<text x="101" y="691" font-size="17" font-weight="600" fill="#F8FAFC">explicit lock management while maintaining high throughput in multi-threaded software</text>
+<text x="101" y="719" font-size="17" font-weight="600" fill="#F8FAFC">architectures.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="889"
-    x2="1124" y2="889"
+  <line x1="76" y1="793"
+    x2="1124" y2="793"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="932"
+  <text x="76" y="836"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="932"
+  <text x="1124" y="836"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-20 09:51:54 · DHAKA
+    UPDATED 2026-12-20 17:42:32 · DHAKA
   </text>
 
-  <text x="76" y="959"
+  <text x="76" y="863"
     font-size="10"
     letter-spacing="1.2"
     fill="#A78BFA">
