@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="904"
-viewBox="0 0 1200 904"
+height="908"
+viewBox="0 0 1200 908"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Concurrency Hazards with Software Transactional Memory</title>
+<title id="svg-title">Mitigating Privilege Escalation with Capability-Based Security</title>
 
 <desc id="svg-description">
-Software Transactional Memory simplifies concurrent programming by treating memory operations like database transactions. Instead of managing explicit locks which risk deadlocks and priority inversion, developers wrap critical sections in atomic blocks. The runtime tracks read and write sets optimistically. If no conflicts occur, the transaction commits atomically. If another thread modifies the same memory location concurrently, the runtime aborts, rolls back state changes, and automatically retries the operation, ensuring thread safety without lock granularity overhead.
+Capability-based security shifts access control from identity-based permissions to unforgeable reference tokens called capabilities. This matters because traditional access control lists suffer from the confused deputy problem, where a program is tricked into misusing its authority. Capabilities work by binding permissions strictly to the object reference itself, meaning code can only access resources explicitly passed to it. In practice, modern microkernels and WebAssembly runtimes leverage this model to sandbox untrusted plugins, ensuring that a compromised component cannot escalate privileges or access unauthorized system memory.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#100D20"/>
+    <stop offset="0%" stop-color="#081713"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#A78BFA"/>
+    <stop offset="0%" stop-color="#34D399"/>
     <stop offset="100%" stop-color="#22D3EE"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#A78BFA" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#34D399" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -73,14 +73,14 @@ Software Transactional Memory simplifies concurrent programming by treating memo
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="904"
+<rect width="1200" height="908"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="904"
+<rect width="1200" height="908"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="904"
+<rect x="0" y="0" width="7" height="908"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,16 +89,15 @@ Software Transactional Memory simplifies concurrent programming by treating memo
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="895" cy="63" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1092" cy="86" r="2" fill="#A78BFA" opacity=".4"/><circle cx="870" cy="185" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1110" cy="37" r="1" fill="#A78BFA" opacity=".4"/><circle cx="931" cy="253" r="1" fill="#A78BFA" opacity=".4"/><circle cx="869" cy="27" r="1" fill="#A78BFA" opacity=".4"/><circle cx="926" cy="179" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1071" cy="110" r="2" fill="#A78BFA" opacity=".4"/><circle cx="949" cy="215" r="2" fill="#A78BFA" opacity=".4"/><circle cx="875" cy="76" r="1" fill="#A78BFA" opacity=".4"/><circle cx="995" cy="234" r="2" fill="#A78BFA" opacity=".4"/><circle cx="887" cy="150" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1029" cy="49" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1033" cy="45" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1023" cy="95" r="1" fill="#A78BFA" opacity=".4"/>
+  <circle cx="911" cy="238" r="1" fill="#34D399" opacity=".4"/><circle cx="1027" cy="216" r="1" fill="#34D399" opacity=".4"/><circle cx="1084" cy="141" r="2" fill="#34D399" opacity=".4"/><circle cx="1075" cy="143" r="2" fill="#34D399" opacity=".4"/><circle cx="992" cy="222" r="1" fill="#34D399" opacity=".4"/><circle cx="1120" cy="123" r="1" fill="#34D399" opacity=".4"/><circle cx="1074" cy="47" r="2" fill="#34D399" opacity=".4"/><circle cx="903" cy="162" r="2" fill="#34D399" opacity=".4"/><circle cx="1100" cy="52" r="2" fill="#34D399" opacity=".4"/><circle cx="929" cy="209" r="1" fill="#34D399" opacity=".4"/><circle cx="1078" cy="188" r="1" fill="#34D399" opacity=".4"/><circle cx="905" cy="178" r="2" fill="#34D399" opacity=".4"/><circle cx="870" cy="87" r="2" fill="#34D399" opacity=".4"/><circle cx="1131" cy="50" r="2" fill="#34D399" opacity=".4"/><circle cx="1077" cy="159" r="2" fill="#34D399" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <rect x="900" y="75" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#A78BFA" stroke-width="2"/>
-<rect x="1000" y="75" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#22D3EE" stroke-width="2"/>
-<rect x="900" y="170" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#A78BFA" stroke-width="2"/>
-<rect x="1000" y="170" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#22D3EE" stroke-width="2"/>
-<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#A78BFA" stroke-width="2" fill="none"/>
+  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#34D399" fill-opacity=".055" stroke="#34D399" stroke-width="3"/>
+<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#22D3EE" stroke-width="3.5"/>
+<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#22D3EE" stroke-width="3.5"/>
+<circle cx="990" cy="151" r="3" fill="#22D3EE"/>
 </g>
 
 <!-- Header -->
@@ -110,7 +109,7 @@ Software Transactional Memory simplifies concurrent programming by treating memo
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#A78BFA"> / </tspan>
+    <tspan fill="#34D399"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -122,13 +121,13 @@ Software Transactional Memory simplifies concurrent programming by treating memo
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#A78BFA">
-    SOFTWARE ENGINEERING
+    fill="#34D399">
+    CYBERSECURITY
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Concurrency Hazards with</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Software Transactional Memory</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Privilege Escalation with</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Capability-Based Security</text>
 
   <!-- Divider -->
   <line x1="76" y1="298"
@@ -138,65 +137,65 @@ Software Transactional Memory simplifies concurrent programming by treating memo
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Software Transactional Memory simplifies concurrent programming by treating memory operations like</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">database transactions. Instead of managing explicit locks which risk deadlocks and priority</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">inversion, developers wrap critical sections in atomic blocks. The runtime tracks read and write</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">sets optimistically. If no conflicts occur, the transaction commits atomically. If another thread</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">modifies the same memory location concurrently, the runtime aborts, rolls back state changes, and</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">automatically retries the operation, ensuring thread safety without lock granularity overhead.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Capability-based security shifts access control from identity-based permissions to unforgeable</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">reference tokens called capabilities. This matters because traditional access control lists suffer</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">from the confused deputy problem, where a program is tricked into misusing its authority.</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">Capabilities work by binding permissions strictly to the object reference itself, meaning code can</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">only access resources explicitly passed to it. In practice, modern microkernels and WebAssembly</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">runtimes leverage this model to sandbox untrusted plugins, ensuring that a compromised component</text>
+<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">cannot escalate privileges or access unauthorized system memory.</text>
 
   <!-- Takeaway panel -->
-  <rect x="76" y="576"
+  <rect x="76" y="608"
     width="1048"
-    height="175"
+    height="147"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
-  <rect x="76" y="576"
+  <rect x="76" y="608"
     width="4"
-    height="175"
+    height="147"
     rx="2"
     fill="url(#accent)"
     class="accent-line"/>
 
   <text x="101"
-    y="616"
+    y="648"
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#A78BFA">
+    fill="#34D399">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="663" font-size="17" font-weight="600" fill="#F8FAFC">Adopt Software Transactional Memory to compose concurrent operations safely, eliminating</text>
-<text x="101" y="691" font-size="17" font-weight="600" fill="#F8FAFC">explicit lock management while maintaining high throughput in multi-threaded software</text>
-<text x="101" y="719" font-size="17" font-weight="600" fill="#F8FAFC">architectures.</text>
+  <text x="101" y="695" font-size="17" font-weight="600" fill="#F8FAFC">Adopt capability-based designs in your component architectures to enforce principle of</text>
+<text x="101" y="723" font-size="17" font-weight="600" fill="#F8FAFC">least privilege natively and eliminate whole classes of confused deputy vulnerabilities.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="793"
-    x2="1124" y2="793"
+  <line x1="76" y1="797"
+    x2="1124" y2="797"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="836"
+  <text x="76" y="840"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="836"
+  <text x="1124" y="840"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-20 17:42:32 · DHAKA
+    UPDATED 2026-12-20 22:54:30 · DHAKA
   </text>
 
-  <text x="76" y="863"
+  <text x="76" y="867"
     font-size="10"
     letter-spacing="1.2"
-    fill="#A78BFA">
+    fill="#34D399">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 

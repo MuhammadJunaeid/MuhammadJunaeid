@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating Concurrency Hazards with Software Transactional Memory",
-  "category": "Software Engineering",
-  "explanation": "Software Transactional Memory simplifies concurrent programming by treating memory operations like database transactions. Instead of managing explicit locks which risk deadlocks and priority inversion, developers wrap critical sections in atomic blocks. The runtime tracks read and write sets optimistically. If no conflicts occur, the transaction commits atomically. If another thread modifies the same memory location concurrently, the runtime aborts, rolls back state changes, and automatically retries the operation, ensuring thread safety without lock granularity overhead.",
-  "takeaway": "Adopt Software Transactional Memory to compose concurrent operations safely, eliminating explicit lock management while maintaining high throughput in multi-threaded software architectures.",
-  "published_at": "2026-12-20 17:42:32",
+  "title": "Mitigating Privilege Escalation with Capability-Based Security",
+  "category": "Cybersecurity",
+  "explanation": "Capability-based security shifts access control from identity-based permissions to unforgeable reference tokens called capabilities. This matters because traditional access control lists suffer from the confused deputy problem, where a program is tricked into misusing its authority. Capabilities work by binding permissions strictly to the object reference itself, meaning code can only access resources explicitly passed to it. In practice, modern microkernels and WebAssembly runtimes leverage this model to sandbox untrusted plugins, ensuring that a compromised component cannot escalate privileges or access unauthorized system memory.",
+  "takeaway": "Adopt capability-based designs in your component architectures to enforce principle of least privilege natively and eliminate whole classes of confused deputy vulnerabilities.",
+  "published_at": "2026-12-20 22:54:30",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261220174232",
+  "cache_token": "20261220225430",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Mitigating State Divergence with Event Sourcing",
     "Mitigating Spectral Bias in Neural Networks with Neural Tangent Kernels",
     "Mitigating Prompt Injection via Dual-LLM Control-Flow Separation",
     "Mitigating Undefined Behavior with Rust Safe Lifetimes",
@@ -29,6 +28,7 @@
     "Mitigating Resource Exhaustion with eBPF Program Verification",
     "Mitigating Distributed Deadlocks with Wait-For Graph Reduction",
     "Mitigating Type Incoherence with Abstract Interpretation",
-    "Mitigating Concurrency Hazards with Software Transactional Memory"
+    "Mitigating Concurrency Hazards with Software Transactional Memory",
+    "Mitigating Privilege Escalation with Capability-Based Security"
   ]
 }
