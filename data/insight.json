@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating Supply Chain Vulnerabilities with Binary Transparency Logs",
-  "category": "Cybersecurity",
-  "explanation": "Binary transparency logs revolutionize software supply chain security by providing an immutable, append-only cryptographic record of every build artifact produced. This matters because traditional signature verification only proves who signed a binary, not when or how it was built, leaving systems vulnerable to compromised build pipelines. It works by recording cryptographic hashes of artifacts and their build metadata inside a Merkle tree structure, ensuring public audibility and tamper evidence without exposing proprietary source code. A real-world use case involves enterprise software distribution pipelines integrating transparency logs to cryptographically verify that third-party dependencies deployed to production match the exact source code audited by security teams.",
-  "takeaway": "Adopt cryptographic binary transparency logs to secure your software delivery pipelines, ensuring tamper-evident artifact tracking and verifiable provenance from source repository to production deployment.",
-  "published_at": "2026-12-21 10:15:45",
+  "title": "Mitigating Prompt Injection with Dual-LLM Control Planes",
+  "category": "Artificial Intelligence",
+  "explanation": "Prompt injection remains a critical vulnerability in Large Language Model applications, where untrusted user input overrides system instructions. Implementing a dual-LLM control plane architecture effectively mitigates this risk by decoupling the execution layer from the validation layer. A dedicated, highly constrained secondary model inspects incoming payloads for semantic manipulation attempts and structural breakouts before the primary task-execution model processes them. This defense-in-depth approach isolates untrusted data contexts, preventing direct prompt hijacking and unauthorized tool invocation while maintaining high throughput for standard user interactions.",
+  "takeaway": "De-couple AI system instructions from untrusted user data using a dedicated validation model to prevent prompt injection and secure downstream execution.",
+  "published_at": "2026-12-21 20:25:05",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261221101545",
+  "cache_token": "20261221202505",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Mitigating Undefined Behavior with Rust Safe Lifetimes",
     "Mitigating State Exploitation with Confidential Computing Enclaves",
     "Mitigating Memory Bottlenecks with Zero-Copy Deserialization",
     "Mitigating State Corruption with Linear Types",
@@ -29,6 +28,7 @@
     "Mitigating Concurrency Hazards with Software Transactional Memory",
     "Mitigating Privilege Escalation with Capability-Based Security",
     "Mitigating API Drift with Contract-First Schema Evolution",
-    "Mitigating Supply Chain Vulnerabilities with Binary Transparency Logs"
+    "Mitigating Supply Chain Vulnerabilities with Binary Transparency Logs",
+    "Mitigating Prompt Injection with Dual-LLM Control Planes"
   ]
 }
