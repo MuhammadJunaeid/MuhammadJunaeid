@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="940"
-viewBox="0 0 1200 940"
+height="968"
+viewBox="0 0 1200 968"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Prompt Injection with Dual-LLM Control Planes</title>
+<title id="svg-title">Mitigating State Divergence with Reversible Debugging</title>
 
 <desc id="svg-description">
-Prompt injection remains a critical vulnerability in Large Language Model applications, where untrusted user input overrides system instructions. Implementing a dual-LLM control plane architecture effectively mitigates this risk by decoupling the execution layer from the validation layer. A dedicated, highly constrained secondary model inspects incoming payloads for semantic manipulation attempts and structural breakouts before the primary task-execution model processes them. This defense-in-depth approach isolates untrusted data contexts, preventing direct prompt hijacking and unauthorized tool invocation while maintaining high throughput for standard user interactions.
+Reversible debugging records program execution history, allowing developers to step backward through code execution to inspect past variable states and instruction paths. This capability matters because traditional debugging only reveals current symptoms of failures, often forcing developers to repeatedly reproduce complex, non-deterministic bugs. It works by capturing system state checkpoints and logging non-deterministic inputs such as thread scheduling and system calls. A practical use case involves diagnosing race conditions and intermittent memory corruption bugs in high-throughput distributed microservices by replaying the exact failing execution sequence deterministically.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#091A20"/>
+    <stop offset="0%" stop-color="#091625"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#34D399"/>
-    <stop offset="100%" stop-color="#60A5FA"/>
+    <stop offset="0%" stop-color="#60A5FA"/>
+    <stop offset="100%" stop-color="#34D399"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#34D399" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#60A5FA" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -73,14 +73,14 @@ Prompt injection remains a critical vulnerability in Large Language Model applic
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="940"
+<rect width="1200" height="968"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="940"
+<rect width="1200" height="968"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="940"
+<rect x="0" y="0" width="7" height="968"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,34 +89,16 @@ Prompt injection remains a critical vulnerability in Large Language Model applic
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="864" cy="119" r="2" fill="#34D399" opacity=".4"/><circle cx="1014" cy="28" r="2" fill="#34D399" opacity=".4"/><circle cx="945" cy="160" r="1" fill="#34D399" opacity=".4"/><circle cx="1042" cy="134" r="2" fill="#34D399" opacity=".4"/><circle cx="1062" cy="150" r="1" fill="#34D399" opacity=".4"/><circle cx="906" cy="102" r="1" fill="#34D399" opacity=".4"/><circle cx="1101" cy="170" r="1" fill="#34D399" opacity=".4"/><circle cx="993" cy="163" r="2" fill="#34D399" opacity=".4"/><circle cx="856" cy="204" r="2" fill="#34D399" opacity=".4"/><circle cx="1049" cy="121" r="2" fill="#34D399" opacity=".4"/><circle cx="1129" cy="121" r="1" fill="#34D399" opacity=".4"/><circle cx="1070" cy="146" r="2" fill="#34D399" opacity=".4"/><circle cx="960" cy="217" r="1" fill="#34D399" opacity=".4"/><circle cx="887" cy="182" r="1" fill="#34D399" opacity=".4"/><circle cx="987" cy="138" r="2" fill="#34D399" opacity=".4"/>
+  <circle cx="972" cy="147" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1006" cy="152" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1005" cy="220" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1005" cy="59" r="1" fill="#60A5FA" opacity=".4"/><circle cx="888" cy="245" r="1" fill="#60A5FA" opacity=".4"/><circle cx="971" cy="249" r="2" fill="#60A5FA" opacity=".4"/><circle cx="919" cy="85" r="2" fill="#60A5FA" opacity=".4"/><circle cx="946" cy="29" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1134" cy="189" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1005" cy="254" r="1" fill="#60A5FA" opacity=".4"/><circle cx="940" cy="230" r="1" fill="#60A5FA" opacity=".4"/><circle cx="853" cy="89" r="2" fill="#60A5FA" opacity=".4"/><circle cx="953" cy="169" r="2" fill="#60A5FA" opacity=".4"/><circle cx="919" cy="38" r="2" fill="#60A5FA" opacity=".4"/><circle cx="958" cy="61" r="1" fill="#60A5FA" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <line x1="920" y1="90" x2="990" y2="65" stroke="#34D399" opacity=".4" stroke-width="2"/>
-<line x1="920" y1="90" x2="1060" y2="95" stroke="#34D399" opacity=".4" stroke-width="2"/>
-<line x1="920" y1="90" x2="930" y2="165" stroke="#34D399" opacity=".4" stroke-width="2"/>
-<line x1="920" y1="90" x2="1000" y2="145" stroke="#34D399" opacity=".4" stroke-width="2"/>
-<line x1="990" y1="65" x2="1060" y2="95" stroke="#34D399" opacity=".4" stroke-width="2"/>
-<line x1="990" y1="65" x2="930" y2="165" stroke="#34D399" opacity=".4" stroke-width="2"/>
-<line x1="990" y1="65" x2="1000" y2="145" stroke="#34D399" opacity=".4" stroke-width="2"/>
-<line x1="990" y1="65" x2="990" y2="220" stroke="#34D399" opacity=".4" stroke-width="2"/>
-<line x1="1060" y1="95" x2="1000" y2="145" stroke="#34D399" opacity=".4" stroke-width="2"/>
-<line x1="1060" y1="95" x2="1070" y2="175" stroke="#34D399" opacity=".4" stroke-width="2"/>
-<line x1="930" y1="165" x2="1000" y2="145" stroke="#34D399" opacity=".4" stroke-width="2"/>
-<line x1="930" y1="165" x2="1070" y2="175" stroke="#34D399" opacity=".4" stroke-width="2"/>
-<line x1="930" y1="165" x2="990" y2="220" stroke="#34D399" opacity=".4" stroke-width="2"/>
-<line x1="1000" y1="145" x2="1070" y2="175" stroke="#34D399" opacity=".4" stroke-width="2"/>
-<line x1="1000" y1="145" x2="990" y2="220" stroke="#34D399" opacity=".4" stroke-width="2"/>
-<line x1="1070" y1="175" x2="990" y2="220" stroke="#34D399" opacity=".4" stroke-width="2"/>
-<circle cx="920" cy="90" r="8" fill="#34D399"/>
-<circle cx="990" cy="65" r="8" fill="#60A5FA"/>
-<circle cx="1060" cy="95" r="8" fill="#34D399"/>
-<circle cx="930" cy="165" r="8" fill="#60A5FA"/>
-<circle cx="1000" cy="145" r="8" fill="#34D399"/>
-<circle cx="1070" cy="175" r="8" fill="#60A5FA"/>
-<circle cx="990" cy="220" r="8" fill="#34D399"/>
+  <rect x="900" y="75" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#60A5FA" stroke-width="2"/>
+<rect x="1000" y="75" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#34D399" stroke-width="2"/>
+<rect x="900" y="170" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#60A5FA" stroke-width="2"/>
+<rect x="1000" y="170" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#34D399" stroke-width="2"/>
+<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#60A5FA" stroke-width="2" fill="none"/>
 </g>
 
 <!-- Header -->
@@ -128,7 +110,7 @@ Prompt injection remains a critical vulnerability in Large Language Model applic
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#34D399"> / </tspan>
+    <tspan fill="#60A5FA"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -140,13 +122,13 @@ Prompt injection remains a critical vulnerability in Large Language Model applic
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#34D399">
-    ARTIFICIAL INTELLIGENCE
+    fill="#60A5FA">
+    SOFTWARE ENGINEERING
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Prompt Injection with</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Dual-LLM Control Planes</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating State Divergence with</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Reversible Debugging</text>
 
   <!-- Divider -->
   <line x1="76" y1="298"
@@ -156,26 +138,26 @@ Prompt injection remains a critical vulnerability in Large Language Model applic
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Prompt injection remains a critical vulnerability in Large Language Model applications, where</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">untrusted user input overrides system instructions. Implementing a dual-LLM control plane</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">architecture effectively mitigates this risk by decoupling the execution layer from the validation</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">layer. A dedicated, highly constrained secondary model inspects incoming payloads for semantic</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">manipulation attempts and structural breakouts before the primary task-execution model processes</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">them. This defense-in-depth approach isolates untrusted data contexts, preventing direct prompt</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">hijacking and unauthorized tool invocation while maintaining high throughput for standard user</text>
-<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">interactions.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Reversible debugging records program execution history, allowing developers to step backward</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">through code execution to inspect past variable states and instruction paths. This capability</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">matters because traditional debugging only reveals current symptoms of failures, often forcing</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">developers to repeatedly reproduce complex, non-deterministic bugs. It works by capturing system</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">state checkpoints and logging non-deterministic inputs such as thread scheduling and system calls.</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">A practical use case involves diagnosing race conditions and intermittent memory corruption bugs</text>
+<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">in high-throughput distributed microservices by replaying the exact failing execution sequence</text>
+<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">deterministically.</text>
 
   <!-- Takeaway panel -->
   <rect x="76" y="640"
     width="1048"
-    height="147"
+    height="175"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
   <rect x="76" y="640"
     width="4"
-    height="147"
+    height="175"
     rx="2"
     fill="url(#accent)"
     class="accent-line"/>
@@ -185,37 +167,38 @@ Prompt injection remains a critical vulnerability in Large Language Model applic
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#34D399">
+    fill="#60A5FA">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="727" font-size="17" font-weight="600" fill="#F8FAFC">De-couple AI system instructions from untrusted user data using a dedicated validation</text>
-<text x="101" y="755" font-size="17" font-weight="600" fill="#F8FAFC">model to prevent prompt injection and secure downstream execution.</text>
+  <text x="101" y="727" font-size="17" font-weight="600" fill="#F8FAFC">Adopt reversible debugging tools to transform elusive, non-deterministic failure</text>
+<text x="101" y="755" font-size="17" font-weight="600" fill="#F8FAFC">investigations into deterministic, time-traveling analyses that drastically reduce mean</text>
+<text x="101" y="783" font-size="17" font-weight="600" fill="#F8FAFC">time to resolution.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="829"
-    x2="1124" y2="829"
+  <line x1="76" y1="857"
+    x2="1124" y2="857"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="872"
+  <text x="76" y="900"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="872"
+  <text x="1124" y="900"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-21 20:25:05 · DHAKA
+    UPDATED 2026-12-22 04:24:18 · DHAKA
   </text>
 
-  <text x="76" y="899"
+  <text x="76" y="927"
     font-size="10"
     letter-spacing="1.2"
-    fill="#34D399">
+    fill="#60A5FA">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 

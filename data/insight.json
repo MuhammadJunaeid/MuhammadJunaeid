@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating Prompt Injection with Dual-LLM Control Planes",
-  "category": "Artificial Intelligence",
-  "explanation": "Prompt injection remains a critical vulnerability in Large Language Model applications, where untrusted user input overrides system instructions. Implementing a dual-LLM control plane architecture effectively mitigates this risk by decoupling the execution layer from the validation layer. A dedicated, highly constrained secondary model inspects incoming payloads for semantic manipulation attempts and structural breakouts before the primary task-execution model processes them. This defense-in-depth approach isolates untrusted data contexts, preventing direct prompt hijacking and unauthorized tool invocation while maintaining high throughput for standard user interactions.",
-  "takeaway": "De-couple AI system instructions from untrusted user data using a dedicated validation model to prevent prompt injection and secure downstream execution.",
-  "published_at": "2026-12-21 20:25:05",
+  "title": "Mitigating State Divergence with Reversible Debugging",
+  "category": "Software Engineering",
+  "explanation": "Reversible debugging records program execution history, allowing developers to step backward through code execution to inspect past variable states and instruction paths. This capability matters because traditional debugging only reveals current symptoms of failures, often forcing developers to repeatedly reproduce complex, non-deterministic bugs. It works by capturing system state checkpoints and logging non-deterministic inputs such as thread scheduling and system calls. A practical use case involves diagnosing race conditions and intermittent memory corruption bugs in high-throughput distributed microservices by replaying the exact failing execution sequence deterministically.",
+  "takeaway": "Adopt reversible debugging tools to transform elusive, non-deterministic failure investigations into deterministic, time-traveling analyses that drastically reduce mean time to resolution.",
+  "published_at": "2026-12-22 04:24:18",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261221202505",
+  "cache_token": "20261222042418",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Mitigating State Exploitation with Confidential Computing Enclaves",
     "Mitigating Memory Bottlenecks with Zero-Copy Deserialization",
     "Mitigating State Corruption with Linear Types",
     "Mitigating Cold Starts with WebAssembly Component Model",
@@ -29,6 +28,7 @@
     "Mitigating Privilege Escalation with Capability-Based Security",
     "Mitigating API Drift with Contract-First Schema Evolution",
     "Mitigating Supply Chain Vulnerabilities with Binary Transparency Logs",
-    "Mitigating Prompt Injection with Dual-LLM Control Planes"
+    "Mitigating Prompt Injection with Dual-LLM Control Planes",
+    "Mitigating State Divergence with Reversible Debugging"
   ]
 }
