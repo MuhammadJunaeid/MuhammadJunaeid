@@ -6,26 +6,26 @@ preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Tail Latency with Cooperative Task Scheduling</title>
+<title id="svg-title">Mitigating Privilege Escalation with eBPF Kernel Probes</title>
 
 <desc id="svg-description">
-Cooperative task scheduling replaces traditional preemptive OS threads with user-space green threads that yield control voluntarily during I/O operations. This model matters because context-switching overhead and thread synchronization contention severely degrade throughput and inflate tail latencies in high-concurrency systems. It works by executing asynchronous routines on a fixed pool of OS worker threads, intercepting blocking calls, and resuming tasks via local run-queues upon event completion. A practical developer use case is building high-throughput asynchronous web servers and database proxies, such as Rust-based Tokio applications, which handle millions of concurrent socket connections efficiently without kernel-level thread exhaustion.
+Runtime security enforcement traditionally relies on user-space daemons or heavily patched kernels, introducing performance overhead and stability risks. eBPF kernel probes allow developers to safely execute sandboxed bytecode directly within the Linux kernel space at designated hook points without modifying source code or loading traditional kernel modules. This matters because it enables real-time interception of unauthorized system calls and privilege escalation attempts with minimal latency. When a process attempts suspicious operations like modifying sensitive system files or altering credentials, attached eBPF programs inspect arguments and context instantly, aborting malicious actions before execution completes.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#091625"/>
+    <stop offset="0%" stop-color="#17190C"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#60A5FA"/>
+    <stop offset="0%" stop-color="#FBBF24"/>
     <stop offset="100%" stop-color="#34D399"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#60A5FA" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#FBBF24" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -89,16 +89,15 @@ Cooperative task scheduling replaces traditional preemptive OS threads with user
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="1083" cy="164" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1009" cy="111" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1028" cy="229" r="2" fill="#60A5FA" opacity=".4"/><circle cx="913" cy="241" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1016" cy="145" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1012" cy="229" r="1" fill="#60A5FA" opacity=".4"/><circle cx="922" cy="36" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1056" cy="194" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1100" cy="200" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1105" cy="158" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1015" cy="87" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1132" cy="126" r="1" fill="#60A5FA" opacity=".4"/><circle cx="944" cy="232" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1106" cy="167" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1026" cy="184" r="1" fill="#60A5FA" opacity=".4"/>
+  <circle cx="1086" cy="62" r="2" fill="#FBBF24" opacity=".4"/><circle cx="851" cy="41" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1099" cy="250" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1054" cy="142" r="1" fill="#FBBF24" opacity=".4"/><circle cx="899" cy="70" r="2" fill="#FBBF24" opacity=".4"/><circle cx="934" cy="208" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1106" cy="105" r="1" fill="#FBBF24" opacity=".4"/><circle cx="861" cy="56" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1045" cy="197" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1100" cy="180" r="1" fill="#FBBF24" opacity=".4"/><circle cx="978" cy="134" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1069" cy="231" r="1" fill="#FBBF24" opacity=".4"/><circle cx="853" cy="217" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1099" cy="81" r="1" fill="#FBBF24" opacity=".4"/><circle cx="941" cy="37" r="1" fill="#FBBF24" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <rect x="900" y="75" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#60A5FA" stroke-width="2"/>
-<rect x="1000" y="75" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#34D399" stroke-width="2"/>
-<rect x="900" y="170" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#60A5FA" stroke-width="2"/>
-<rect x="1000" y="170" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#34D399" stroke-width="2"/>
-<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#60A5FA" stroke-width="2" fill="none"/>
+  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#FBBF24" fill-opacity=".055" stroke="#FBBF24" stroke-width="3"/>
+<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#34D399" stroke-width="3.5"/>
+<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#34D399" stroke-width="3.5"/>
+<circle cx="990" cy="151" r="3" fill="#34D399"/>
 </g>
 
 <!-- Header -->
@@ -110,7 +109,7 @@ Cooperative task scheduling replaces traditional preemptive OS threads with user
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#60A5FA"> / </tspan>
+    <tspan fill="#FBBF24"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -122,13 +121,13 @@ Cooperative task scheduling replaces traditional preemptive OS threads with user
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#60A5FA">
-    SOFTWARE ENGINEERING
+    fill="#FBBF24">
+    CYBERSECURITY
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Tail Latency with</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Cooperative Task Scheduling</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Privilege Escalation with</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">eBPF Kernel Probes</text>
 
   <!-- Divider -->
   <line x1="76" y1="298"
@@ -138,14 +137,14 @@ Cooperative task scheduling replaces traditional preemptive OS threads with user
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Cooperative task scheduling replaces traditional preemptive OS threads with user-space green</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">threads that yield control voluntarily during I/O operations. This model matters because</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">context-switching overhead and thread synchronization contention severely degrade throughput and</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">inflate tail latencies in high-concurrency systems. It works by executing asynchronous routines on</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">a fixed pool of OS worker threads, intercepting blocking calls, and resuming tasks via local</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">run-queues upon event completion. A practical developer use case is building high-throughput</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">asynchronous web servers and database proxies, such as Rust-based Tokio applications, which handle</text>
-<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">millions of concurrent socket connections efficiently without kernel-level thread exhaustion.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Runtime security enforcement traditionally relies on user-space daemons or heavily patched</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">kernels, introducing performance overhead and stability risks. eBPF kernel probes allow developers</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">to safely execute sandboxed bytecode directly within the Linux kernel space at designated hook</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">points without modifying source code or loading traditional kernel modules. This matters because</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">it enables real-time interception of unauthorized system calls and privilege escalation attempts</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">with minimal latency. When a process attempts suspicious operations like modifying sensitive</text>
+<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">system files or altering credentials, attached eBPF programs inspect arguments and context</text>
+<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">instantly, aborting malicious actions before execution completes.</text>
 
   <!-- Takeaway panel -->
   <rect x="76" y="640"
@@ -167,13 +166,13 @@ Cooperative task scheduling replaces traditional preemptive OS threads with user
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#60A5FA">
+    fill="#FBBF24">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="727" font-size="17" font-weight="600" fill="#F8FAFC">Adopt user-space cooperative scheduling to eliminate kernel context-switching overhead,</text>
-<text x="101" y="755" font-size="17" font-weight="600" fill="#F8FAFC">drastically reducing tail latency and scaling I/O-bound microservices to handle millions</text>
-<text x="101" y="783" font-size="17" font-weight="600" fill="#F8FAFC">of concurrent operations seamlessly.</text>
+  <text x="101" y="727" font-size="17" font-weight="600" fill="#F8FAFC">Leverage eBPF kernel probes to build high-performance, non-invasive runtime security</text>
+<text x="101" y="755" font-size="17" font-weight="600" fill="#F8FAFC">monitors that intercept malicious system calls at the kernel boundary before privilege</text>
+<text x="101" y="783" font-size="17" font-weight="600" fill="#F8FAFC">escalation can succeed.</text>
 
   <!-- Footer -->
   <line x1="76" y1="857"
@@ -192,13 +191,13 @@ Cooperative task scheduling replaces traditional preemptive OS threads with user
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-22 11:44:43 · DHAKA
+    UPDATED 2026-12-22 19:35:03 · DHAKA
   </text>
 
   <text x="76" y="927"
     font-size="10"
     letter-spacing="1.2"
-    fill="#60A5FA">
+    fill="#FBBF24">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 

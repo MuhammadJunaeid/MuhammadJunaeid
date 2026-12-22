@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating Tail Latency with Cooperative Task Scheduling",
-  "category": "Software Engineering",
-  "explanation": "Cooperative task scheduling replaces traditional preemptive OS threads with user-space green threads that yield control voluntarily during I/O operations. This model matters because context-switching overhead and thread synchronization contention severely degrade throughput and inflate tail latencies in high-concurrency systems. It works by executing asynchronous routines on a fixed pool of OS worker threads, intercepting blocking calls, and resuming tasks via local run-queues upon event completion. A practical developer use case is building high-throughput asynchronous web servers and database proxies, such as Rust-based Tokio applications, which handle millions of concurrent socket connections efficiently without kernel-level thread exhaustion.",
-  "takeaway": "Adopt user-space cooperative scheduling to eliminate kernel context-switching overhead, drastically reducing tail latency and scaling I/O-bound microservices to handle millions of concurrent operations seamlessly.",
-  "published_at": "2026-12-22 11:44:43",
+  "title": "Mitigating Privilege Escalation with eBPF Kernel Probes",
+  "category": "Cybersecurity",
+  "explanation": "Runtime security enforcement traditionally relies on user-space daemons or heavily patched kernels, introducing performance overhead and stability risks. eBPF kernel probes allow developers to safely execute sandboxed bytecode directly within the Linux kernel space at designated hook points without modifying source code or loading traditional kernel modules. This matters because it enables real-time interception of unauthorized system calls and privilege escalation attempts with minimal latency. When a process attempts suspicious operations like modifying sensitive system files or altering credentials, attached eBPF programs inspect arguments and context instantly, aborting malicious actions before execution completes.",
+  "takeaway": "Leverage eBPF kernel probes to build high-performance, non-invasive runtime security monitors that intercept malicious system calls at the kernel boundary before privilege escalation can succeed.",
+  "published_at": "2026-12-22 19:35:03",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261222114443",
+  "cache_token": "20261222193503",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Mitigating State Corruption with Linear Types",
     "Mitigating Cold Starts with WebAssembly Component Model",
     "Mitigating Side-Channel Timing Attacks with Constant-Time Cryptography",
     "Mitigating Cascading Failures with Circuit Breakers",
@@ -29,6 +28,7 @@
     "Mitigating Supply Chain Vulnerabilities with Binary Transparency Logs",
     "Mitigating Prompt Injection with Dual-LLM Control Planes",
     "Mitigating State Divergence with Reversible Debugging",
-    "Mitigating Tail Latency with Cooperative Task Scheduling"
+    "Mitigating Tail Latency with Cooperative Task Scheduling",
+    "Mitigating Privilege Escalation with eBPF Kernel Probes"
   ]
 }
