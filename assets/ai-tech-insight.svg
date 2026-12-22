@@ -6,10 +6,10 @@ preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating State Divergence with Reversible Debugging</title>
+<title id="svg-title">Mitigating Tail Latency with Cooperative Task Scheduling</title>
 
 <desc id="svg-description">
-Reversible debugging records program execution history, allowing developers to step backward through code execution to inspect past variable states and instruction paths. This capability matters because traditional debugging only reveals current symptoms of failures, often forcing developers to repeatedly reproduce complex, non-deterministic bugs. It works by capturing system state checkpoints and logging non-deterministic inputs such as thread scheduling and system calls. A practical use case involves diagnosing race conditions and intermittent memory corruption bugs in high-throughput distributed microservices by replaying the exact failing execution sequence deterministically.
+Cooperative task scheduling replaces traditional preemptive OS threads with user-space green threads that yield control voluntarily during I/O operations. This model matters because context-switching overhead and thread synchronization contention severely degrade throughput and inflate tail latencies in high-concurrency systems. It works by executing asynchronous routines on a fixed pool of OS worker threads, intercepting blocking calls, and resuming tasks via local run-queues upon event completion. A practical developer use case is building high-throughput asynchronous web servers and database proxies, such as Rust-based Tokio applications, which handle millions of concurrent socket connections efficiently without kernel-level thread exhaustion.
 </desc>
 
 <defs>
@@ -89,7 +89,7 @@ Reversible debugging records program execution history, allowing developers to s
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="972" cy="147" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1006" cy="152" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1005" cy="220" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1005" cy="59" r="1" fill="#60A5FA" opacity=".4"/><circle cx="888" cy="245" r="1" fill="#60A5FA" opacity=".4"/><circle cx="971" cy="249" r="2" fill="#60A5FA" opacity=".4"/><circle cx="919" cy="85" r="2" fill="#60A5FA" opacity=".4"/><circle cx="946" cy="29" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1134" cy="189" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1005" cy="254" r="1" fill="#60A5FA" opacity=".4"/><circle cx="940" cy="230" r="1" fill="#60A5FA" opacity=".4"/><circle cx="853" cy="89" r="2" fill="#60A5FA" opacity=".4"/><circle cx="953" cy="169" r="2" fill="#60A5FA" opacity=".4"/><circle cx="919" cy="38" r="2" fill="#60A5FA" opacity=".4"/><circle cx="958" cy="61" r="1" fill="#60A5FA" opacity=".4"/>
+  <circle cx="1083" cy="164" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1009" cy="111" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1028" cy="229" r="2" fill="#60A5FA" opacity=".4"/><circle cx="913" cy="241" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1016" cy="145" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1012" cy="229" r="1" fill="#60A5FA" opacity=".4"/><circle cx="922" cy="36" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1056" cy="194" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1100" cy="200" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1105" cy="158" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1015" cy="87" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1132" cy="126" r="1" fill="#60A5FA" opacity=".4"/><circle cx="944" cy="232" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1106" cy="167" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1026" cy="184" r="1" fill="#60A5FA" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
@@ -127,8 +127,8 @@ Reversible debugging records program execution history, allowing developers to s
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating State Divergence with</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Reversible Debugging</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Tail Latency with</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Cooperative Task Scheduling</text>
 
   <!-- Divider -->
   <line x1="76" y1="298"
@@ -138,14 +138,14 @@ Reversible debugging records program execution history, allowing developers to s
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Reversible debugging records program execution history, allowing developers to step backward</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">through code execution to inspect past variable states and instruction paths. This capability</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">matters because traditional debugging only reveals current symptoms of failures, often forcing</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">developers to repeatedly reproduce complex, non-deterministic bugs. It works by capturing system</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">state checkpoints and logging non-deterministic inputs such as thread scheduling and system calls.</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">A practical use case involves diagnosing race conditions and intermittent memory corruption bugs</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">in high-throughput distributed microservices by replaying the exact failing execution sequence</text>
-<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">deterministically.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Cooperative task scheduling replaces traditional preemptive OS threads with user-space green</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">threads that yield control voluntarily during I/O operations. This model matters because</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">context-switching overhead and thread synchronization contention severely degrade throughput and</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">inflate tail latencies in high-concurrency systems. It works by executing asynchronous routines on</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">a fixed pool of OS worker threads, intercepting blocking calls, and resuming tasks via local</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">run-queues upon event completion. A practical developer use case is building high-throughput</text>
+<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">asynchronous web servers and database proxies, such as Rust-based Tokio applications, which handle</text>
+<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">millions of concurrent socket connections efficiently without kernel-level thread exhaustion.</text>
 
   <!-- Takeaway panel -->
   <rect x="76" y="640"
@@ -171,9 +171,9 @@ Reversible debugging records program execution history, allowing developers to s
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="727" font-size="17" font-weight="600" fill="#F8FAFC">Adopt reversible debugging tools to transform elusive, non-deterministic failure</text>
-<text x="101" y="755" font-size="17" font-weight="600" fill="#F8FAFC">investigations into deterministic, time-traveling analyses that drastically reduce mean</text>
-<text x="101" y="783" font-size="17" font-weight="600" fill="#F8FAFC">time to resolution.</text>
+  <text x="101" y="727" font-size="17" font-weight="600" fill="#F8FAFC">Adopt user-space cooperative scheduling to eliminate kernel context-switching overhead,</text>
+<text x="101" y="755" font-size="17" font-weight="600" fill="#F8FAFC">drastically reducing tail latency and scaling I/O-bound microservices to handle millions</text>
+<text x="101" y="783" font-size="17" font-weight="600" fill="#F8FAFC">of concurrent operations seamlessly.</text>
 
   <!-- Footer -->
   <line x1="76" y1="857"
@@ -192,7 +192,7 @@ Reversible debugging records program execution history, allowing developers to s
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-22 04:24:18 · DHAKA
+    UPDATED 2026-12-22 11:44:43 · DHAKA
   </text>
 
   <text x="76" y="927"
