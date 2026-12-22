@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating Privilege Escalation with eBPF Kernel Probes",
-  "category": "Cybersecurity",
-  "explanation": "Runtime security enforcement traditionally relies on user-space daemons or heavily patched kernels, introducing performance overhead and stability risks. eBPF kernel probes allow developers to safely execute sandboxed bytecode directly within the Linux kernel space at designated hook points without modifying source code or loading traditional kernel modules. This matters because it enables real-time interception of unauthorized system calls and privilege escalation attempts with minimal latency. When a process attempts suspicious operations like modifying sensitive system files or altering credentials, attached eBPF programs inspect arguments and context instantly, aborting malicious actions before execution completes.",
-  "takeaway": "Leverage eBPF kernel probes to build high-performance, non-invasive runtime security monitors that intercept malicious system calls at the kernel boundary before privilege escalation can succeed.",
-  "published_at": "2026-12-22 19:35:03",
+  "title": "Mitigating Thread Starvation with Work-Stealing Schedulers",
+  "category": "Software Engineering",
+  "explanation": "Work-stealing schedulers optimize multi-core CPU utilization in concurrent systems by assigning independent task queues to individual worker threads. When a worker exhausts its local queue, it proactively steals tasks from the tail of another thread's busy queue. This decentralized approach matters because traditional centralized work queues create severe lock contention and memory bus bottlenecks under high concurrency. By minimizing synchronization overhead and balancing workloads dynamically, work-stealing maximizes throughput and reduces latency. A real-world use case is the Tokio asynchronous runtime in Rust and Go's internal go-routine scheduler, both of which utilize work-stealing architectures to efficiently manage millions of concurrent I/O-bound and CPU-bound tasks across multi-core processors without manual intervention.",
+  "takeaway": "Adopt work-stealing scheduling models in high-concurrency systems to eliminate centralized bottlenecks, optimize multi-core CPU utilization, and maintain predictable task execution latencies.",
+  "published_at": "2026-12-23 02:41:29",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261222193503",
+  "cache_token": "20261223024129",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Mitigating Cold Starts with WebAssembly Component Model",
     "Mitigating Side-Channel Timing Attacks with Constant-Time Cryptography",
     "Mitigating Cascading Failures with Circuit Breakers",
     "Mitigating Memory Bus Contention with Non-Volatile Dual-Inline Memory Modules",
@@ -29,6 +28,7 @@
     "Mitigating Prompt Injection with Dual-LLM Control Planes",
     "Mitigating State Divergence with Reversible Debugging",
     "Mitigating Tail Latency with Cooperative Task Scheduling",
-    "Mitigating Privilege Escalation with eBPF Kernel Probes"
+    "Mitigating Privilege Escalation with eBPF Kernel Probes",
+    "Mitigating Thread Starvation with Work-Stealing Schedulers"
   ]
 }
