@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="1000"
-viewBox="0 0 1200 1000"
+height="968"
+viewBox="0 0 1200 968"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Thread Starvation with Work-Stealing Schedulers</title>
+<title id="svg-title">Mitigating State Exploitation with Runtime Application Self-Protection</title>
 
 <desc id="svg-description">
-Work-stealing schedulers optimize multi-core CPU utilization in concurrent systems by assigning independent task queues to individual worker threads. When a worker exhausts its local queue, it proactively steals tasks from the tail of another thread&#x27;s busy queue. This decentralized approach matters because traditional centralized work queues create severe lock contention and memory bus bottlenecks under high concurrency. By minimizing synchronization overhead and balancing workloads dynamically, work-stealing maximizes throughput and reduces latency. A real-world use case is the Tokio asynchronous runtime in Rust and Go&#x27;s internal go-routine scheduler, both of which utilize work-stealing architectures to efficiently manage millions of concurrent I/O-bound and CPU-bound tasks across multi-core processors without manual intervention.
+Runtime Application Self-Protection embeds security logic directly inside an application execution context to monitor control flow and data inputs in real time. Unlike traditional perimeter firewalls that inspect network traffic blindly, RASP instruments the runtime environment, such as the Java Virtual Machine or Node interpreter, to intercept execution calls. It evaluates incoming payloads against expected application state and memory integrity, detecting attacks like SQL injection or deserialization flaws as they execute. This matters because it dramatically reduces false positives and provides zero-day resilience by analyzing semantic context rather than static signatures.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#160D25"/>
+    <stop offset="0%" stop-color="#081713"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#818CF8"/>
-    <stop offset="100%" stop-color="#F472B6"/>
+    <stop offset="0%" stop-color="#34D399"/>
+    <stop offset="100%" stop-color="#22D3EE"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#818CF8" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#34D399" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -73,14 +73,14 @@ Work-stealing schedulers optimize multi-core CPU utilization in concurrent syste
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="1000"
+<rect width="1200" height="968"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="1000"
+<rect width="1200" height="968"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="1000"
+<rect x="0" y="0" width="7" height="968"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,16 +89,15 @@ Work-stealing schedulers optimize multi-core CPU utilization in concurrent syste
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="976" cy="242" r="1" fill="#818CF8" opacity=".4"/><circle cx="1095" cy="163" r="1" fill="#818CF8" opacity=".4"/><circle cx="1132" cy="238" r="2" fill="#818CF8" opacity=".4"/><circle cx="1033" cy="249" r="1" fill="#818CF8" opacity=".4"/><circle cx="930" cy="213" r="2" fill="#818CF8" opacity=".4"/><circle cx="968" cy="157" r="2" fill="#818CF8" opacity=".4"/><circle cx="1011" cy="160" r="2" fill="#818CF8" opacity=".4"/><circle cx="863" cy="212" r="2" fill="#818CF8" opacity=".4"/><circle cx="1086" cy="132" r="1" fill="#818CF8" opacity=".4"/><circle cx="1032" cy="193" r="2" fill="#818CF8" opacity=".4"/><circle cx="933" cy="82" r="2" fill="#818CF8" opacity=".4"/><circle cx="1060" cy="169" r="2" fill="#818CF8" opacity=".4"/><circle cx="965" cy="126" r="2" fill="#818CF8" opacity=".4"/><circle cx="1083" cy="203" r="2" fill="#818CF8" opacity=".4"/><circle cx="1083" cy="176" r="1" fill="#818CF8" opacity=".4"/>
+  <circle cx="890" cy="75" r="1" fill="#34D399" opacity=".4"/><circle cx="1015" cy="125" r="1" fill="#34D399" opacity=".4"/><circle cx="985" cy="162" r="2" fill="#34D399" opacity=".4"/><circle cx="1149" cy="220" r="2" fill="#34D399" opacity=".4"/><circle cx="1034" cy="62" r="1" fill="#34D399" opacity=".4"/><circle cx="910" cy="223" r="2" fill="#34D399" opacity=".4"/><circle cx="1010" cy="195" r="1" fill="#34D399" opacity=".4"/><circle cx="851" cy="235" r="2" fill="#34D399" opacity=".4"/><circle cx="1139" cy="61" r="1" fill="#34D399" opacity=".4"/><circle cx="853" cy="65" r="2" fill="#34D399" opacity=".4"/><circle cx="935" cy="211" r="2" fill="#34D399" opacity=".4"/><circle cx="992" cy="42" r="2" fill="#34D399" opacity=".4"/><circle cx="1031" cy="48" r="1" fill="#34D399" opacity=".4"/><circle cx="882" cy="244" r="2" fill="#34D399" opacity=".4"/><circle cx="990" cy="213" r="1" fill="#34D399" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <rect x="900" y="75" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#818CF8" stroke-width="2"/>
-<rect x="1000" y="75" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#F472B6" stroke-width="2"/>
-<rect x="900" y="170" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#818CF8" stroke-width="2"/>
-<rect x="1000" y="170" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#F472B6" stroke-width="2"/>
-<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#818CF8" stroke-width="2" fill="none"/>
+  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#34D399" fill-opacity=".055" stroke="#34D399" stroke-width="3"/>
+<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#22D3EE" stroke-width="3.5"/>
+<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#22D3EE" stroke-width="3.5"/>
+<circle cx="990" cy="151" r="3" fill="#22D3EE"/>
 </g>
 
 <!-- Header -->
@@ -110,7 +109,7 @@ Work-stealing schedulers optimize multi-core CPU utilization in concurrent syste
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#818CF8"> / </tspan>
+    <tspan fill="#34D399"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -122,13 +121,13 @@ Work-stealing schedulers optimize multi-core CPU utilization in concurrent syste
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#818CF8">
-    SOFTWARE ENGINEERING
+    fill="#34D399">
+    CYBERSECURITY
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Thread Starvation with</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Work-Stealing Schedulers</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating State Exploitation with</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Runtime Application Self-Protection</text>
 
   <!-- Divider -->
   <line x1="76" y1="298"
@@ -138,25 +137,24 @@ Work-stealing schedulers optimize multi-core CPU utilization in concurrent syste
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Work-stealing schedulers optimize multi-core CPU utilization in concurrent systems by assigning</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">independent task queues to individual worker threads. When a worker exhausts its local queue, it</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">proactively steals tasks from the tail of another thread&#x27;s busy queue. This decentralized approach</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">matters because traditional centralized work queues create severe lock contention and memory bus</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">bottlenecks under high concurrency. By minimizing synchronization overhead and balancing workloads</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">dynamically, work-stealing maximizes throughput and reduces latency. A real-world use case is the</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">Tokio asynchronous runtime in Rust and Go&#x27;s internal go-routine scheduler, both of which utilize</text>
-<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">work-stealing architectures to efficiently manage millions of concurrent I/O-bound and CPU-bound</text>
-<text x="76" y="614" font-size="18" font-weight="400" fill="#CBD5E1">tasks across multi-core processors without manual intervention.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Runtime Application Self-Protection embeds security logic directly inside an application execution</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">context to monitor control flow and data inputs in real time. Unlike traditional perimeter</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">firewalls that inspect network traffic blindly, RASP instruments the runtime environment, such as</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">the Java Virtual Machine or Node interpreter, to intercept execution calls. It evaluates incoming</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">payloads against expected application state and memory integrity, detecting attacks like SQL</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">injection or deserialization flaws as they execute. This matters because it dramatically reduces</text>
+<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">false positives and provides zero-day resilience by analyzing semantic context rather than static</text>
+<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">signatures.</text>
 
   <!-- Takeaway panel -->
-  <rect x="76" y="672"
+  <rect x="76" y="640"
     width="1048"
     height="175"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
-  <rect x="76" y="672"
+  <rect x="76" y="640"
     width="4"
     height="175"
     rx="2"
@@ -164,42 +162,42 @@ Work-stealing schedulers optimize multi-core CPU utilization in concurrent syste
     class="accent-line"/>
 
   <text x="101"
-    y="712"
+    y="680"
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#818CF8">
+    fill="#34D399">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="759" font-size="17" font-weight="600" fill="#F8FAFC">Adopt work-stealing scheduling models in high-concurrency systems to eliminate</text>
-<text x="101" y="787" font-size="17" font-weight="600" fill="#F8FAFC">centralized bottlenecks, optimize multi-core CPU utilization, and maintain predictable</text>
-<text x="101" y="815" font-size="17" font-weight="600" fill="#F8FAFC">task execution latencies.</text>
+  <text x="101" y="727" font-size="17" font-weight="600" fill="#F8FAFC">Integrate runtime instrumentation agents into your core application servers to</text>
+<text x="101" y="755" font-size="17" font-weight="600" fill="#F8FAFC">autonomously intercept and neutralize active exploitation attempts directly within the</text>
+<text x="101" y="783" font-size="17" font-weight="600" fill="#F8FAFC">execution stack.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="889"
-    x2="1124" y2="889"
+  <line x1="76" y1="857"
+    x2="1124" y2="857"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="932"
+  <text x="76" y="900"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="932"
+  <text x="1124" y="900"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-23 02:41:29 · DHAKA
+    UPDATED 2026-12-23 07:04:27 · DHAKA
   </text>
 
-  <text x="76" y="959"
+  <text x="76" y="927"
     font-size="10"
     letter-spacing="1.2"
-    fill="#818CF8">
+    fill="#34D399">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 

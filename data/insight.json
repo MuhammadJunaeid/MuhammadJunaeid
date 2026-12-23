@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating Thread Starvation with Work-Stealing Schedulers",
-  "category": "Software Engineering",
-  "explanation": "Work-stealing schedulers optimize multi-core CPU utilization in concurrent systems by assigning independent task queues to individual worker threads. When a worker exhausts its local queue, it proactively steals tasks from the tail of another thread's busy queue. This decentralized approach matters because traditional centralized work queues create severe lock contention and memory bus bottlenecks under high concurrency. By minimizing synchronization overhead and balancing workloads dynamically, work-stealing maximizes throughput and reduces latency. A real-world use case is the Tokio asynchronous runtime in Rust and Go's internal go-routine scheduler, both of which utilize work-stealing architectures to efficiently manage millions of concurrent I/O-bound and CPU-bound tasks across multi-core processors without manual intervention.",
-  "takeaway": "Adopt work-stealing scheduling models in high-concurrency systems to eliminate centralized bottlenecks, optimize multi-core CPU utilization, and maintain predictable task execution latencies.",
-  "published_at": "2026-12-23 02:41:29",
+  "title": "Mitigating State Exploitation with Runtime Application Self-Protection",
+  "category": "Cybersecurity",
+  "explanation": "Runtime Application Self-Protection embeds security logic directly inside an application execution context to monitor control flow and data inputs in real time. Unlike traditional perimeter firewalls that inspect network traffic blindly, RASP instruments the runtime environment, such as the Java Virtual Machine or Node interpreter, to intercept execution calls. It evaluates incoming payloads against expected application state and memory integrity, detecting attacks like SQL injection or deserialization flaws as they execute. This matters because it dramatically reduces false positives and provides zero-day resilience by analyzing semantic context rather than static signatures.",
+  "takeaway": "Integrate runtime instrumentation agents into your core application servers to autonomously intercept and neutralize active exploitation attempts directly within the execution stack.",
+  "published_at": "2026-12-23 07:04:27",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261223024129",
+  "cache_token": "20261223070427",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Mitigating Side-Channel Timing Attacks with Constant-Time Cryptography",
     "Mitigating Cascading Failures with Circuit Breakers",
     "Mitigating Memory Bus Contention with Non-Volatile Dual-Inline Memory Modules",
     "Mitigating Byzantine Failures with Practical Byzantine Fault Tolerance",
@@ -29,6 +28,7 @@
     "Mitigating State Divergence with Reversible Debugging",
     "Mitigating Tail Latency with Cooperative Task Scheduling",
     "Mitigating Privilege Escalation with eBPF Kernel Probes",
-    "Mitigating Thread Starvation with Work-Stealing Schedulers"
+    "Mitigating Thread Starvation with Work-Stealing Schedulers",
+    "Mitigating State Exploitation with Runtime Application Self-Protection"
   ]
 }
