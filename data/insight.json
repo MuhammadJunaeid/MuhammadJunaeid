@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating State Exploitation with Runtime Application Self-Protection",
+  "title": "Mitigating Side-Channel Leakage with Constant-Time Cryptography",
   "category": "Cybersecurity",
-  "explanation": "Runtime Application Self-Protection embeds security logic directly inside an application execution context to monitor control flow and data inputs in real time. Unlike traditional perimeter firewalls that inspect network traffic blindly, RASP instruments the runtime environment, such as the Java Virtual Machine or Node interpreter, to intercept execution calls. It evaluates incoming payloads against expected application state and memory integrity, detecting attacks like SQL injection or deserialization flaws as they execute. This matters because it dramatically reduces false positives and provides zero-day resilience by analyzing semantic context rather than static signatures.",
-  "takeaway": "Integrate runtime instrumentation agents into your core application servers to autonomously intercept and neutralize active exploitation attempts directly within the execution stack.",
-  "published_at": "2026-12-23 07:04:27",
+  "explanation": "Constant-Time Cryptography ensures that execution paths and memory access patterns are independent of secret data. This practice prevents attackers from inferring cryptographic keys through timing variations or cache misses. Standard implementations often introduce branches or table lookups dependent on secrets, leaking metadata via microarchitectural side channels. By replacing conditional branching with bitwise arithmetic and ensuring uniform memory access, software remains mathematically secure against sophisticated physical and remote timing probes, preserving absolute confidentiality in hostile environments.",
+  "takeaway": "Enforcing constant-time execution patterns in security-sensitive algorithms neutralizes microarchitectural side-channel attacks, safeguarding sensitive cryptographic material from malicious timing analysis and remote inference.",
+  "published_at": "2026-12-23 15:37:57",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261223070427",
+  "cache_token": "20261223153757",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Mitigating Cascading Failures with Circuit Breakers",
     "Mitigating Memory Bus Contention with Non-Volatile Dual-Inline Memory Modules",
     "Mitigating Byzantine Failures with Practical Byzantine Fault Tolerance",
     "Mitigating Lock Contention with Lock-Free Ring Buffers",
@@ -29,6 +28,7 @@
     "Mitigating Tail Latency with Cooperative Task Scheduling",
     "Mitigating Privilege Escalation with eBPF Kernel Probes",
     "Mitigating Thread Starvation with Work-Stealing Schedulers",
-    "Mitigating State Exploitation with Runtime Application Self-Protection"
+    "Mitigating State Exploitation with Runtime Application Self-Protection",
+    "Mitigating Side-Channel Leakage with Constant-Time Cryptography"
   ]
 }

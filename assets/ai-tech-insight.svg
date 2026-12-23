@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="968"
-viewBox="0 0 1200 968"
+height="936"
+viewBox="0 0 1200 936"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating State Exploitation with Runtime Application Self-Protection</title>
+<title id="svg-title">Mitigating Side-Channel Leakage with Constant-Time Cryptography</title>
 
 <desc id="svg-description">
-Runtime Application Self-Protection embeds security logic directly inside an application execution context to monitor control flow and data inputs in real time. Unlike traditional perimeter firewalls that inspect network traffic blindly, RASP instruments the runtime environment, such as the Java Virtual Machine or Node interpreter, to intercept execution calls. It evaluates incoming payloads against expected application state and memory integrity, detecting attacks like SQL injection or deserialization flaws as they execute. This matters because it dramatically reduces false positives and provides zero-day resilience by analyzing semantic context rather than static signatures.
+Constant-Time Cryptography ensures that execution paths and memory access patterns are independent of secret data. This practice prevents attackers from inferring cryptographic keys through timing variations or cache misses. Standard implementations often introduce branches or table lookups dependent on secrets, leaking metadata via microarchitectural side channels. By replacing conditional branching with bitwise arithmetic and ensuring uniform memory access, software remains mathematically secure against sophisticated physical and remote timing probes, preserving absolute confidentiality in hostile environments.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#081713"/>
+    <stop offset="0%" stop-color="#17190C"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#34D399"/>
-    <stop offset="100%" stop-color="#22D3EE"/>
+    <stop offset="0%" stop-color="#FBBF24"/>
+    <stop offset="100%" stop-color="#34D399"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#34D399" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#FBBF24" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -73,14 +73,14 @@ Runtime Application Self-Protection embeds security logic directly inside an app
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="968"
+<rect width="1200" height="936"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="968"
+<rect width="1200" height="936"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="968"
+<rect x="0" y="0" width="7" height="936"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,15 +89,15 @@ Runtime Application Self-Protection embeds security logic directly inside an app
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="890" cy="75" r="1" fill="#34D399" opacity=".4"/><circle cx="1015" cy="125" r="1" fill="#34D399" opacity=".4"/><circle cx="985" cy="162" r="2" fill="#34D399" opacity=".4"/><circle cx="1149" cy="220" r="2" fill="#34D399" opacity=".4"/><circle cx="1034" cy="62" r="1" fill="#34D399" opacity=".4"/><circle cx="910" cy="223" r="2" fill="#34D399" opacity=".4"/><circle cx="1010" cy="195" r="1" fill="#34D399" opacity=".4"/><circle cx="851" cy="235" r="2" fill="#34D399" opacity=".4"/><circle cx="1139" cy="61" r="1" fill="#34D399" opacity=".4"/><circle cx="853" cy="65" r="2" fill="#34D399" opacity=".4"/><circle cx="935" cy="211" r="2" fill="#34D399" opacity=".4"/><circle cx="992" cy="42" r="2" fill="#34D399" opacity=".4"/><circle cx="1031" cy="48" r="1" fill="#34D399" opacity=".4"/><circle cx="882" cy="244" r="2" fill="#34D399" opacity=".4"/><circle cx="990" cy="213" r="1" fill="#34D399" opacity=".4"/>
+  <circle cx="1064" cy="206" r="2" fill="#FBBF24" opacity=".4"/><circle cx="961" cy="62" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1119" cy="35" r="2" fill="#FBBF24" opacity=".4"/><circle cx="996" cy="92" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1075" cy="71" r="1" fill="#FBBF24" opacity=".4"/><circle cx="967" cy="219" r="2" fill="#FBBF24" opacity=".4"/><circle cx="982" cy="185" r="1" fill="#FBBF24" opacity=".4"/><circle cx="940" cy="149" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1011" cy="126" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1091" cy="200" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1080" cy="164" r="1" fill="#FBBF24" opacity=".4"/><circle cx="936" cy="116" r="2" fill="#FBBF24" opacity=".4"/><circle cx="887" cy="186" r="1" fill="#FBBF24" opacity=".4"/><circle cx="882" cy="88" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1070" cy="192" r="2" fill="#FBBF24" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#34D399" fill-opacity=".055" stroke="#34D399" stroke-width="3"/>
-<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#22D3EE" stroke-width="3.5"/>
-<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#22D3EE" stroke-width="3.5"/>
-<circle cx="990" cy="151" r="3" fill="#22D3EE"/>
+  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#FBBF24" fill-opacity=".055" stroke="#FBBF24" stroke-width="3"/>
+<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#34D399" stroke-width="3.5"/>
+<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#34D399" stroke-width="3.5"/>
+<circle cx="990" cy="151" r="3" fill="#34D399"/>
 </g>
 
 <!-- Header -->
@@ -109,7 +109,7 @@ Runtime Application Self-Protection embeds security logic directly inside an app
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#34D399"> / </tspan>
+    <tspan fill="#FBBF24"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -121,13 +121,13 @@ Runtime Application Self-Protection embeds security logic directly inside an app
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#34D399">
+    fill="#FBBF24">
     CYBERSECURITY
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating State Exploitation with</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Runtime Application Self-Protection</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Side-Channel Leakage with</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Constant-Time Cryptography</text>
 
   <!-- Divider -->
   <line x1="76" y1="298"
@@ -137,24 +137,23 @@ Runtime Application Self-Protection embeds security logic directly inside an app
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Runtime Application Self-Protection embeds security logic directly inside an application execution</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">context to monitor control flow and data inputs in real time. Unlike traditional perimeter</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">firewalls that inspect network traffic blindly, RASP instruments the runtime environment, such as</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">the Java Virtual Machine or Node interpreter, to intercept execution calls. It evaluates incoming</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">payloads against expected application state and memory integrity, detecting attacks like SQL</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">injection or deserialization flaws as they execute. This matters because it dramatically reduces</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">false positives and provides zero-day resilience by analyzing semantic context rather than static</text>
-<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">signatures.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Constant-Time Cryptography ensures that execution paths and memory access patterns are independent</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">of secret data. This practice prevents attackers from inferring cryptographic keys through timing</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">variations or cache misses. Standard implementations often introduce branches or table lookups</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">dependent on secrets, leaking metadata via microarchitectural side channels. By replacing</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">conditional branching with bitwise arithmetic and ensuring uniform memory access, software remains</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">mathematically secure against sophisticated physical and remote timing probes, preserving absolute</text>
+<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">confidentiality in hostile environments.</text>
 
   <!-- Takeaway panel -->
-  <rect x="76" y="640"
+  <rect x="76" y="608"
     width="1048"
     height="175"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
-  <rect x="76" y="640"
+  <rect x="76" y="608"
     width="4"
     height="175"
     rx="2"
@@ -162,42 +161,42 @@ Runtime Application Self-Protection embeds security logic directly inside an app
     class="accent-line"/>
 
   <text x="101"
-    y="680"
+    y="648"
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#34D399">
+    fill="#FBBF24">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="727" font-size="17" font-weight="600" fill="#F8FAFC">Integrate runtime instrumentation agents into your core application servers to</text>
-<text x="101" y="755" font-size="17" font-weight="600" fill="#F8FAFC">autonomously intercept and neutralize active exploitation attempts directly within the</text>
-<text x="101" y="783" font-size="17" font-weight="600" fill="#F8FAFC">execution stack.</text>
+  <text x="101" y="695" font-size="17" font-weight="600" fill="#F8FAFC">Enforcing constant-time execution patterns in security-sensitive algorithms neutralizes</text>
+<text x="101" y="723" font-size="17" font-weight="600" fill="#F8FAFC">microarchitectural side-channel attacks, safeguarding sensitive cryptographic material</text>
+<text x="101" y="751" font-size="17" font-weight="600" fill="#F8FAFC">from malicious timing analysis and remote inference.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="857"
-    x2="1124" y2="857"
+  <line x1="76" y1="825"
+    x2="1124" y2="825"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="900"
+  <text x="76" y="868"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="900"
+  <text x="1124" y="868"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-23 07:04:27 · DHAKA
+    UPDATED 2026-12-23 15:37:57 · DHAKA
   </text>
 
-  <text x="76" y="927"
+  <text x="76" y="895"
     font-size="10"
     letter-spacing="1.2"
-    fill="#34D399">
+    fill="#FBBF24">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 
