@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="968"
-viewBox="0 0 1200 968"
+height="936"
+viewBox="0 0 1200 936"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Side-Channel Inference via Homomorphic Encryption</title>
+<title id="svg-title">Mitigating Memory Corruptions with Linear Types</title>
 
 <desc id="svg-description">
-Homomorphic encryption enables direct computations on encrypted ciphertext without requiring prior decryption. This cryptographic approach matters because it prevents cloud providers and unauthorized intermediaries from inspecting sensitive user data during active processing. The mechanism relies on algebraic structures such as lattices, allowing arithmetic operations like addition and multiplication to function on encrypted payloads. A practical developer use case involves processing encrypted financial transactions or medical records within a public cloud infrastructure, ensuring that sensitive data remains entirely confidential even if the underlying hosting environment is fully compromised.
+Linear types enforce at compile time that every allocated resource is used exactly once, eliminating entire classes of memory vulnerabilities such as use-after-free and double-free bugs. Unlike garbage collection, which introduces runtime overhead, or manual memory management prone to human error, linear typing tracks resource ownership statically within the type system. The compiler restricts variable aliasing so that ownership securely transfers upon assignment. When a resource goes out of scope without a designated consumption path, the compiler rejects the build, preventing unsafe states before code ever reaches production.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#071A1A"/>
+    <stop offset="0%" stop-color="#17190C"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#2DD4BF"/>
-    <stop offset="100%" stop-color="#60A5FA"/>
+    <stop offset="0%" stop-color="#FBBF24"/>
+    <stop offset="100%" stop-color="#34D399"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#2DD4BF" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#FBBF24" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -73,14 +73,14 @@ Homomorphic encryption enables direct computations on encrypted ciphertext witho
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="968"
+<rect width="1200" height="936"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="968"
+<rect width="1200" height="936"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="968"
+<rect x="0" y="0" width="7" height="936"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,15 +89,15 @@ Homomorphic encryption enables direct computations on encrypted ciphertext witho
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="932" cy="86" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1004" cy="126" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="853" cy="82" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1037" cy="85" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="915" cy="103" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1102" cy="129" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="959" cy="61" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1076" cy="49" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="928" cy="95" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1127" cy="97" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="986" cy="107" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1022" cy="56" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="957" cy="25" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="983" cy="69" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="995" cy="79" r="2" fill="#2DD4BF" opacity=".4"/>
+  <circle cx="897" cy="136" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1021" cy="250" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1078" cy="240" r="2" fill="#FBBF24" opacity=".4"/><circle cx="982" cy="73" r="1" fill="#FBBF24" opacity=".4"/><circle cx="851" cy="35" r="1" fill="#FBBF24" opacity=".4"/><circle cx="929" cy="210" r="1" fill="#FBBF24" opacity=".4"/><circle cx="912" cy="126" r="1" fill="#FBBF24" opacity=".4"/><circle cx="924" cy="58" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1111" cy="78" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1140" cy="25" r="1" fill="#FBBF24" opacity=".4"/><circle cx="888" cy="85" r="1" fill="#FBBF24" opacity=".4"/><circle cx="928" cy="206" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1028" cy="143" r="1" fill="#FBBF24" opacity=".4"/><circle cx="895" cy="64" r="1" fill="#FBBF24" opacity=".4"/><circle cx="974" cy="99" r="2" fill="#FBBF24" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#2DD4BF" fill-opacity=".055" stroke="#2DD4BF" stroke-width="3"/>
-<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#60A5FA" stroke-width="3.5"/>
-<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#60A5FA" stroke-width="3.5"/>
-<circle cx="990" cy="151" r="3" fill="#60A5FA"/>
+  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#FBBF24" fill-opacity=".055" stroke="#FBBF24" stroke-width="3"/>
+<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#34D399" stroke-width="3.5"/>
+<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#34D399" stroke-width="3.5"/>
+<circle cx="990" cy="151" r="3" fill="#34D399"/>
 </g>
 
 <!-- Header -->
@@ -109,7 +109,7 @@ Homomorphic encryption enables direct computations on encrypted ciphertext witho
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#2DD4BF"> / </tspan>
+    <tspan fill="#FBBF24"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -121,13 +121,13 @@ Homomorphic encryption enables direct computations on encrypted ciphertext witho
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#2DD4BF">
+    fill="#FBBF24">
     CYBERSECURITY
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Side-Channel Inference</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">via Homomorphic Encryption</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Memory Corruptions with</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Linear Types</text>
 
   <!-- Divider -->
   <line x1="76" y1="298"
@@ -137,24 +137,23 @@ Homomorphic encryption enables direct computations on encrypted ciphertext witho
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Homomorphic encryption enables direct computations on encrypted ciphertext without requiring prior</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">decryption. This cryptographic approach matters because it prevents cloud providers and</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">unauthorized intermediaries from inspecting sensitive user data during active processing. The</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">mechanism relies on algebraic structures such as lattices, allowing arithmetic operations like</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">addition and multiplication to function on encrypted payloads. A practical developer use case</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">involves processing encrypted financial transactions or medical records within a public cloud</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">infrastructure, ensuring that sensitive data remains entirely confidential even if the underlying</text>
-<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">hosting environment is fully compromised.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Linear types enforce at compile time that every allocated resource is used exactly once,</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">eliminating entire classes of memory vulnerabilities such as use-after-free and double-free bugs.</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">Unlike garbage collection, which introduces runtime overhead, or manual memory management prone to</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">human error, linear typing tracks resource ownership statically within the type system. The</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">compiler restricts variable aliasing so that ownership securely transfers upon assignment. When a</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">resource goes out of scope without a designated consumption path, the compiler rejects the build,</text>
+<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">preventing unsafe states before code ever reaches production.</text>
 
   <!-- Takeaway panel -->
-  <rect x="76" y="640"
+  <rect x="76" y="608"
     width="1048"
     height="175"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
-  <rect x="76" y="640"
+  <rect x="76" y="608"
     width="4"
     height="175"
     rx="2"
@@ -162,42 +161,42 @@ Homomorphic encryption enables direct computations on encrypted ciphertext witho
     class="accent-line"/>
 
   <text x="101"
-    y="680"
+    y="648"
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#2DD4BF">
+    fill="#FBBF24">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="727" font-size="17" font-weight="600" fill="#F8FAFC">Adopt homomorphic encryption when building cloud architectures that require secure data</text>
-<text x="101" y="755" font-size="17" font-weight="600" fill="#F8FAFC">processing without exposing plaintext inputs to untrusted third-party execution</text>
-<text x="101" y="783" font-size="17" font-weight="600" fill="#F8FAFC">environments.</text>
+  <text x="101" y="695" font-size="17" font-weight="600" fill="#F8FAFC">Adopting linear types shifts memory safety guarantees from runtime environments to</text>
+<text x="101" y="723" font-size="17" font-weight="600" fill="#F8FAFC">compile-time checks, eliminating whole categories of vulnerabilities without sacrificing</text>
+<text x="101" y="751" font-size="17" font-weight="600" fill="#F8FAFC">application performance.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="857"
-    x2="1124" y2="857"
+  <line x1="76" y1="825"
+    x2="1124" y2="825"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="900"
+  <text x="76" y="868"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="900"
+  <text x="1124" y="868"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-24 07:12:06 · DHAKA
+    UPDATED 2026-12-24 15:53:30 · DHAKA
   </text>
 
-  <text x="76" y="927"
+  <text x="76" y="895"
     font-size="10"
     letter-spacing="1.2"
-    fill="#2DD4BF">
+    fill="#FBBF24">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 

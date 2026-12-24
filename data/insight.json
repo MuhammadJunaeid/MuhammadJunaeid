@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating Side-Channel Inference via Homomorphic Encryption",
+  "title": "Mitigating Memory Corruptions with Linear Types",
   "category": "Cybersecurity",
-  "explanation": "Homomorphic encryption enables direct computations on encrypted ciphertext without requiring prior decryption. This cryptographic approach matters because it prevents cloud providers and unauthorized intermediaries from inspecting sensitive user data during active processing. The mechanism relies on algebraic structures such as lattices, allowing arithmetic operations like addition and multiplication to function on encrypted payloads. A practical developer use case involves processing encrypted financial transactions or medical records within a public cloud infrastructure, ensuring that sensitive data remains entirely confidential even if the underlying hosting environment is fully compromised.",
-  "takeaway": "Adopt homomorphic encryption when building cloud architectures that require secure data processing without exposing plaintext inputs to untrusted third-party execution environments.",
-  "published_at": "2026-12-24 07:12:06",
+  "explanation": "Linear types enforce at compile time that every allocated resource is used exactly once, eliminating entire classes of memory vulnerabilities such as use-after-free and double-free bugs. Unlike garbage collection, which introduces runtime overhead, or manual memory management prone to human error, linear typing tracks resource ownership statically within the type system. The compiler restricts variable aliasing so that ownership securely transfers upon assignment. When a resource goes out of scope without a designated consumption path, the compiler rejects the build, preventing unsafe states before code ever reaches production.",
+  "takeaway": "Adopting linear types shifts memory safety guarantees from runtime environments to compile-time checks, eliminating whole categories of vulnerabilities without sacrificing application performance.",
+  "published_at": "2026-12-24 15:53:30",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261224071206",
+  "cache_token": "20261224155330",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Mitigating Byzantine Failures with Practical Byzantine Fault Tolerance",
     "Mitigating Lock Contention with Lock-Free Ring Buffers",
     "Mitigating Garbage Collection Pauses with Generative Region-Based Memory Management",
     "Mitigating Side-Channel Inference via Oblivious RAM",
@@ -29,6 +28,7 @@
     "Mitigating Thread Starvation with Work-Stealing Schedulers",
     "Mitigating State Exploitation with Runtime Application Self-Protection",
     "Mitigating Side-Channel Leakage with Constant-Time Cryptography",
-    "Mitigating Side-Channel Inference via Homomorphic Encryption"
+    "Mitigating Side-Channel Inference via Homomorphic Encryption",
+    "Mitigating Memory Corruptions with Linear Types"
   ]
 }
