@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating Memory Corruptions with Linear Types",
+  "title": "Mitigating Byzantine Failures with Practical Byzantine Fault Tolerance",
   "category": "Cybersecurity",
-  "explanation": "Linear types enforce at compile time that every allocated resource is used exactly once, eliminating entire classes of memory vulnerabilities such as use-after-free and double-free bugs. Unlike garbage collection, which introduces runtime overhead, or manual memory management prone to human error, linear typing tracks resource ownership statically within the type system. The compiler restricts variable aliasing so that ownership securely transfers upon assignment. When a resource goes out of scope without a designated consumption path, the compiler rejects the build, preventing unsafe states before code ever reaches production.",
-  "takeaway": "Adopting linear types shifts memory safety guarantees from runtime environments to compile-time checks, eliminating whole categories of vulnerabilities without sacrificing application performance.",
-  "published_at": "2026-12-24 15:53:30",
+  "explanation": "Practical Byzantine Fault Tolerance is a consensus mechanism enabling distributed systems to reach agreement even when arbitrary or malicious node failures occur. It matters because modern decentralized infrastructures require resilience against compromised components that might transmit conflicting information to different peers. It works through a state machine replication protocol divided into pre-prepare, prepare, and commit phases, requiring a two-thirds majority of honest nodes to finalize state transitions. A real-world use case involves securing permissioned blockchain networks and consortium ledgers where participating validators are known but cannot be completely trusted to remain incorruptible.",
+  "takeaway": "Implement Byzantine fault-tolerant protocols in multi-party distributed environments to guarantee safety and liveness despite arbitrary node failures and malicious behavior.",
+  "published_at": "2026-12-25 00:22:19",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261224155330",
+  "cache_token": "20261225002219",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Mitigating Lock Contention with Lock-Free Ring Buffers",
     "Mitigating Garbage Collection Pauses with Generative Region-Based Memory Management",
     "Mitigating Side-Channel Inference via Oblivious RAM",
     "Mitigating State Inconsistency with Deterministic Simulation Testing",
@@ -29,6 +28,7 @@
     "Mitigating State Exploitation with Runtime Application Self-Protection",
     "Mitigating Side-Channel Leakage with Constant-Time Cryptography",
     "Mitigating Side-Channel Inference via Homomorphic Encryption",
-    "Mitigating Memory Corruptions with Linear Types"
+    "Mitigating Memory Corruptions with Linear Types",
+    "Mitigating Byzantine Failures with Practical Byzantine Fault Tolerance"
   ]
 }

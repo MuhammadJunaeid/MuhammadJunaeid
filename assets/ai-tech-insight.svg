@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="936"
-viewBox="0 0 1200 936"
+height="940"
+viewBox="0 0 1200 940"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Memory Corruptions with Linear Types</title>
+<title id="svg-title">Mitigating Byzantine Failures with Practical Byzantine Fault Tolerance</title>
 
 <desc id="svg-description">
-Linear types enforce at compile time that every allocated resource is used exactly once, eliminating entire classes of memory vulnerabilities such as use-after-free and double-free bugs. Unlike garbage collection, which introduces runtime overhead, or manual memory management prone to human error, linear typing tracks resource ownership statically within the type system. The compiler restricts variable aliasing so that ownership securely transfers upon assignment. When a resource goes out of scope without a designated consumption path, the compiler rejects the build, preventing unsafe states before code ever reaches production.
+Practical Byzantine Fault Tolerance is a consensus mechanism enabling distributed systems to reach agreement even when arbitrary or malicious node failures occur. It matters because modern decentralized infrastructures require resilience against compromised components that might transmit conflicting information to different peers. It works through a state machine replication protocol divided into pre-prepare, prepare, and commit phases, requiring a two-thirds majority of honest nodes to finalize state transitions. A real-world use case involves securing permissioned blockchain networks and consortium ledgers where participating validators are known but cannot be completely trusted to remain incorruptible.
 </desc>
 
 <defs>
@@ -73,14 +73,14 @@ Linear types enforce at compile time that every allocated resource is used exact
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="936"
+<rect width="1200" height="940"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="936"
+<rect width="1200" height="940"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="936"
+<rect x="0" y="0" width="7" height="940"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,7 +89,7 @@ Linear types enforce at compile time that every allocated resource is used exact
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="897" cy="136" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1021" cy="250" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1078" cy="240" r="2" fill="#FBBF24" opacity=".4"/><circle cx="982" cy="73" r="1" fill="#FBBF24" opacity=".4"/><circle cx="851" cy="35" r="1" fill="#FBBF24" opacity=".4"/><circle cx="929" cy="210" r="1" fill="#FBBF24" opacity=".4"/><circle cx="912" cy="126" r="1" fill="#FBBF24" opacity=".4"/><circle cx="924" cy="58" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1111" cy="78" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1140" cy="25" r="1" fill="#FBBF24" opacity=".4"/><circle cx="888" cy="85" r="1" fill="#FBBF24" opacity=".4"/><circle cx="928" cy="206" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1028" cy="143" r="1" fill="#FBBF24" opacity=".4"/><circle cx="895" cy="64" r="1" fill="#FBBF24" opacity=".4"/><circle cx="974" cy="99" r="2" fill="#FBBF24" opacity=".4"/>
+  <circle cx="1120" cy="128" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1064" cy="212" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1139" cy="29" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1061" cy="146" r="1" fill="#FBBF24" opacity=".4"/><circle cx="896" cy="27" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1097" cy="161" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1070" cy="115" r="1" fill="#FBBF24" opacity=".4"/><circle cx="948" cy="151" r="2" fill="#FBBF24" opacity=".4"/><circle cx="932" cy="201" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1022" cy="77" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1046" cy="130" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1005" cy="231" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1033" cy="64" r="2" fill="#FBBF24" opacity=".4"/><circle cx="978" cy="124" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1077" cy="70" r="2" fill="#FBBF24" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
@@ -126,8 +126,8 @@ Linear types enforce at compile time that every allocated resource is used exact
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Memory Corruptions with</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Linear Types</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Byzantine Failures with</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Practical Byzantine Fault Tolerance</text>
 
   <!-- Divider -->
   <line x1="76" y1="298"
@@ -137,31 +137,32 @@ Linear types enforce at compile time that every allocated resource is used exact
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Linear types enforce at compile time that every allocated resource is used exactly once,</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">eliminating entire classes of memory vulnerabilities such as use-after-free and double-free bugs.</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">Unlike garbage collection, which introduces runtime overhead, or manual memory management prone to</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">human error, linear typing tracks resource ownership statically within the type system. The</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">compiler restricts variable aliasing so that ownership securely transfers upon assignment. When a</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">resource goes out of scope without a designated consumption path, the compiler rejects the build,</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">preventing unsafe states before code ever reaches production.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Practical Byzantine Fault Tolerance is a consensus mechanism enabling distributed systems to reach</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">agreement even when arbitrary or malicious node failures occur. It matters because modern</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">decentralized infrastructures require resilience against compromised components that might</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">transmit conflicting information to different peers. It works through a state machine replication</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">protocol divided into pre-prepare, prepare, and commit phases, requiring a two-thirds majority of</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">honest nodes to finalize state transitions. A real-world use case involves securing permissioned</text>
+<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">blockchain networks and consortium ledgers where participating validators are known but cannot be</text>
+<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">completely trusted to remain incorruptible.</text>
 
   <!-- Takeaway panel -->
-  <rect x="76" y="608"
+  <rect x="76" y="640"
     width="1048"
-    height="175"
+    height="147"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
-  <rect x="76" y="608"
+  <rect x="76" y="640"
     width="4"
-    height="175"
+    height="147"
     rx="2"
     fill="url(#accent)"
     class="accent-line"/>
 
   <text x="101"
-    y="648"
+    y="680"
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
@@ -169,31 +170,30 @@ Linear types enforce at compile time that every allocated resource is used exact
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="695" font-size="17" font-weight="600" fill="#F8FAFC">Adopting linear types shifts memory safety guarantees from runtime environments to</text>
-<text x="101" y="723" font-size="17" font-weight="600" fill="#F8FAFC">compile-time checks, eliminating whole categories of vulnerabilities without sacrificing</text>
-<text x="101" y="751" font-size="17" font-weight="600" fill="#F8FAFC">application performance.</text>
+  <text x="101" y="727" font-size="17" font-weight="600" fill="#F8FAFC">Implement Byzantine fault-tolerant protocols in multi-party distributed environments to</text>
+<text x="101" y="755" font-size="17" font-weight="600" fill="#F8FAFC">guarantee safety and liveness despite arbitrary node failures and malicious behavior.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="825"
-    x2="1124" y2="825"
+  <line x1="76" y1="829"
+    x2="1124" y2="829"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="868"
+  <text x="76" y="872"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="868"
+  <text x="1124" y="872"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-24 15:53:30 · DHAKA
+    UPDATED 2026-12-25 00:22:19 · DHAKA
   </text>
 
-  <text x="76" y="895"
+  <text x="76" y="899"
     font-size="10"
     letter-spacing="1.2"
     fill="#FBBF24">
