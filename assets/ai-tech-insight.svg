@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="936"
-viewBox="0 0 1200 936"
+height="968"
+viewBox="0 0 1200 968"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Side-Channel Leakage with Constant-Time Cryptography</title>
+<title id="svg-title">Mitigating Side-Channel Inference via Homomorphic Encryption</title>
 
 <desc id="svg-description">
-Constant-Time Cryptography ensures that execution paths and memory access patterns are independent of secret data. This practice prevents attackers from inferring cryptographic keys through timing variations or cache misses. Standard implementations often introduce branches or table lookups dependent on secrets, leaking metadata via microarchitectural side channels. By replacing conditional branching with bitwise arithmetic and ensuring uniform memory access, software remains mathematically secure against sophisticated physical and remote timing probes, preserving absolute confidentiality in hostile environments.
+Homomorphic encryption enables direct computations on encrypted ciphertext without requiring prior decryption. This cryptographic approach matters because it prevents cloud providers and unauthorized intermediaries from inspecting sensitive user data during active processing. The mechanism relies on algebraic structures such as lattices, allowing arithmetic operations like addition and multiplication to function on encrypted payloads. A practical developer use case involves processing encrypted financial transactions or medical records within a public cloud infrastructure, ensuring that sensitive data remains entirely confidential even if the underlying hosting environment is fully compromised.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#17190C"/>
+    <stop offset="0%" stop-color="#071A1A"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#FBBF24"/>
-    <stop offset="100%" stop-color="#34D399"/>
+    <stop offset="0%" stop-color="#2DD4BF"/>
+    <stop offset="100%" stop-color="#60A5FA"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#FBBF24" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#2DD4BF" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -73,14 +73,14 @@ Constant-Time Cryptography ensures that execution paths and memory access patter
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="936"
+<rect width="1200" height="968"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="936"
+<rect width="1200" height="968"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="936"
+<rect x="0" y="0" width="7" height="968"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,15 +89,15 @@ Constant-Time Cryptography ensures that execution paths and memory access patter
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="1064" cy="206" r="2" fill="#FBBF24" opacity=".4"/><circle cx="961" cy="62" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1119" cy="35" r="2" fill="#FBBF24" opacity=".4"/><circle cx="996" cy="92" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1075" cy="71" r="1" fill="#FBBF24" opacity=".4"/><circle cx="967" cy="219" r="2" fill="#FBBF24" opacity=".4"/><circle cx="982" cy="185" r="1" fill="#FBBF24" opacity=".4"/><circle cx="940" cy="149" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1011" cy="126" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1091" cy="200" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1080" cy="164" r="1" fill="#FBBF24" opacity=".4"/><circle cx="936" cy="116" r="2" fill="#FBBF24" opacity=".4"/><circle cx="887" cy="186" r="1" fill="#FBBF24" opacity=".4"/><circle cx="882" cy="88" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1070" cy="192" r="2" fill="#FBBF24" opacity=".4"/>
+  <circle cx="932" cy="86" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1004" cy="126" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="853" cy="82" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1037" cy="85" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="915" cy="103" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1102" cy="129" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="959" cy="61" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1076" cy="49" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="928" cy="95" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1127" cy="97" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="986" cy="107" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1022" cy="56" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="957" cy="25" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="983" cy="69" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="995" cy="79" r="2" fill="#2DD4BF" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#FBBF24" fill-opacity=".055" stroke="#FBBF24" stroke-width="3"/>
-<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#34D399" stroke-width="3.5"/>
-<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#34D399" stroke-width="3.5"/>
-<circle cx="990" cy="151" r="3" fill="#34D399"/>
+  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#2DD4BF" fill-opacity=".055" stroke="#2DD4BF" stroke-width="3"/>
+<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#60A5FA" stroke-width="3.5"/>
+<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#60A5FA" stroke-width="3.5"/>
+<circle cx="990" cy="151" r="3" fill="#60A5FA"/>
 </g>
 
 <!-- Header -->
@@ -109,7 +109,7 @@ Constant-Time Cryptography ensures that execution paths and memory access patter
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#FBBF24"> / </tspan>
+    <tspan fill="#2DD4BF"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -121,13 +121,13 @@ Constant-Time Cryptography ensures that execution paths and memory access patter
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#FBBF24">
+    fill="#2DD4BF">
     CYBERSECURITY
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Side-Channel Leakage with</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Constant-Time Cryptography</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Side-Channel Inference</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">via Homomorphic Encryption</text>
 
   <!-- Divider -->
   <line x1="76" y1="298"
@@ -137,23 +137,24 @@ Constant-Time Cryptography ensures that execution paths and memory access patter
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Constant-Time Cryptography ensures that execution paths and memory access patterns are independent</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">of secret data. This practice prevents attackers from inferring cryptographic keys through timing</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">variations or cache misses. Standard implementations often introduce branches or table lookups</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">dependent on secrets, leaking metadata via microarchitectural side channels. By replacing</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">conditional branching with bitwise arithmetic and ensuring uniform memory access, software remains</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">mathematically secure against sophisticated physical and remote timing probes, preserving absolute</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">confidentiality in hostile environments.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Homomorphic encryption enables direct computations on encrypted ciphertext without requiring prior</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">decryption. This cryptographic approach matters because it prevents cloud providers and</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">unauthorized intermediaries from inspecting sensitive user data during active processing. The</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">mechanism relies on algebraic structures such as lattices, allowing arithmetic operations like</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">addition and multiplication to function on encrypted payloads. A practical developer use case</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">involves processing encrypted financial transactions or medical records within a public cloud</text>
+<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">infrastructure, ensuring that sensitive data remains entirely confidential even if the underlying</text>
+<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">hosting environment is fully compromised.</text>
 
   <!-- Takeaway panel -->
-  <rect x="76" y="608"
+  <rect x="76" y="640"
     width="1048"
     height="175"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
-  <rect x="76" y="608"
+  <rect x="76" y="640"
     width="4"
     height="175"
     rx="2"
@@ -161,42 +162,42 @@ Constant-Time Cryptography ensures that execution paths and memory access patter
     class="accent-line"/>
 
   <text x="101"
-    y="648"
+    y="680"
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#FBBF24">
+    fill="#2DD4BF">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="695" font-size="17" font-weight="600" fill="#F8FAFC">Enforcing constant-time execution patterns in security-sensitive algorithms neutralizes</text>
-<text x="101" y="723" font-size="17" font-weight="600" fill="#F8FAFC">microarchitectural side-channel attacks, safeguarding sensitive cryptographic material</text>
-<text x="101" y="751" font-size="17" font-weight="600" fill="#F8FAFC">from malicious timing analysis and remote inference.</text>
+  <text x="101" y="727" font-size="17" font-weight="600" fill="#F8FAFC">Adopt homomorphic encryption when building cloud architectures that require secure data</text>
+<text x="101" y="755" font-size="17" font-weight="600" fill="#F8FAFC">processing without exposing plaintext inputs to untrusted third-party execution</text>
+<text x="101" y="783" font-size="17" font-weight="600" fill="#F8FAFC">environments.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="825"
-    x2="1124" y2="825"
+  <line x1="76" y1="857"
+    x2="1124" y2="857"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="868"
+  <text x="76" y="900"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="868"
+  <text x="1124" y="900"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-23 15:37:57 · DHAKA
+    UPDATED 2026-12-24 07:12:06 · DHAKA
   </text>
 
-  <text x="76" y="895"
+  <text x="76" y="927"
     font-size="10"
     letter-spacing="1.2"
-    fill="#FBBF24">
+    fill="#2DD4BF">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 
