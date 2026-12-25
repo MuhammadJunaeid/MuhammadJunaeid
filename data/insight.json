@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating Race Conditions with Ownership-Based Concurrency",
+  "title": "Mitigating Floating-Point Non-Determinism with Posit Arithmetic",
   "category": "Software Engineering",
-  "explanation": "Ownership-based concurrency enforces strict compile-time rules ensuring that any piece of mutable data can only have a single active writer or multiple readers, entirely eliminating data races before execution. This matters because traditional lock-based multithreading introduces unpredictable deadlocks and race conditions that are notoriously difficult to debug in production. The compiler tracks variable lifetimes and reference scopes across thread boundaries, rejecting unsafe sharing patterns at build time. A practical use case is developing high-throughput network servers where multi-threaded request handlers safely mutate shared state without requiring heavy runtime synchronization primitives.",
-  "takeaway": "Leverage compile-time ownership semantics to eliminate data races upfront, shifting concurrency safety guarantees from runtime debugging to static analysis.",
-  "published_at": "2026-12-25 07:06:16",
+  "explanation": "Floating-point arithmetic introduces rounding errors and non-associative operations that break reproducibility across different hardware architectures. Posit arithmetic addresses this by offering a tapered precision format with a usembedded regime, maximizing resolution around one while dynamically scaling dynamic range. This matters because deterministic numerical outputs are vital for distributed consensus engines, financial ledgers, and physics simulations. By utilizing posits, developers achieve bit-wise identical calculation results regardless of the underlying processor architecture, eliminating platform-specific numerical divergence without sacrificing dynamic range.",
+  "takeaway": "Adopt tapered precision posit arithmetic to enforce deterministic numerical execution across heterogeneous hardware targets and eliminate platform-dependent floating-point divergence.",
+  "published_at": "2026-12-25 15:55:55",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261225070616",
+  "cache_token": "20261225155555",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Mitigating Side-Channel Inference via Oblivious RAM",
     "Mitigating State Inconsistency with Deterministic Simulation Testing",
     "Mitigating Resource Exhaustion with eBPF Program Verification",
     "Mitigating Distributed Deadlocks with Wait-For Graph Reduction",
@@ -29,6 +28,7 @@
     "Mitigating Side-Channel Inference via Homomorphic Encryption",
     "Mitigating Memory Corruptions with Linear Types",
     "Mitigating Byzantine Failures with Practical Byzantine Fault Tolerance",
-    "Mitigating Race Conditions with Ownership-Based Concurrency"
+    "Mitigating Race Conditions with Ownership-Based Concurrency",
+    "Mitigating Floating-Point Non-Determinism with Posit Arithmetic"
   ]
 }
