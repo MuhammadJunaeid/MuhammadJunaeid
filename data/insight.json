@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating Byzantine Failures with Practical Byzantine Fault Tolerance",
-  "category": "Cybersecurity",
-  "explanation": "Practical Byzantine Fault Tolerance is a consensus mechanism enabling distributed systems to reach agreement even when arbitrary or malicious node failures occur. It matters because modern decentralized infrastructures require resilience against compromised components that might transmit conflicting information to different peers. It works through a state machine replication protocol divided into pre-prepare, prepare, and commit phases, requiring a two-thirds majority of honest nodes to finalize state transitions. A real-world use case involves securing permissioned blockchain networks and consortium ledgers where participating validators are known but cannot be completely trusted to remain incorruptible.",
-  "takeaway": "Implement Byzantine fault-tolerant protocols in multi-party distributed environments to guarantee safety and liveness despite arbitrary node failures and malicious behavior.",
-  "published_at": "2026-12-25 00:22:19",
+  "title": "Mitigating Race Conditions with Ownership-Based Concurrency",
+  "category": "Software Engineering",
+  "explanation": "Ownership-based concurrency enforces strict compile-time rules ensuring that any piece of mutable data can only have a single active writer or multiple readers, entirely eliminating data races before execution. This matters because traditional lock-based multithreading introduces unpredictable deadlocks and race conditions that are notoriously difficult to debug in production. The compiler tracks variable lifetimes and reference scopes across thread boundaries, rejecting unsafe sharing patterns at build time. A practical use case is developing high-throughput network servers where multi-threaded request handlers safely mutate shared state without requiring heavy runtime synchronization primitives.",
+  "takeaway": "Leverage compile-time ownership semantics to eliminate data races upfront, shifting concurrency safety guarantees from runtime debugging to static analysis.",
+  "published_at": "2026-12-25 07:06:16",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261225002219",
+  "cache_token": "20261225070616",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Mitigating Garbage Collection Pauses with Generative Region-Based Memory Management",
     "Mitigating Side-Channel Inference via Oblivious RAM",
     "Mitigating State Inconsistency with Deterministic Simulation Testing",
     "Mitigating Resource Exhaustion with eBPF Program Verification",
@@ -29,6 +28,7 @@
     "Mitigating Side-Channel Leakage with Constant-Time Cryptography",
     "Mitigating Side-Channel Inference via Homomorphic Encryption",
     "Mitigating Memory Corruptions with Linear Types",
-    "Mitigating Byzantine Failures with Practical Byzantine Fault Tolerance"
+    "Mitigating Byzantine Failures with Practical Byzantine Fault Tolerance",
+    "Mitigating Race Conditions with Ownership-Based Concurrency"
   ]
 }

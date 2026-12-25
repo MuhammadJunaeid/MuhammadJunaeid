@@ -6,26 +6,26 @@ preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Byzantine Failures with Practical Byzantine Fault Tolerance</title>
+<title id="svg-title">Mitigating Race Conditions with Ownership-Based Concurrency</title>
 
 <desc id="svg-description">
-Practical Byzantine Fault Tolerance is a consensus mechanism enabling distributed systems to reach agreement even when arbitrary or malicious node failures occur. It matters because modern decentralized infrastructures require resilience against compromised components that might transmit conflicting information to different peers. It works through a state machine replication protocol divided into pre-prepare, prepare, and commit phases, requiring a two-thirds majority of honest nodes to finalize state transitions. A real-world use case involves securing permissioned blockchain networks and consortium ledgers where participating validators are known but cannot be completely trusted to remain incorruptible.
+Ownership-based concurrency enforces strict compile-time rules ensuring that any piece of mutable data can only have a single active writer or multiple readers, entirely eliminating data races before execution. This matters because traditional lock-based multithreading introduces unpredictable deadlocks and race conditions that are notoriously difficult to debug in production. The compiler tracks variable lifetimes and reference scopes across thread boundaries, rejecting unsafe sharing patterns at build time. A practical use case is developing high-throughput network servers where multi-threaded request handlers safely mutate shared state without requiring heavy runtime synchronization primitives.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#17190C"/>
+    <stop offset="0%" stop-color="#160D25"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#FBBF24"/>
-    <stop offset="100%" stop-color="#34D399"/>
+    <stop offset="0%" stop-color="#818CF8"/>
+    <stop offset="100%" stop-color="#F472B6"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#FBBF24" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#818CF8" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -89,15 +89,16 @@ Practical Byzantine Fault Tolerance is a consensus mechanism enabling distribute
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="1120" cy="128" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1064" cy="212" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1139" cy="29" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1061" cy="146" r="1" fill="#FBBF24" opacity=".4"/><circle cx="896" cy="27" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1097" cy="161" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1070" cy="115" r="1" fill="#FBBF24" opacity=".4"/><circle cx="948" cy="151" r="2" fill="#FBBF24" opacity=".4"/><circle cx="932" cy="201" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1022" cy="77" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1046" cy="130" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1005" cy="231" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1033" cy="64" r="2" fill="#FBBF24" opacity=".4"/><circle cx="978" cy="124" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1077" cy="70" r="2" fill="#FBBF24" opacity=".4"/>
+  <circle cx="940" cy="107" r="1" fill="#818CF8" opacity=".4"/><circle cx="1003" cy="52" r="1" fill="#818CF8" opacity=".4"/><circle cx="1058" cy="255" r="2" fill="#818CF8" opacity=".4"/><circle cx="1000" cy="232" r="2" fill="#818CF8" opacity=".4"/><circle cx="891" cy="96" r="2" fill="#818CF8" opacity=".4"/><circle cx="1099" cy="67" r="2" fill="#818CF8" opacity=".4"/><circle cx="874" cy="244" r="2" fill="#818CF8" opacity=".4"/><circle cx="1057" cy="255" r="2" fill="#818CF8" opacity=".4"/><circle cx="1022" cy="127" r="2" fill="#818CF8" opacity=".4"/><circle cx="861" cy="235" r="1" fill="#818CF8" opacity=".4"/><circle cx="960" cy="78" r="1" fill="#818CF8" opacity=".4"/><circle cx="961" cy="230" r="1" fill="#818CF8" opacity=".4"/><circle cx="898" cy="112" r="1" fill="#818CF8" opacity=".4"/><circle cx="1097" cy="130" r="2" fill="#818CF8" opacity=".4"/><circle cx="1126" cy="53" r="1" fill="#818CF8" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#FBBF24" fill-opacity=".055" stroke="#FBBF24" stroke-width="3"/>
-<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#34D399" stroke-width="3.5"/>
-<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#34D399" stroke-width="3.5"/>
-<circle cx="990" cy="151" r="3" fill="#34D399"/>
+  <rect x="900" y="75" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#818CF8" stroke-width="2"/>
+<rect x="1000" y="75" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#F472B6" stroke-width="2"/>
+<rect x="900" y="170" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#818CF8" stroke-width="2"/>
+<rect x="1000" y="170" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#F472B6" stroke-width="2"/>
+<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#818CF8" stroke-width="2" fill="none"/>
 </g>
 
 <!-- Header -->
@@ -109,7 +110,7 @@ Practical Byzantine Fault Tolerance is a consensus mechanism enabling distribute
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#FBBF24"> / </tspan>
+    <tspan fill="#818CF8"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -121,13 +122,13 @@ Practical Byzantine Fault Tolerance is a consensus mechanism enabling distribute
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#FBBF24">
-    CYBERSECURITY
+    fill="#818CF8">
+    SOFTWARE ENGINEERING
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Byzantine Failures with</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Practical Byzantine Fault Tolerance</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Race Conditions with</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Ownership-Based Concurrency</text>
 
   <!-- Divider -->
   <line x1="76" y1="298"
@@ -137,14 +138,14 @@ Practical Byzantine Fault Tolerance is a consensus mechanism enabling distribute
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Practical Byzantine Fault Tolerance is a consensus mechanism enabling distributed systems to reach</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">agreement even when arbitrary or malicious node failures occur. It matters because modern</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">decentralized infrastructures require resilience against compromised components that might</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">transmit conflicting information to different peers. It works through a state machine replication</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">protocol divided into pre-prepare, prepare, and commit phases, requiring a two-thirds majority of</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">honest nodes to finalize state transitions. A real-world use case involves securing permissioned</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">blockchain networks and consortium ledgers where participating validators are known but cannot be</text>
-<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">completely trusted to remain incorruptible.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Ownership-based concurrency enforces strict compile-time rules ensuring that any piece of mutable</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">data can only have a single active writer or multiple readers, entirely eliminating data races</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">before execution. This matters because traditional lock-based multithreading introduces</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">unpredictable deadlocks and race conditions that are notoriously difficult to debug in production.</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">The compiler tracks variable lifetimes and reference scopes across thread boundaries, rejecting</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">unsafe sharing patterns at build time. A practical use case is developing high-throughput network</text>
+<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">servers where multi-threaded request handlers safely mutate shared state without requiring heavy</text>
+<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">runtime synchronization primitives.</text>
 
   <!-- Takeaway panel -->
   <rect x="76" y="640"
@@ -166,12 +167,12 @@ Practical Byzantine Fault Tolerance is a consensus mechanism enabling distribute
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#FBBF24">
+    fill="#818CF8">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="727" font-size="17" font-weight="600" fill="#F8FAFC">Implement Byzantine fault-tolerant protocols in multi-party distributed environments to</text>
-<text x="101" y="755" font-size="17" font-weight="600" fill="#F8FAFC">guarantee safety and liveness despite arbitrary node failures and malicious behavior.</text>
+  <text x="101" y="727" font-size="17" font-weight="600" fill="#F8FAFC">Leverage compile-time ownership semantics to eliminate data races upfront, shifting</text>
+<text x="101" y="755" font-size="17" font-weight="600" fill="#F8FAFC">concurrency safety guarantees from runtime debugging to static analysis.</text>
 
   <!-- Footer -->
   <line x1="76" y1="829"
@@ -190,13 +191,13 @@ Practical Byzantine Fault Tolerance is a consensus mechanism enabling distribute
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-25 00:22:19 · DHAKA
+    UPDATED 2026-12-25 07:06:16 · DHAKA
   </text>
 
   <text x="76" y="899"
     font-size="10"
     letter-spacing="1.2"
-    fill="#FBBF24">
+    fill="#818CF8">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 
