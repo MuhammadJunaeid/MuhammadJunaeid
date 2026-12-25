@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="1017"
-viewBox="0 0 1200 1017"
+height="968"
+viewBox="0 0 1200 968"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Floating-Point Non-Determinism with Posit Arithmetic</title>
+<title id="svg-title">Mitigating Memory Corruption with Safe Rust Interoperability</title>
 
 <desc id="svg-description">
-Floating-point arithmetic introduces rounding errors and non-associative operations that break reproducibility across different hardware architectures. Posit arithmetic addresses this by offering a tapered precision format with a usembedded regime, maximizing resolution around one while dynamically scaling dynamic range. This matters because deterministic numerical outputs are vital for distributed consensus engines, financial ledgers, and physics simulations. By utilizing posits, developers achieve bit-wise identical calculation results regardless of the underlying processor architecture, eliminating platform-specific numerical divergence without sacrificing dynamic range.
+Integrating legacy C or C++ codebases into modern memory-safe architectures often introduces severe vulnerability vectors. Developers can mitigate these security risks by wrapping unsafe foreign function interfaces inside strict abstraction boundaries enforced by the Rust compiler. This mechanism works by leveraging affine type systems and lifetime annotations to track pointer validity and ownership semantics statically across language boundaries. A practical real-world use case involves rewriting performance-critical cryptographic modules or network parsers in Rust while maintaining zero-cost interop with existing Linux kernel subsystems or legacy application frameworks without sacrificing runtime safety guarantees.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#160D25"/>
+    <stop offset="0%" stop-color="#071A1A"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#818CF8"/>
-    <stop offset="100%" stop-color="#F472B6"/>
+    <stop offset="0%" stop-color="#2DD4BF"/>
+    <stop offset="100%" stop-color="#60A5FA"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#818CF8" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#2DD4BF" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -73,14 +73,14 @@ Floating-point arithmetic introduces rounding errors and non-associative operati
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="1017"
+<rect width="1200" height="968"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="1017"
+<rect width="1200" height="968"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="1017"
+<rect x="0" y="0" width="7" height="968"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,16 +89,15 @@ Floating-point arithmetic introduces rounding errors and non-associative operati
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="947" cy="107" r="2" fill="#818CF8" opacity=".4"/><circle cx="874" cy="161" r="2" fill="#818CF8" opacity=".4"/><circle cx="1038" cy="243" r="2" fill="#818CF8" opacity=".4"/><circle cx="1103" cy="103" r="1" fill="#818CF8" opacity=".4"/><circle cx="1044" cy="186" r="2" fill="#818CF8" opacity=".4"/><circle cx="1136" cy="248" r="2" fill="#818CF8" opacity=".4"/><circle cx="1056" cy="79" r="2" fill="#818CF8" opacity=".4"/><circle cx="864" cy="166" r="1" fill="#818CF8" opacity=".4"/><circle cx="950" cy="71" r="1" fill="#818CF8" opacity=".4"/><circle cx="902" cy="108" r="2" fill="#818CF8" opacity=".4"/><circle cx="963" cy="128" r="1" fill="#818CF8" opacity=".4"/><circle cx="1018" cy="104" r="2" fill="#818CF8" opacity=".4"/><circle cx="967" cy="203" r="1" fill="#818CF8" opacity=".4"/><circle cx="1021" cy="139" r="2" fill="#818CF8" opacity=".4"/><circle cx="1068" cy="163" r="2" fill="#818CF8" opacity=".4"/>
+  <circle cx="927" cy="36" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1136" cy="188" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="855" cy="214" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1094" cy="182" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="929" cy="121" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="893" cy="25" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="855" cy="142" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1010" cy="217" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="920" cy="78" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1082" cy="181" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="980" cy="112" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="887" cy="187" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="934" cy="65" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="936" cy="53" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="950" cy="124" r="1" fill="#2DD4BF" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <rect x="900" y="75" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#818CF8" stroke-width="2"/>
-<rect x="1000" y="75" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#F472B6" stroke-width="2"/>
-<rect x="900" y="170" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#818CF8" stroke-width="2"/>
-<rect x="1000" y="170" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#F472B6" stroke-width="2"/>
-<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#818CF8" stroke-width="2" fill="none"/>
+  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#2DD4BF" fill-opacity=".055" stroke="#2DD4BF" stroke-width="3"/>
+<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#60A5FA" stroke-width="3.5"/>
+<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#60A5FA" stroke-width="3.5"/>
+<circle cx="990" cy="151" r="3" fill="#60A5FA"/>
 </g>
 
 <!-- Header -->
@@ -110,7 +109,7 @@ Floating-point arithmetic introduces rounding errors and non-associative operati
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#818CF8"> / </tspan>
+    <tspan fill="#2DD4BF"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -122,41 +121,40 @@ Floating-point arithmetic introduces rounding errors and non-associative operati
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#818CF8">
-    SOFTWARE ENGINEERING
+    fill="#2DD4BF">
+    CYBERSECURITY
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="34" font-weight="700" fill="#F8FAFC">Mitigating Floating-Point</text>
-<text x="76" y="253" font-size="34" font-weight="700" fill="#F8FAFC">Non-Determinism with Posit</text>
-<text x="76" y="302" font-size="34" font-weight="700" fill="#F8FAFC">Arithmetic</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Memory Corruption with</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Safe Rust Interoperability</text>
 
   <!-- Divider -->
-  <line x1="76" y1="347"
-    x2="1124" y2="347"
+  <line x1="76" y1="298"
+    x2="1124" y2="298"
     stroke="#64748B"
     stroke-width="1"
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="407" font-size="18" font-weight="400" fill="#CBD5E1">Floating-point arithmetic introduces rounding errors and non-associative operations that break</text>
-<text x="76" y="439" font-size="18" font-weight="400" fill="#CBD5E1">reproducibility across different hardware architectures. Posit arithmetic addresses this by</text>
-<text x="76" y="471" font-size="18" font-weight="400" fill="#CBD5E1">offering a tapered precision format with a usembedded regime, maximizing resolution around one</text>
-<text x="76" y="503" font-size="18" font-weight="400" fill="#CBD5E1">while dynamically scaling dynamic range. This matters because deterministic numerical outputs are</text>
-<text x="76" y="535" font-size="18" font-weight="400" fill="#CBD5E1">vital for distributed consensus engines, financial ledgers, and physics simulations. By utilizing</text>
-<text x="76" y="567" font-size="18" font-weight="400" fill="#CBD5E1">posits, developers achieve bit-wise identical calculation results regardless of the underlying</text>
-<text x="76" y="599" font-size="18" font-weight="400" fill="#CBD5E1">processor architecture, eliminating platform-specific numerical divergence without sacrificing</text>
-<text x="76" y="631" font-size="18" font-weight="400" fill="#CBD5E1">dynamic range.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Integrating legacy C or C++ codebases into modern memory-safe architectures often introduces</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">severe vulnerability vectors. Developers can mitigate these security risks by wrapping unsafe</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">foreign function interfaces inside strict abstraction boundaries enforced by the Rust compiler.</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">This mechanism works by leveraging affine type systems and lifetime annotations to track pointer</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">validity and ownership semantics statically across language boundaries. A practical real-world use</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">case involves rewriting performance-critical cryptographic modules or network parsers in Rust</text>
+<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">while maintaining zero-cost interop with existing Linux kernel subsystems or legacy application</text>
+<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">frameworks without sacrificing runtime safety guarantees.</text>
 
   <!-- Takeaway panel -->
-  <rect x="76" y="689"
+  <rect x="76" y="640"
     width="1048"
     height="175"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
-  <rect x="76" y="689"
+  <rect x="76" y="640"
     width="4"
     height="175"
     rx="2"
@@ -164,42 +162,42 @@ Floating-point arithmetic introduces rounding errors and non-associative operati
     class="accent-line"/>
 
   <text x="101"
-    y="729"
+    y="680"
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#818CF8">
+    fill="#2DD4BF">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="776" font-size="17" font-weight="600" fill="#F8FAFC">Adopt tapered precision posit arithmetic to enforce deterministic numerical execution</text>
-<text x="101" y="804" font-size="17" font-weight="600" fill="#F8FAFC">across heterogeneous hardware targets and eliminate platform-dependent floating-point</text>
-<text x="101" y="832" font-size="17" font-weight="600" fill="#F8FAFC">divergence.</text>
+  <text x="101" y="727" font-size="17" font-weight="600" fill="#F8FAFC">Enforcing strict ownership boundaries at foreign function interfaces eliminates entire</text>
+<text x="101" y="755" font-size="17" font-weight="600" fill="#F8FAFC">classes of legacy memory corruption vulnerabilities while preserving high-performance</text>
+<text x="101" y="783" font-size="17" font-weight="600" fill="#F8FAFC">system interoperability.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="906"
-    x2="1124" y2="906"
+  <line x1="76" y1="857"
+    x2="1124" y2="857"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="949"
+  <text x="76" y="900"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="949"
+  <text x="1124" y="900"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-25 15:55:55 · DHAKA
+    UPDATED 2026-12-26 00:23:52 · DHAKA
   </text>
 
-  <text x="76" y="976"
+  <text x="76" y="927"
     font-size="10"
     letter-spacing="1.2"
-    fill="#818CF8">
+    fill="#2DD4BF">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 
