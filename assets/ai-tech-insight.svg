@@ -6,26 +6,26 @@ preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating State Inconsistency with Deterministic Simulation Testing</title>
+<title id="svg-title">Mitigating Cascading Failures with Circuit Breakers</title>
 
 <desc id="svg-description">
-Deterministic simulation testing accelerates validation of complex distributed systems by running concurrent nodes inside a single-threaded, time-controlled event loop. It replaces pseudo-random network jitter, disk failures, and message delays with a reproducible seeded PRNG. This matters because traditional integration testing struggles to replicate elusive race conditions and partition edge cases under production loads. By forcing execution through a centralized scheduler, developers can replay failing scenarios deterministically down to the exact instruction, transforming non-deterministic concurrency bugs into fully debuggable, repeatable unit tests.
+Cascading failures occur in distributed systems when a failing downstream dependency exhausts shared resources like thread pools or connection limits, causing upstream services to fail sequentially. Circuit breakers prevent this by monitoring error rates and actively short-circuiting calls to unhealthy services. When failures exceed a defined threshold, the breaker transitions from closed to open, immediately failing fast and returning fallback responses instead of blocking waiting threads. Once the downstream service recovers, half-open states allow limited test traffic to safely verify health before fully restoring normal operations.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#100D20"/>
+    <stop offset="0%" stop-color="#160D25"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#A78BFA"/>
-    <stop offset="100%" stop-color="#22D3EE"/>
+    <stop offset="0%" stop-color="#818CF8"/>
+    <stop offset="100%" stop-color="#F472B6"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#A78BFA" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#818CF8" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -89,16 +89,16 @@ Deterministic simulation testing accelerates validation of complex distributed s
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="886" cy="54" r="2" fill="#A78BFA" opacity=".4"/><circle cx="915" cy="242" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1115" cy="203" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1063" cy="157" r="1" fill="#A78BFA" opacity=".4"/><circle cx="955" cy="135" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1068" cy="187" r="2" fill="#A78BFA" opacity=".4"/><circle cx="986" cy="181" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1032" cy="214" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1036" cy="103" r="2" fill="#A78BFA" opacity=".4"/><circle cx="876" cy="59" r="2" fill="#A78BFA" opacity=".4"/><circle cx="850" cy="94" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1046" cy="50" r="2" fill="#A78BFA" opacity=".4"/><circle cx="943" cy="108" r="1" fill="#A78BFA" opacity=".4"/><circle cx="968" cy="108" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1129" cy="77" r="2" fill="#A78BFA" opacity=".4"/>
+  <circle cx="904" cy="61" r="2" fill="#818CF8" opacity=".4"/><circle cx="1013" cy="134" r="1" fill="#818CF8" opacity=".4"/><circle cx="929" cy="143" r="2" fill="#818CF8" opacity=".4"/><circle cx="1097" cy="189" r="2" fill="#818CF8" opacity=".4"/><circle cx="858" cy="27" r="1" fill="#818CF8" opacity=".4"/><circle cx="952" cy="56" r="2" fill="#818CF8" opacity=".4"/><circle cx="962" cy="80" r="1" fill="#818CF8" opacity=".4"/><circle cx="993" cy="164" r="2" fill="#818CF8" opacity=".4"/><circle cx="928" cy="105" r="2" fill="#818CF8" opacity=".4"/><circle cx="1018" cy="198" r="1" fill="#818CF8" opacity=".4"/><circle cx="1018" cy="136" r="2" fill="#818CF8" opacity=".4"/><circle cx="1121" cy="187" r="2" fill="#818CF8" opacity=".4"/><circle cx="974" cy="31" r="1" fill="#818CF8" opacity=".4"/><circle cx="938" cy="169" r="1" fill="#818CF8" opacity=".4"/><circle cx="870" cy="245" r="2" fill="#818CF8" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <rect x="900" y="75" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#A78BFA" stroke-width="2"/>
-<rect x="1000" y="75" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#22D3EE" stroke-width="2"/>
-<rect x="900" y="170" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#A78BFA" stroke-width="2"/>
-<rect x="1000" y="170" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#22D3EE" stroke-width="2"/>
-<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#A78BFA" stroke-width="2" fill="none"/>
+  <rect x="900" y="75" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#818CF8" stroke-width="2"/>
+<rect x="1000" y="75" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#F472B6" stroke-width="2"/>
+<rect x="900" y="170" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#818CF8" stroke-width="2"/>
+<rect x="1000" y="170" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#F472B6" stroke-width="2"/>
+<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#818CF8" stroke-width="2" fill="none"/>
 </g>
 
 <!-- Header -->
@@ -110,7 +110,7 @@ Deterministic simulation testing accelerates validation of complex distributed s
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#A78BFA"> / </tspan>
+    <tspan fill="#818CF8"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -122,13 +122,13 @@ Deterministic simulation testing accelerates validation of complex distributed s
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#A78BFA">
+    fill="#818CF8">
     SOFTWARE ENGINEERING
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating State Inconsistency with</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Deterministic Simulation Testing</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Cascading Failures with</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Circuit Breakers</text>
 
   <!-- Divider -->
   <line x1="76" y1="298"
@@ -138,13 +138,13 @@ Deterministic simulation testing accelerates validation of complex distributed s
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Deterministic simulation testing accelerates validation of complex distributed systems by running</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">concurrent nodes inside a single-threaded, time-controlled event loop. It replaces pseudo-random</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">network jitter, disk failures, and message delays with a reproducible seeded PRNG. This matters</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">because traditional integration testing struggles to replicate elusive race conditions and</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">partition edge cases under production loads. By forcing execution through a centralized scheduler,</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">developers can replay failing scenarios deterministically down to the exact instruction,</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">transforming non-deterministic concurrency bugs into fully debuggable, repeatable unit tests.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Cascading failures occur in distributed systems when a failing downstream dependency exhausts</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">shared resources like thread pools or connection limits, causing upstream services to fail</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">sequentially. Circuit breakers prevent this by monitoring error rates and actively</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">short-circuiting calls to unhealthy services. When failures exceed a defined threshold, the</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">breaker transitions from closed to open, immediately failing fast and returning fallback responses</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">instead of blocking waiting threads. Once the downstream service recovers, half-open states allow</text>
+<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">limited test traffic to safely verify health before fully restoring normal operations.</text>
 
   <!-- Takeaway panel -->
   <rect x="76" y="608"
@@ -166,13 +166,13 @@ Deterministic simulation testing accelerates validation of complex distributed s
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#A78BFA">
+    fill="#818CF8">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="695" font-size="17" font-weight="600" fill="#F8FAFC">Adopt deterministic simulation loops to expose elusive distributed consensus bugs</text>
-<text x="101" y="723" font-size="17" font-weight="600" fill="#F8FAFC">locally, dramatically reducing production MTTR through exact, seed-based execution</text>
-<text x="101" y="751" font-size="17" font-weight="600" fill="#F8FAFC">replay.</text>
+  <text x="101" y="695" font-size="17" font-weight="600" fill="#F8FAFC">Implement circuit breakers in microservice architectures to isolate faults, preserve</text>
+<text x="101" y="723" font-size="17" font-weight="600" fill="#F8FAFC">system resilience, and prevent localized outages from collapsing entire distributed</text>
+<text x="101" y="751" font-size="17" font-weight="600" fill="#F8FAFC">networks.</text>
 
   <!-- Footer -->
   <line x1="76" y1="825"
@@ -191,13 +191,13 @@ Deterministic simulation testing accelerates validation of complex distributed s
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-26 23:24:23 · DHAKA
+    UPDATED 2026-12-27 03:27:17 · DHAKA
   </text>
 
   <text x="76" y="895"
     font-size="10"
     letter-spacing="1.2"
-    fill="#A78BFA">
+    fill="#818CF8">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 
