@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="940"
-viewBox="0 0 1200 940"
+height="985"
+viewBox="0 0 1200 985"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Serialization Bottlenecks with Zero-Copy Deserialization</title>
+<title id="svg-title">Mitigating Memory Exhaustion with Directed Acyclic Graph Garbage Collection</title>
 
 <desc id="svg-description">
-Zero-copy deserialization radically optimizes data processing by allowing applications to interpret serialized byte payloads directly in place without allocating new memory or copying structures. This matters because traditional parsing incurs massive CPU overhead and garbage collection pressure when transforming data formats like JSON or protocol buffers into in-memory objects. It works by overlaying strongly typed schema structures directly onto raw memory buffers, leveraging pointer arithmetic and lifetime tracking to safely access nested fields. A practical use case is high-frequency financial trading systems parsing market data feeds, where eliminating serialization latency directly improves throughput and reduces tick-to-trade intervals.
+Directed Acyclic Graph garbage collection optimizes memory management for complex, interconnected object graphs by enforcing acyclic reference constraints. Traditional cycle-detecting collectors introduce high overhead, while naive reference counting fails on circular dependencies. By statically or dynamically guaranteeing that object references form a strict DAG, memory allocators can safely apply efficient reference counting without deferred cycle collection passes. This eliminates unpredictable stop-the-world pauses, improves cache locality, and ensures deterministic resource reclamation in high-performance concurrent runtimes.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#091625"/>
+    <stop offset="0%" stop-color="#100D20"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#60A5FA"/>
-    <stop offset="100%" stop-color="#34D399"/>
+    <stop offset="0%" stop-color="#A78BFA"/>
+    <stop offset="100%" stop-color="#22D3EE"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#60A5FA" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#A78BFA" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -73,14 +73,14 @@ Zero-copy deserialization radically optimizes data processing by allowing applic
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="940"
+<rect width="1200" height="985"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="940"
+<rect width="1200" height="985"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="940"
+<rect x="0" y="0" width="7" height="985"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,16 +89,16 @@ Zero-copy deserialization radically optimizes data processing by allowing applic
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="978" cy="89" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1072" cy="248" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1005" cy="31" r="1" fill="#60A5FA" opacity=".4"/><circle cx="919" cy="232" r="2" fill="#60A5FA" opacity=".4"/><circle cx="990" cy="220" r="2" fill="#60A5FA" opacity=".4"/><circle cx="905" cy="112" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1003" cy="118" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1012" cy="207" r="2" fill="#60A5FA" opacity=".4"/><circle cx="936" cy="156" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1039" cy="203" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1069" cy="95" r="2" fill="#60A5FA" opacity=".4"/><circle cx="986" cy="159" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1122" cy="103" r="2" fill="#60A5FA" opacity=".4"/><circle cx="888" cy="190" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1035" cy="66" r="2" fill="#60A5FA" opacity=".4"/>
+  <circle cx="895" cy="228" r="1" fill="#A78BFA" opacity=".4"/><circle cx="997" cy="59" r="1" fill="#A78BFA" opacity=".4"/><circle cx="945" cy="198" r="1" fill="#A78BFA" opacity=".4"/><circle cx="869" cy="210" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1091" cy="94" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1135" cy="30" r="2" fill="#A78BFA" opacity=".4"/><circle cx="875" cy="102" r="2" fill="#A78BFA" opacity=".4"/><circle cx="930" cy="60" r="1" fill="#A78BFA" opacity=".4"/><circle cx="960" cy="186" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1001" cy="55" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1117" cy="116" r="1" fill="#A78BFA" opacity=".4"/><circle cx="891" cy="155" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1064" cy="47" r="2" fill="#A78BFA" opacity=".4"/><circle cx="988" cy="90" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1090" cy="185" r="2" fill="#A78BFA" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <rect x="900" y="75" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#60A5FA" stroke-width="2"/>
-<rect x="1000" y="75" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#34D399" stroke-width="2"/>
-<rect x="900" y="170" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#60A5FA" stroke-width="2"/>
-<rect x="1000" y="170" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#34D399" stroke-width="2"/>
-<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#60A5FA" stroke-width="2" fill="none"/>
+  <rect x="900" y="75" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#A78BFA" stroke-width="2"/>
+<rect x="1000" y="75" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#22D3EE" stroke-width="2"/>
+<rect x="900" y="170" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#A78BFA" stroke-width="2"/>
+<rect x="1000" y="170" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#22D3EE" stroke-width="2"/>
+<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#A78BFA" stroke-width="2" fill="none"/>
 </g>
 
 <!-- Header -->
@@ -110,7 +110,7 @@ Zero-copy deserialization radically optimizes data processing by allowing applic
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#60A5FA"> / </tspan>
+    <tspan fill="#A78BFA"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -122,82 +122,83 @@ Zero-copy deserialization radically optimizes data processing by allowing applic
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#60A5FA">
+    fill="#A78BFA">
     SOFTWARE ENGINEERING
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Serialization Bottlenecks</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">with Zero-Copy Deserialization</text>
+  <text x="76" y="204" font-size="34" font-weight="700" fill="#F8FAFC">Mitigating Memory Exhaustion with</text>
+<text x="76" y="253" font-size="34" font-weight="700" fill="#F8FAFC">Directed Acyclic Graph Garbage</text>
+<text x="76" y="302" font-size="34" font-weight="700" fill="#F8FAFC">Collection</text>
 
   <!-- Divider -->
-  <line x1="76" y1="298"
-    x2="1124" y2="298"
+  <line x1="76" y1="347"
+    x2="1124" y2="347"
     stroke="#64748B"
     stroke-width="1"
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Zero-copy deserialization radically optimizes data processing by allowing applications to</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">interpret serialized byte payloads directly in place without allocating new memory or copying</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">structures. This matters because traditional parsing incurs massive CPU overhead and garbage</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">collection pressure when transforming data formats like JSON or protocol buffers into in-memory</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">objects. It works by overlaying strongly typed schema structures directly onto raw memory buffers,</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">leveraging pointer arithmetic and lifetime tracking to safely access nested fields. A practical</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">use case is high-frequency financial trading systems parsing market data feeds, where eliminating</text>
-<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">serialization latency directly improves throughput and reduces tick-to-trade intervals.</text>
+  <text x="76" y="407" font-size="18" font-weight="400" fill="#CBD5E1">Directed Acyclic Graph garbage collection optimizes memory management for complex, interconnected</text>
+<text x="76" y="439" font-size="18" font-weight="400" fill="#CBD5E1">object graphs by enforcing acyclic reference constraints. Traditional cycle-detecting collectors</text>
+<text x="76" y="471" font-size="18" font-weight="400" fill="#CBD5E1">introduce high overhead, while naive reference counting fails on circular dependencies. By</text>
+<text x="76" y="503" font-size="18" font-weight="400" fill="#CBD5E1">statically or dynamically guaranteeing that object references form a strict DAG, memory allocators</text>
+<text x="76" y="535" font-size="18" font-weight="400" fill="#CBD5E1">can safely apply efficient reference counting without deferred cycle collection passes. This</text>
+<text x="76" y="567" font-size="18" font-weight="400" fill="#CBD5E1">eliminates unpredictable stop-the-world pauses, improves cache locality, and ensures deterministic</text>
+<text x="76" y="599" font-size="18" font-weight="400" fill="#CBD5E1">resource reclamation in high-performance concurrent runtimes.</text>
 
   <!-- Takeaway panel -->
-  <rect x="76" y="640"
+  <rect x="76" y="657"
     width="1048"
-    height="147"
+    height="175"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
-  <rect x="76" y="640"
+  <rect x="76" y="657"
     width="4"
-    height="147"
+    height="175"
     rx="2"
     fill="url(#accent)"
     class="accent-line"/>
 
   <text x="101"
-    y="680"
+    y="697"
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#60A5FA">
+    fill="#A78BFA">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="727" font-size="17" font-weight="600" fill="#F8FAFC">Adopt zero-copy parsing techniques to eliminate redundant memory allocations and</text>
-<text x="101" y="755" font-size="17" font-weight="600" fill="#F8FAFC">drastically accelerate high-throughput data ingestion pipelines.</text>
+  <text x="101" y="744" font-size="17" font-weight="600" fill="#F8FAFC">Enforcing strict acyclic reference patterns transforms costly global garbage collection</text>
+<text x="101" y="772" font-size="17" font-weight="600" fill="#F8FAFC">into predictable, low-latency local reference counting, significantly improving</text>
+<text x="101" y="800" font-size="17" font-weight="600" fill="#F8FAFC">deterministic execution times in memory-constrained environments.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="829"
-    x2="1124" y2="829"
+  <line x1="76" y1="874"
+    x2="1124" y2="874"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="872"
+  <text x="76" y="917"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="872"
+  <text x="1124" y="917"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-26 06:56:48 · DHAKA
+    UPDATED 2026-12-26 15:28:30 · DHAKA
   </text>
 
-  <text x="76" y="899"
+  <text x="76" y="944"
     font-size="10"
     letter-spacing="1.2"
-    fill="#60A5FA">
+    fill="#A78BFA">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 
