@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="985"
-viewBox="0 0 1200 985"
+height="936"
+viewBox="0 0 1200 936"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Memory Exhaustion with Directed Acyclic Graph Garbage Collection</title>
+<title id="svg-title">Mitigating State Inconsistency with Deterministic Simulation Testing</title>
 
 <desc id="svg-description">
-Directed Acyclic Graph garbage collection optimizes memory management for complex, interconnected object graphs by enforcing acyclic reference constraints. Traditional cycle-detecting collectors introduce high overhead, while naive reference counting fails on circular dependencies. By statically or dynamically guaranteeing that object references form a strict DAG, memory allocators can safely apply efficient reference counting without deferred cycle collection passes. This eliminates unpredictable stop-the-world pauses, improves cache locality, and ensures deterministic resource reclamation in high-performance concurrent runtimes.
+Deterministic simulation testing accelerates validation of complex distributed systems by running concurrent nodes inside a single-threaded, time-controlled event loop. It replaces pseudo-random network jitter, disk failures, and message delays with a reproducible seeded PRNG. This matters because traditional integration testing struggles to replicate elusive race conditions and partition edge cases under production loads. By forcing execution through a centralized scheduler, developers can replay failing scenarios deterministically down to the exact instruction, transforming non-deterministic concurrency bugs into fully debuggable, repeatable unit tests.
 </desc>
 
 <defs>
@@ -73,14 +73,14 @@ Directed Acyclic Graph garbage collection optimizes memory management for comple
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="985"
+<rect width="1200" height="936"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="985"
+<rect width="1200" height="936"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="985"
+<rect x="0" y="0" width="7" height="936"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,7 +89,7 @@ Directed Acyclic Graph garbage collection optimizes memory management for comple
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="895" cy="228" r="1" fill="#A78BFA" opacity=".4"/><circle cx="997" cy="59" r="1" fill="#A78BFA" opacity=".4"/><circle cx="945" cy="198" r="1" fill="#A78BFA" opacity=".4"/><circle cx="869" cy="210" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1091" cy="94" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1135" cy="30" r="2" fill="#A78BFA" opacity=".4"/><circle cx="875" cy="102" r="2" fill="#A78BFA" opacity=".4"/><circle cx="930" cy="60" r="1" fill="#A78BFA" opacity=".4"/><circle cx="960" cy="186" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1001" cy="55" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1117" cy="116" r="1" fill="#A78BFA" opacity=".4"/><circle cx="891" cy="155" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1064" cy="47" r="2" fill="#A78BFA" opacity=".4"/><circle cx="988" cy="90" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1090" cy="185" r="2" fill="#A78BFA" opacity=".4"/>
+  <circle cx="886" cy="54" r="2" fill="#A78BFA" opacity=".4"/><circle cx="915" cy="242" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1115" cy="203" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1063" cy="157" r="1" fill="#A78BFA" opacity=".4"/><circle cx="955" cy="135" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1068" cy="187" r="2" fill="#A78BFA" opacity=".4"/><circle cx="986" cy="181" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1032" cy="214" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1036" cy="103" r="2" fill="#A78BFA" opacity=".4"/><circle cx="876" cy="59" r="2" fill="#A78BFA" opacity=".4"/><circle cx="850" cy="94" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1046" cy="50" r="2" fill="#A78BFA" opacity=".4"/><circle cx="943" cy="108" r="1" fill="#A78BFA" opacity=".4"/><circle cx="968" cy="108" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1129" cy="77" r="2" fill="#A78BFA" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
@@ -127,35 +127,34 @@ Directed Acyclic Graph garbage collection optimizes memory management for comple
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="34" font-weight="700" fill="#F8FAFC">Mitigating Memory Exhaustion with</text>
-<text x="76" y="253" font-size="34" font-weight="700" fill="#F8FAFC">Directed Acyclic Graph Garbage</text>
-<text x="76" y="302" font-size="34" font-weight="700" fill="#F8FAFC">Collection</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating State Inconsistency with</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Deterministic Simulation Testing</text>
 
   <!-- Divider -->
-  <line x1="76" y1="347"
-    x2="1124" y2="347"
+  <line x1="76" y1="298"
+    x2="1124" y2="298"
     stroke="#64748B"
     stroke-width="1"
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="407" font-size="18" font-weight="400" fill="#CBD5E1">Directed Acyclic Graph garbage collection optimizes memory management for complex, interconnected</text>
-<text x="76" y="439" font-size="18" font-weight="400" fill="#CBD5E1">object graphs by enforcing acyclic reference constraints. Traditional cycle-detecting collectors</text>
-<text x="76" y="471" font-size="18" font-weight="400" fill="#CBD5E1">introduce high overhead, while naive reference counting fails on circular dependencies. By</text>
-<text x="76" y="503" font-size="18" font-weight="400" fill="#CBD5E1">statically or dynamically guaranteeing that object references form a strict DAG, memory allocators</text>
-<text x="76" y="535" font-size="18" font-weight="400" fill="#CBD5E1">can safely apply efficient reference counting without deferred cycle collection passes. This</text>
-<text x="76" y="567" font-size="18" font-weight="400" fill="#CBD5E1">eliminates unpredictable stop-the-world pauses, improves cache locality, and ensures deterministic</text>
-<text x="76" y="599" font-size="18" font-weight="400" fill="#CBD5E1">resource reclamation in high-performance concurrent runtimes.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Deterministic simulation testing accelerates validation of complex distributed systems by running</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">concurrent nodes inside a single-threaded, time-controlled event loop. It replaces pseudo-random</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">network jitter, disk failures, and message delays with a reproducible seeded PRNG. This matters</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">because traditional integration testing struggles to replicate elusive race conditions and</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">partition edge cases under production loads. By forcing execution through a centralized scheduler,</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">developers can replay failing scenarios deterministically down to the exact instruction,</text>
+<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">transforming non-deterministic concurrency bugs into fully debuggable, repeatable unit tests.</text>
 
   <!-- Takeaway panel -->
-  <rect x="76" y="657"
+  <rect x="76" y="608"
     width="1048"
     height="175"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
-  <rect x="76" y="657"
+  <rect x="76" y="608"
     width="4"
     height="175"
     rx="2"
@@ -163,7 +162,7 @@ Directed Acyclic Graph garbage collection optimizes memory management for comple
     class="accent-line"/>
 
   <text x="101"
-    y="697"
+    y="648"
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
@@ -171,31 +170,31 @@ Directed Acyclic Graph garbage collection optimizes memory management for comple
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="744" font-size="17" font-weight="600" fill="#F8FAFC">Enforcing strict acyclic reference patterns transforms costly global garbage collection</text>
-<text x="101" y="772" font-size="17" font-weight="600" fill="#F8FAFC">into predictable, low-latency local reference counting, significantly improving</text>
-<text x="101" y="800" font-size="17" font-weight="600" fill="#F8FAFC">deterministic execution times in memory-constrained environments.</text>
+  <text x="101" y="695" font-size="17" font-weight="600" fill="#F8FAFC">Adopt deterministic simulation loops to expose elusive distributed consensus bugs</text>
+<text x="101" y="723" font-size="17" font-weight="600" fill="#F8FAFC">locally, dramatically reducing production MTTR through exact, seed-based execution</text>
+<text x="101" y="751" font-size="17" font-weight="600" fill="#F8FAFC">replay.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="874"
-    x2="1124" y2="874"
+  <line x1="76" y1="825"
+    x2="1124" y2="825"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="917"
+  <text x="76" y="868"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="917"
+  <text x="1124" y="868"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-26 15:28:30 · DHAKA
+    UPDATED 2026-12-26 23:24:23 · DHAKA
   </text>
 
-  <text x="76" y="944"
+  <text x="76" y="895"
     font-size="10"
     letter-spacing="1.2"
     fill="#A78BFA">
