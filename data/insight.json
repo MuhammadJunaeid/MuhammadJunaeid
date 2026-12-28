@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating Cache Stampedes with Probabilistic Early Expiration",
-  "category": "Software Engineering",
-  "explanation": "A cache stampede occurs when a heavily accessed cached item expires simultaneously, causing a sudden surge of concurrent database queries that can degrade system performance. Probabilistic early expiration addresses this by introducing random jitter into the cache retrieval logic as items approach their time-to-live threshold. Instead of waiting for a hard expiration, background threads calculate a probability function based on computation cost and elapsed time to proactively refresh the cache asynchronously before it completely invalidates. This smooths out traffic spikes and protects downstream data stores from thundering herd problems during high-throughput operational peaks.",
-  "takeaway": "Implementing probabilistic early expiration in high-traffic caching layers prevents catastrophic database loads by staggering concurrent background refresh cycles dynamically.",
-  "published_at": "2026-12-28 16:54:31",
+  "title": "Mitigating Prompt Injection via Dual-LLM Execution",
+  "category": "Artificial Intelligence",
+  "explanation": "Prompt injection remains a critical vulnerability in large language model deployments, where untrusted user input hijacks system instructions. Dual-LLM execution mitigates this risk by interposing a dedicated security model between the raw input and the primary application logic. The secondary model analyzes incoming text for malicious intent, obfuscated commands, and semantic context shifts before passing sanitized data downstream. This architectural pattern matters because it decouples trust boundaries, preventing unauthorized data exfiltration and control-flow manipulation without heavily penalizing the primary model's task performance.",
+  "takeaway": "Implement a dedicated guardrail model to validate untrusted input streams before they reach core application logic, effectively separating security policy enforcement from primary generative tasks.",
+  "published_at": "2026-12-29 04:01:27",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261228165431",
+  "cache_token": "20261229040127",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Mitigating State Divergence with Reversible Debugging",
     "Mitigating Tail Latency with Cooperative Task Scheduling",
     "Mitigating Privilege Escalation with eBPF Kernel Probes",
     "Mitigating Thread Starvation with Work-Stealing Schedulers",
@@ -29,6 +28,7 @@
     "Mitigating Cold Starts with Serverless Predictive Snapshotting",
     "Mitigating Garbage Collection Pauses with Generative Region-Based Memory Management",
     "Mitigating API Drift with Contract-First Schema Registry Validation",
-    "Mitigating Cache Stampedes with Probabilistic Early Expiration"
+    "Mitigating Cache Stampedes with Probabilistic Early Expiration",
+    "Mitigating Prompt Injection via Dual-LLM Execution"
   ]
 }
