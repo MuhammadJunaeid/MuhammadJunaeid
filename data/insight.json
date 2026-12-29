@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating Latency Spikes with Cooperative Task Migration",
-  "category": "Software Engineering",
-  "explanation": "Cooperative task migration is an advanced concurrency scheduling technique that dynamically rebalances workloads across heterogeneous CPU cores without relying on heavy kernel-level preemptions. This approach matters because traditional thread schedulers often cause cache thrashing and lock contention when executing high-throughput asynchronous workloads. It works by allowing worker threads to periodically poll lightweight task queues and actively steal or yield execution contexts based on localized cache locality metrics. A practical use case is in high-frequency trading engines or distributed database gateways, where predictable tail latency is critical and uncoordinated thread migrations severely degrade throughput.",
-  "takeaway": "Implement cooperative task migration to maintain optimal cache affinity and drastically reduce tail latencies in high-throughput asynchronous execution pipelines.",
-  "published_at": "2026-12-29 22:57:58",
+  "title": "Mitigating Privilege Escalation with Capability-Based Security",
+  "category": "Cybersecurity",
+  "explanation": "Capability-based security shifts access control from identity-based permissions to unforgeable tokens that explicitly grant rights to specific resources. This matters because traditional access control lists rely on global state and process identity, which often leads to confused deputy vulnerabilities and overly permissive access. Capability systems work by binding permissions directly to object references passed explicitly between components. A real-world use case involves microkernel operating systems and WebAssembly sandboxes, where fine-grained capabilities restrict modules to interacting solely with allocated memory regions and explicitly delegated file descriptors, drastically minimizing the potential blast radius of compromised code.",
+  "takeaway": "Adopt capability-based design principles to eliminate implicit global permissions, ensuring that software components possess only the exact access rights required for their specific execution context.",
+  "published_at": "2026-12-30 05:10:26",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261229225758",
+  "cache_token": "20261230051026",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Mitigating Thread Starvation with Work-Stealing Schedulers",
     "Mitigating State Exploitation with Runtime Application Self-Protection",
     "Mitigating Side-Channel Leakage with Constant-Time Cryptography",
     "Mitigating Side-Channel Inference via Homomorphic Encryption",
@@ -29,6 +28,7 @@
     "Mitigating Cache Stampedes with Probabilistic Early Expiration",
     "Mitigating Prompt Injection via Dual-LLM Execution",
     "Mitigating Side-Channel Inference via Oblivious RAM",
-    "Mitigating Latency Spikes with Cooperative Task Migration"
+    "Mitigating Latency Spikes with Cooperative Task Migration",
+    "Mitigating Privilege Escalation with Capability-Based Security"
   ]
 }
