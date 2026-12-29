@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating Side-Channel Inference via Oblivious RAM",
-  "category": "Cybersecurity",
-  "explanation": "Oblivious RAM is a cryptographic primitive that protects sensitive data access patterns from untrusted memory controllers or cloud hypervisors. Traditional software reveals access sequences through memory address traces and cache timing variations, exposing encryption keys or user habits. ORAM protocols continuously shuffle, re-encrypt, and dummy-access stored blocks so that every memory read or write looks identical from an observer perspective. This severs the statistical correlation between executed code paths and observable hardware states.",
-  "takeaway": "Implement Oblivious RAM in multi-tenant cloud environments to secure outsourced databases and confidential computing enclaves against sophisticated cache-timing and memory-trace inference attacks.",
-  "published_at": "2026-12-29 12:06:48",
+  "title": "Mitigating Latency Spikes with Cooperative Task Migration",
+  "category": "Software Engineering",
+  "explanation": "Cooperative task migration is an advanced concurrency scheduling technique that dynamically rebalances workloads across heterogeneous CPU cores without relying on heavy kernel-level preemptions. This approach matters because traditional thread schedulers often cause cache thrashing and lock contention when executing high-throughput asynchronous workloads. It works by allowing worker threads to periodically poll lightweight task queues and actively steal or yield execution contexts based on localized cache locality metrics. A practical use case is in high-frequency trading engines or distributed database gateways, where predictable tail latency is critical and uncoordinated thread migrations severely degrade throughput.",
+  "takeaway": "Implement cooperative task migration to maintain optimal cache affinity and drastically reduce tail latencies in high-throughput asynchronous execution pipelines.",
+  "published_at": "2026-12-29 22:57:58",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261229120648",
+  "cache_token": "20261229225758",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Mitigating Privilege Escalation with eBPF Kernel Probes",
     "Mitigating Thread Starvation with Work-Stealing Schedulers",
     "Mitigating State Exploitation with Runtime Application Self-Protection",
     "Mitigating Side-Channel Leakage with Constant-Time Cryptography",
@@ -29,6 +28,7 @@
     "Mitigating API Drift with Contract-First Schema Registry Validation",
     "Mitigating Cache Stampedes with Probabilistic Early Expiration",
     "Mitigating Prompt Injection via Dual-LLM Execution",
-    "Mitigating Side-Channel Inference via Oblivious RAM"
+    "Mitigating Side-Channel Inference via Oblivious RAM",
+    "Mitigating Latency Spikes with Cooperative Task Migration"
   ]
 }

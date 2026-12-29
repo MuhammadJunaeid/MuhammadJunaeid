@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="904"
-viewBox="0 0 1200 904"
+height="940"
+viewBox="0 0 1200 940"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Side-Channel Inference via Oblivious RAM</title>
+<title id="svg-title">Mitigating Latency Spikes with Cooperative Task Migration</title>
 
 <desc id="svg-description">
-Oblivious RAM is a cryptographic primitive that protects sensitive data access patterns from untrusted memory controllers or cloud hypervisors. Traditional software reveals access sequences through memory address traces and cache timing variations, exposing encryption keys or user habits. ORAM protocols continuously shuffle, re-encrypt, and dummy-access stored blocks so that every memory read or write looks identical from an observer perspective. This severs the statistical correlation between executed code paths and observable hardware states.
+Cooperative task migration is an advanced concurrency scheduling technique that dynamically rebalances workloads across heterogeneous CPU cores without relying on heavy kernel-level preemptions. This approach matters because traditional thread schedulers often cause cache thrashing and lock contention when executing high-throughput asynchronous workloads. It works by allowing worker threads to periodically poll lightweight task queues and actively steal or yield execution contexts based on localized cache locality metrics. A practical use case is in high-frequency trading engines or distributed database gateways, where predictable tail latency is critical and uncoordinated thread migrations severely degrade throughput.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#081713"/>
+    <stop offset="0%" stop-color="#100D20"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#34D399"/>
+    <stop offset="0%" stop-color="#A78BFA"/>
     <stop offset="100%" stop-color="#22D3EE"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#34D399" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#A78BFA" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -73,14 +73,14 @@ Oblivious RAM is a cryptographic primitive that protects sensitive data access p
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="904"
+<rect width="1200" height="940"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="904"
+<rect width="1200" height="940"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="904"
+<rect x="0" y="0" width="7" height="940"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,15 +89,16 @@ Oblivious RAM is a cryptographic primitive that protects sensitive data access p
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="863" cy="231" r="1" fill="#34D399" opacity=".4"/><circle cx="994" cy="232" r="1" fill="#34D399" opacity=".4"/><circle cx="1082" cy="69" r="1" fill="#34D399" opacity=".4"/><circle cx="929" cy="133" r="2" fill="#34D399" opacity=".4"/><circle cx="995" cy="43" r="1" fill="#34D399" opacity=".4"/><circle cx="1054" cy="72" r="2" fill="#34D399" opacity=".4"/><circle cx="995" cy="247" r="2" fill="#34D399" opacity=".4"/><circle cx="1061" cy="172" r="1" fill="#34D399" opacity=".4"/><circle cx="964" cy="175" r="2" fill="#34D399" opacity=".4"/><circle cx="900" cy="197" r="2" fill="#34D399" opacity=".4"/><circle cx="1129" cy="221" r="2" fill="#34D399" opacity=".4"/><circle cx="1021" cy="118" r="1" fill="#34D399" opacity=".4"/><circle cx="1060" cy="48" r="1" fill="#34D399" opacity=".4"/><circle cx="886" cy="176" r="1" fill="#34D399" opacity=".4"/><circle cx="901" cy="247" r="1" fill="#34D399" opacity=".4"/>
+  <circle cx="924" cy="208" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1126" cy="96" r="1" fill="#A78BFA" opacity=".4"/><circle cx="888" cy="90" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1053" cy="222" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1051" cy="65" r="1" fill="#A78BFA" opacity=".4"/><circle cx="967" cy="77" r="1" fill="#A78BFA" opacity=".4"/><circle cx="916" cy="243" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1017" cy="109" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1052" cy="81" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1033" cy="31" r="2" fill="#A78BFA" opacity=".4"/><circle cx="903" cy="139" r="1" fill="#A78BFA" opacity=".4"/><circle cx="960" cy="150" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1144" cy="132" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1058" cy="179" r="2" fill="#A78BFA" opacity=".4"/><circle cx="914" cy="131" r="2" fill="#A78BFA" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#34D399" fill-opacity=".055" stroke="#34D399" stroke-width="3"/>
-<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#22D3EE" stroke-width="3.5"/>
-<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#22D3EE" stroke-width="3.5"/>
-<circle cx="990" cy="151" r="3" fill="#22D3EE"/>
+  <rect x="900" y="75" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#A78BFA" stroke-width="2"/>
+<rect x="1000" y="75" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#22D3EE" stroke-width="2"/>
+<rect x="900" y="170" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#A78BFA" stroke-width="2"/>
+<rect x="1000" y="170" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#22D3EE" stroke-width="2"/>
+<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#A78BFA" stroke-width="2" fill="none"/>
 </g>
 
 <!-- Header -->
@@ -109,7 +110,7 @@ Oblivious RAM is a cryptographic primitive that protects sensitive data access p
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#34D399"> / </tspan>
+    <tspan fill="#A78BFA"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -121,13 +122,13 @@ Oblivious RAM is a cryptographic primitive that protects sensitive data access p
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#34D399">
-    CYBERSECURITY
+    fill="#A78BFA">
+    SOFTWARE ENGINEERING
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Side-Channel Inference</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">via Oblivious RAM</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Latency Spikes with</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Cooperative Task Migration</text>
 
   <!-- Divider -->
   <line x1="76" y1="298"
@@ -137,65 +138,66 @@ Oblivious RAM is a cryptographic primitive that protects sensitive data access p
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Oblivious RAM is a cryptographic primitive that protects sensitive data access patterns from</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">untrusted memory controllers or cloud hypervisors. Traditional software reveals access sequences</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">through memory address traces and cache timing variations, exposing encryption keys or user</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">habits. ORAM protocols continuously shuffle, re-encrypt, and dummy-access stored blocks so that</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">every memory read or write looks identical from an observer perspective. This severs the</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">statistical correlation between executed code paths and observable hardware states.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Cooperative task migration is an advanced concurrency scheduling technique that dynamically</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">rebalances workloads across heterogeneous CPU cores without relying on heavy kernel-level</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">preemptions. This approach matters because traditional thread schedulers often cause cache</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">thrashing and lock contention when executing high-throughput asynchronous workloads. It works by</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">allowing worker threads to periodically poll lightweight task queues and actively steal or yield</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">execution contexts based on localized cache locality metrics. A practical use case is in</text>
+<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">high-frequency trading engines or distributed database gateways, where predictable tail latency is</text>
+<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">critical and uncoordinated thread migrations severely degrade throughput.</text>
 
   <!-- Takeaway panel -->
-  <rect x="76" y="576"
+  <rect x="76" y="640"
     width="1048"
-    height="175"
+    height="147"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
-  <rect x="76" y="576"
+  <rect x="76" y="640"
     width="4"
-    height="175"
+    height="147"
     rx="2"
     fill="url(#accent)"
     class="accent-line"/>
 
   <text x="101"
-    y="616"
+    y="680"
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#34D399">
+    fill="#A78BFA">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="663" font-size="17" font-weight="600" fill="#F8FAFC">Implement Oblivious RAM in multi-tenant cloud environments to secure outsourced</text>
-<text x="101" y="691" font-size="17" font-weight="600" fill="#F8FAFC">databases and confidential computing enclaves against sophisticated cache-timing and</text>
-<text x="101" y="719" font-size="17" font-weight="600" fill="#F8FAFC">memory-trace inference attacks.</text>
+  <text x="101" y="727" font-size="17" font-weight="600" fill="#F8FAFC">Implement cooperative task migration to maintain optimal cache affinity and drastically</text>
+<text x="101" y="755" font-size="17" font-weight="600" fill="#F8FAFC">reduce tail latencies in high-throughput asynchronous execution pipelines.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="793"
-    x2="1124" y2="793"
+  <line x1="76" y1="829"
+    x2="1124" y2="829"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="836"
+  <text x="76" y="872"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="836"
+  <text x="1124" y="872"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-29 12:06:48 · DHAKA
+    UPDATED 2026-12-29 22:57:58 · DHAKA
   </text>
 
-  <text x="76" y="863"
+  <text x="76" y="899"
     font-size="10"
     letter-spacing="1.2"
-    fill="#34D399">
+    fill="#A78BFA">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 
