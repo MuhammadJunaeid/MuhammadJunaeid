@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="985"
-viewBox="0 0 1200 985"
+height="940"
+viewBox="0 0 1200 940"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Supply Chain Vulnerabilities with Software Bill of Materials Attestation</title>
+<title id="svg-title">Mitigating Deadlocks with Session Types</title>
 
 <desc id="svg-description">
-Software Bill of Materials attestation secures the software supply chain by cryptographically verifying component provenance throughout the continuous integration and deployment pipeline. Modern applications rely heavily on open-source dependencies, making them vulnerable to malicious package injection. Attestation works by generating a machine-readable inventory of all third-party libraries and signing it using cryptographic keys tied to the build environment. This ensures that any unauthorized tampering with dependencies during transit or compilation is immediately detected before deployment.
+Session types encode communication protocols directly into a type system, allowing compilers to statically verify that message-passing concurrent programs are free from deadlocks and protocol violations. This matters because traditional concurrency models rely on dynamic locks or runtime checks that often fail under scale. Session types work by formalizing communication steps as algebraic types where every send operation is dual to a receive operation. A practical use case is in microservice architectures and actor frameworks, where developers define multi-party communication protocols as protocol types, ensuring the compiler catches mismatched message sequences and unhandled states before code is deployed to production.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#081713"/>
+    <stop offset="0%" stop-color="#100D20"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#34D399"/>
+    <stop offset="0%" stop-color="#A78BFA"/>
     <stop offset="100%" stop-color="#22D3EE"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#34D399" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#A78BFA" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -73,14 +73,14 @@ Software Bill of Materials attestation secures the software supply chain by cryp
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="985"
+<rect width="1200" height="940"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="985"
+<rect width="1200" height="940"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="985"
+<rect x="0" y="0" width="7" height="940"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,15 +89,16 @@ Software Bill of Materials attestation secures the software supply chain by cryp
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="867" cy="78" r="2" fill="#34D399" opacity=".4"/><circle cx="1139" cy="213" r="2" fill="#34D399" opacity=".4"/><circle cx="971" cy="36" r="1" fill="#34D399" opacity=".4"/><circle cx="1133" cy="248" r="2" fill="#34D399" opacity=".4"/><circle cx="870" cy="67" r="1" fill="#34D399" opacity=".4"/><circle cx="1112" cy="157" r="2" fill="#34D399" opacity=".4"/><circle cx="952" cy="68" r="2" fill="#34D399" opacity=".4"/><circle cx="866" cy="203" r="1" fill="#34D399" opacity=".4"/><circle cx="973" cy="95" r="2" fill="#34D399" opacity=".4"/><circle cx="911" cy="113" r="1" fill="#34D399" opacity=".4"/><circle cx="877" cy="180" r="1" fill="#34D399" opacity=".4"/><circle cx="1139" cy="140" r="1" fill="#34D399" opacity=".4"/><circle cx="1018" cy="156" r="1" fill="#34D399" opacity=".4"/><circle cx="1041" cy="69" r="1" fill="#34D399" opacity=".4"/><circle cx="1143" cy="131" r="1" fill="#34D399" opacity=".4"/>
+  <circle cx="1017" cy="81" r="2" fill="#A78BFA" opacity=".4"/><circle cx="980" cy="251" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1138" cy="213" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1006" cy="182" r="2" fill="#A78BFA" opacity=".4"/><circle cx="879" cy="222" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1030" cy="118" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1005" cy="48" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1034" cy="147" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1060" cy="200" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1088" cy="56" r="2" fill="#A78BFA" opacity=".4"/><circle cx="918" cy="209" r="2" fill="#A78BFA" opacity=".4"/><circle cx="894" cy="112" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1013" cy="225" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1082" cy="169" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1012" cy="53" r="1" fill="#A78BFA" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#34D399" fill-opacity=".055" stroke="#34D399" stroke-width="3"/>
-<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#22D3EE" stroke-width="3.5"/>
-<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#22D3EE" stroke-width="3.5"/>
-<circle cx="990" cy="151" r="3" fill="#22D3EE"/>
+  <rect x="900" y="75" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#A78BFA" stroke-width="2"/>
+<rect x="1000" y="75" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#22D3EE" stroke-width="2"/>
+<rect x="900" y="170" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#A78BFA" stroke-width="2"/>
+<rect x="1000" y="170" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#22D3EE" stroke-width="2"/>
+<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#A78BFA" stroke-width="2" fill="none"/>
 </g>
 
 <!-- Header -->
@@ -109,7 +110,7 @@ Software Bill of Materials attestation secures the software supply chain by cryp
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#34D399"> / </tspan>
+    <tspan fill="#A78BFA"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -121,83 +122,82 @@ Software Bill of Materials attestation secures the software supply chain by cryp
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#34D399">
-    CYBERSECURITY
+    fill="#A78BFA">
+    SOFTWARE ENGINEERING
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="34" font-weight="700" fill="#F8FAFC">Mitigating Supply Chain</text>
-<text x="76" y="253" font-size="34" font-weight="700" fill="#F8FAFC">Vulnerabilities with Software Bill</text>
-<text x="76" y="302" font-size="34" font-weight="700" fill="#F8FAFC">of Materials Attestation</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Deadlocks with Session</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Types</text>
 
   <!-- Divider -->
-  <line x1="76" y1="347"
-    x2="1124" y2="347"
+  <line x1="76" y1="298"
+    x2="1124" y2="298"
     stroke="#64748B"
     stroke-width="1"
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="407" font-size="18" font-weight="400" fill="#CBD5E1">Software Bill of Materials attestation secures the software supply chain by cryptographically</text>
-<text x="76" y="439" font-size="18" font-weight="400" fill="#CBD5E1">verifying component provenance throughout the continuous integration and deployment pipeline.</text>
-<text x="76" y="471" font-size="18" font-weight="400" fill="#CBD5E1">Modern applications rely heavily on open-source dependencies, making them vulnerable to malicious</text>
-<text x="76" y="503" font-size="18" font-weight="400" fill="#CBD5E1">package injection. Attestation works by generating a machine-readable inventory of all third-party</text>
-<text x="76" y="535" font-size="18" font-weight="400" fill="#CBD5E1">libraries and signing it using cryptographic keys tied to the build environment. This ensures that</text>
-<text x="76" y="567" font-size="18" font-weight="400" fill="#CBD5E1">any unauthorized tampering with dependencies during transit or compilation is immediately detected</text>
-<text x="76" y="599" font-size="18" font-weight="400" fill="#CBD5E1">before deployment.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Session types encode communication protocols directly into a type system, allowing compilers to</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">statically verify that message-passing concurrent programs are free from deadlocks and protocol</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">violations. This matters because traditional concurrency models rely on dynamic locks or runtime</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">checks that often fail under scale. Session types work by formalizing communication steps as</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">algebraic types where every send operation is dual to a receive operation. A practical use case is</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">in microservice architectures and actor frameworks, where developers define multi-party</text>
+<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">communication protocols as protocol types, ensuring the compiler catches mismatched message</text>
+<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">sequences and unhandled states before code is deployed to production.</text>
 
   <!-- Takeaway panel -->
-  <rect x="76" y="657"
+  <rect x="76" y="640"
     width="1048"
-    height="175"
+    height="147"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
-  <rect x="76" y="657"
+  <rect x="76" y="640"
     width="4"
-    height="175"
+    height="147"
     rx="2"
     fill="url(#accent)"
     class="accent-line"/>
 
   <text x="101"
-    y="697"
+    y="680"
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#34D399">
+    fill="#A78BFA">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="744" font-size="17" font-weight="600" fill="#F8FAFC">Implement automated Software Bill of Materials generation and cryptographic attestation</text>
-<text x="101" y="772" font-size="17" font-weight="600" fill="#F8FAFC">in your build pipeline to guarantee dependency integrity and defend against supply chain</text>
-<text x="101" y="800" font-size="17" font-weight="600" fill="#F8FAFC">attacks.</text>
+  <text x="101" y="727" font-size="17" font-weight="600" fill="#F8FAFC">Embrace session types to shift concurrency protocol validation from runtime debugging to</text>
+<text x="101" y="755" font-size="17" font-weight="600" fill="#F8FAFC">compile-time guarantees, eliminating whole classes of communication deadlocks.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="874"
-    x2="1124" y2="874"
+  <line x1="76" y1="829"
+    x2="1124" y2="829"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="917"
+  <text x="76" y="872"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="917"
+  <text x="1124" y="872"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-30 19:45:01 · DHAKA
+    UPDATED 2026-12-31 03:04:40 · DHAKA
   </text>
 
-  <text x="76" y="944"
+  <text x="76" y="899"
     font-size="10"
     letter-spacing="1.2"
-    fill="#34D399">
+    fill="#A78BFA">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 

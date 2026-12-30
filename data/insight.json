@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating Supply Chain Vulnerabilities with Software Bill of Materials Attestation",
-  "category": "Cybersecurity",
-  "explanation": "Software Bill of Materials attestation secures the software supply chain by cryptographically verifying component provenance throughout the continuous integration and deployment pipeline. Modern applications rely heavily on open-source dependencies, making them vulnerable to malicious package injection. Attestation works by generating a machine-readable inventory of all third-party libraries and signing it using cryptographic keys tied to the build environment. This ensures that any unauthorized tampering with dependencies during transit or compilation is immediately detected before deployment.",
-  "takeaway": "Implement automated Software Bill of Materials generation and cryptographic attestation in your build pipeline to guarantee dependency integrity and defend against supply chain attacks.",
-  "published_at": "2026-12-30 19:45:01",
+  "title": "Mitigating Deadlocks with Session Types",
+  "category": "Software Engineering",
+  "explanation": "Session types encode communication protocols directly into a type system, allowing compilers to statically verify that message-passing concurrent programs are free from deadlocks and protocol violations. This matters because traditional concurrency models rely on dynamic locks or runtime checks that often fail under scale. Session types work by formalizing communication steps as algebraic types where every send operation is dual to a receive operation. A practical use case is in microservice architectures and actor frameworks, where developers define multi-party communication protocols as protocol types, ensuring the compiler catches mismatched message sequences and unhandled states before code is deployed to production.",
+  "takeaway": "Embrace session types to shift concurrency protocol validation from runtime debugging to compile-time guarantees, eliminating whole classes of communication deadlocks.",
+  "published_at": "2026-12-31 03:04:40",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261230194501",
+  "cache_token": "20261231030440",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Mitigating Side-Channel Inference via Homomorphic Encryption",
     "Mitigating Memory Corruptions with Linear Types",
     "Mitigating Byzantine Failures with Practical Byzantine Fault Tolerance",
     "Mitigating Race Conditions with Ownership-Based Concurrency",
@@ -29,6 +28,7 @@
     "Mitigating Latency Spikes with Cooperative Task Migration",
     "Mitigating Privilege Escalation with Capability-Based Security",
     "Mitigating Data Tampering with Merkle Trees",
-    "Mitigating Supply Chain Vulnerabilities with Software Bill of Materials Attestation"
+    "Mitigating Supply Chain Vulnerabilities with Software Bill of Materials Attestation",
+    "Mitigating Deadlocks with Session Types"
   ]
 }
