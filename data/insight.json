@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating Data Tampering with Merkle Trees",
+  "title": "Mitigating Supply Chain Vulnerabilities with Software Bill of Materials Attestation",
   "category": "Cybersecurity",
-  "explanation": "Cryptographic accumulators like Merkle trees provide verifiable data integrity across distributed systems by organizing large datasets into binary trees of cryptographic hashes. Every parent node is a hash of its concatenated children, meaning any alteration to a leaf node invalidates all parent hashes up to the root. This structure matters because it allows developers to cryptographically prove that specific data belongs to a verified set without transferring or storing the entire dataset. In practice, certificate transparency logs and distributed databases use Merkle proofs to efficiently audit state transitions and detect unauthorized data tampering.",
-  "takeaway": "Implement cryptographic hashing hierarchies to verify large-scale data integrity efficiently, ensuring tampering is instantly detectable with minimal computational overhead.",
-  "published_at": "2026-12-30 11:12:05",
+  "explanation": "Software Bill of Materials attestation secures the software supply chain by cryptographically verifying component provenance throughout the continuous integration and deployment pipeline. Modern applications rely heavily on open-source dependencies, making them vulnerable to malicious package injection. Attestation works by generating a machine-readable inventory of all third-party libraries and signing it using cryptographic keys tied to the build environment. This ensures that any unauthorized tampering with dependencies during transit or compilation is immediately detected before deployment.",
+  "takeaway": "Implement automated Software Bill of Materials generation and cryptographic attestation in your build pipeline to guarantee dependency integrity and defend against supply chain attacks.",
+  "published_at": "2026-12-30 19:45:01",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261230111205",
+  "cache_token": "20261230194501",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Mitigating Side-Channel Leakage with Constant-Time Cryptography",
     "Mitigating Side-Channel Inference via Homomorphic Encryption",
     "Mitigating Memory Corruptions with Linear Types",
     "Mitigating Byzantine Failures with Practical Byzantine Fault Tolerance",
@@ -29,6 +28,7 @@
     "Mitigating Side-Channel Inference via Oblivious RAM",
     "Mitigating Latency Spikes with Cooperative Task Migration",
     "Mitigating Privilege Escalation with Capability-Based Security",
-    "Mitigating Data Tampering with Merkle Trees"
+    "Mitigating Data Tampering with Merkle Trees",
+    "Mitigating Supply Chain Vulnerabilities with Software Bill of Materials Attestation"
   ]
 }

@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="936"
-viewBox="0 0 1200 936"
+height="985"
+viewBox="0 0 1200 985"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Data Tampering with Merkle Trees</title>
+<title id="svg-title">Mitigating Supply Chain Vulnerabilities with Software Bill of Materials Attestation</title>
 
 <desc id="svg-description">
-Cryptographic accumulators like Merkle trees provide verifiable data integrity across distributed systems by organizing large datasets into binary trees of cryptographic hashes. Every parent node is a hash of its concatenated children, meaning any alteration to a leaf node invalidates all parent hashes up to the root. This structure matters because it allows developers to cryptographically prove that specific data belongs to a verified set without transferring or storing the entire dataset. In practice, certificate transparency logs and distributed databases use Merkle proofs to efficiently audit state transitions and detect unauthorized data tampering.
+Software Bill of Materials attestation secures the software supply chain by cryptographically verifying component provenance throughout the continuous integration and deployment pipeline. Modern applications rely heavily on open-source dependencies, making them vulnerable to malicious package injection. Attestation works by generating a machine-readable inventory of all third-party libraries and signing it using cryptographic keys tied to the build environment. This ensures that any unauthorized tampering with dependencies during transit or compilation is immediately detected before deployment.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#17190C"/>
+    <stop offset="0%" stop-color="#081713"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#FBBF24"/>
-    <stop offset="100%" stop-color="#34D399"/>
+    <stop offset="0%" stop-color="#34D399"/>
+    <stop offset="100%" stop-color="#22D3EE"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#FBBF24" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#34D399" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -73,14 +73,14 @@ Cryptographic accumulators like Merkle trees provide verifiable data integrity a
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="936"
+<rect width="1200" height="985"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="936"
+<rect width="1200" height="985"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="936"
+<rect x="0" y="0" width="7" height="985"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,15 +89,15 @@ Cryptographic accumulators like Merkle trees provide verifiable data integrity a
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="987" cy="34" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1140" cy="53" r="2" fill="#FBBF24" opacity=".4"/><circle cx="987" cy="228" r="2" fill="#FBBF24" opacity=".4"/><circle cx="933" cy="210" r="2" fill="#FBBF24" opacity=".4"/><circle cx="907" cy="101" r="2" fill="#FBBF24" opacity=".4"/><circle cx="891" cy="101" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1087" cy="74" r="2" fill="#FBBF24" opacity=".4"/><circle cx="902" cy="236" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1103" cy="170" r="2" fill="#FBBF24" opacity=".4"/><circle cx="904" cy="195" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1101" cy="168" r="1" fill="#FBBF24" opacity=".4"/><circle cx="913" cy="249" r="1" fill="#FBBF24" opacity=".4"/><circle cx="935" cy="229" r="1" fill="#FBBF24" opacity=".4"/><circle cx="934" cy="237" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1082" cy="105" r="1" fill="#FBBF24" opacity=".4"/>
+  <circle cx="867" cy="78" r="2" fill="#34D399" opacity=".4"/><circle cx="1139" cy="213" r="2" fill="#34D399" opacity=".4"/><circle cx="971" cy="36" r="1" fill="#34D399" opacity=".4"/><circle cx="1133" cy="248" r="2" fill="#34D399" opacity=".4"/><circle cx="870" cy="67" r="1" fill="#34D399" opacity=".4"/><circle cx="1112" cy="157" r="2" fill="#34D399" opacity=".4"/><circle cx="952" cy="68" r="2" fill="#34D399" opacity=".4"/><circle cx="866" cy="203" r="1" fill="#34D399" opacity=".4"/><circle cx="973" cy="95" r="2" fill="#34D399" opacity=".4"/><circle cx="911" cy="113" r="1" fill="#34D399" opacity=".4"/><circle cx="877" cy="180" r="1" fill="#34D399" opacity=".4"/><circle cx="1139" cy="140" r="1" fill="#34D399" opacity=".4"/><circle cx="1018" cy="156" r="1" fill="#34D399" opacity=".4"/><circle cx="1041" cy="69" r="1" fill="#34D399" opacity=".4"/><circle cx="1143" cy="131" r="1" fill="#34D399" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#FBBF24" fill-opacity=".055" stroke="#FBBF24" stroke-width="3"/>
-<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#34D399" stroke-width="3.5"/>
-<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#34D399" stroke-width="3.5"/>
-<circle cx="990" cy="151" r="3" fill="#34D399"/>
+  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#34D399" fill-opacity=".055" stroke="#34D399" stroke-width="3"/>
+<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#22D3EE" stroke-width="3.5"/>
+<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#22D3EE" stroke-width="3.5"/>
+<circle cx="990" cy="151" r="3" fill="#22D3EE"/>
 </g>
 
 <!-- Header -->
@@ -109,7 +109,7 @@ Cryptographic accumulators like Merkle trees provide verifiable data integrity a
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#FBBF24"> / </tspan>
+    <tspan fill="#34D399"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -121,39 +121,40 @@ Cryptographic accumulators like Merkle trees provide verifiable data integrity a
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#FBBF24">
+    fill="#34D399">
     CYBERSECURITY
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Data Tampering with</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Merkle Trees</text>
+  <text x="76" y="204" font-size="34" font-weight="700" fill="#F8FAFC">Mitigating Supply Chain</text>
+<text x="76" y="253" font-size="34" font-weight="700" fill="#F8FAFC">Vulnerabilities with Software Bill</text>
+<text x="76" y="302" font-size="34" font-weight="700" fill="#F8FAFC">of Materials Attestation</text>
 
   <!-- Divider -->
-  <line x1="76" y1="298"
-    x2="1124" y2="298"
+  <line x1="76" y1="347"
+    x2="1124" y2="347"
     stroke="#64748B"
     stroke-width="1"
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Cryptographic accumulators like Merkle trees provide verifiable data integrity across distributed</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">systems by organizing large datasets into binary trees of cryptographic hashes. Every parent node</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">is a hash of its concatenated children, meaning any alteration to a leaf node invalidates all</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">parent hashes up to the root. This structure matters because it allows developers to</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">cryptographically prove that specific data belongs to a verified set without transferring or</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">storing the entire dataset. In practice, certificate transparency logs and distributed databases</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">use Merkle proofs to efficiently audit state transitions and detect unauthorized data tampering.</text>
+  <text x="76" y="407" font-size="18" font-weight="400" fill="#CBD5E1">Software Bill of Materials attestation secures the software supply chain by cryptographically</text>
+<text x="76" y="439" font-size="18" font-weight="400" fill="#CBD5E1">verifying component provenance throughout the continuous integration and deployment pipeline.</text>
+<text x="76" y="471" font-size="18" font-weight="400" fill="#CBD5E1">Modern applications rely heavily on open-source dependencies, making them vulnerable to malicious</text>
+<text x="76" y="503" font-size="18" font-weight="400" fill="#CBD5E1">package injection. Attestation works by generating a machine-readable inventory of all third-party</text>
+<text x="76" y="535" font-size="18" font-weight="400" fill="#CBD5E1">libraries and signing it using cryptographic keys tied to the build environment. This ensures that</text>
+<text x="76" y="567" font-size="18" font-weight="400" fill="#CBD5E1">any unauthorized tampering with dependencies during transit or compilation is immediately detected</text>
+<text x="76" y="599" font-size="18" font-weight="400" fill="#CBD5E1">before deployment.</text>
 
   <!-- Takeaway panel -->
-  <rect x="76" y="608"
+  <rect x="76" y="657"
     width="1048"
     height="175"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
-  <rect x="76" y="608"
+  <rect x="76" y="657"
     width="4"
     height="175"
     rx="2"
@@ -161,42 +162,42 @@ Cryptographic accumulators like Merkle trees provide verifiable data integrity a
     class="accent-line"/>
 
   <text x="101"
-    y="648"
+    y="697"
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#FBBF24">
+    fill="#34D399">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="695" font-size="17" font-weight="600" fill="#F8FAFC">Implement cryptographic hashing hierarchies to verify large-scale data integrity</text>
-<text x="101" y="723" font-size="17" font-weight="600" fill="#F8FAFC">efficiently, ensuring tampering is instantly detectable with minimal computational</text>
-<text x="101" y="751" font-size="17" font-weight="600" fill="#F8FAFC">overhead.</text>
+  <text x="101" y="744" font-size="17" font-weight="600" fill="#F8FAFC">Implement automated Software Bill of Materials generation and cryptographic attestation</text>
+<text x="101" y="772" font-size="17" font-weight="600" fill="#F8FAFC">in your build pipeline to guarantee dependency integrity and defend against supply chain</text>
+<text x="101" y="800" font-size="17" font-weight="600" fill="#F8FAFC">attacks.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="825"
-    x2="1124" y2="825"
+  <line x1="76" y1="874"
+    x2="1124" y2="874"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="868"
+  <text x="76" y="917"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="868"
+  <text x="1124" y="917"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-30 11:12:05 · DHAKA
+    UPDATED 2026-12-30 19:45:01 · DHAKA
   </text>
 
-  <text x="76" y="895"
+  <text x="76" y="944"
     font-size="10"
     letter-spacing="1.2"
-    fill="#FBBF24">
+    fill="#34D399">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 
