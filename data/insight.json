@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating Side-Channel Leakage with Constant-Time Cryptography",
-  "category": "Cybersecurity",
-  "explanation": "Constant-time cryptography prevents attackers from inferring secret keys by measuring microarchitectural execution variations like CPU cache hits and branch predictions. Standard conditional logic leaks timing profiles because branching instructions and data-dependent memory lookups alter execution duration. To eliminate these side-channel vectors, algorithms use bitwise operations and masking to ensure code paths and memory access patterns remain entirely independent of secret data. This forces instructions to execute uniformly regardless of input values, frustrating statistical power analysis and timing attacks.",
-  "takeaway": "Enforcing constant-time execution patterns protects cryptographic implementations against hardware-level timing analysis and ensures robust security boundaries in untrusted execution environments.",
-  "published_at": "2026-12-31 11:15:11",
+  "title": "Mitigating Synchronization Overheads with Read-Copy-Update Mechanisms",
+  "category": "Software Engineering",
+  "explanation": "Read-Copy-Update is a synchronization mechanism enabling high-performance concurrent read access to shared data structures without acquiring mutual exclusion locks. By deferring reclamation until active readers finish, it eliminates lock contention and cache-line bouncing in read-heavy workloads. Writers publish updates by duplicating the modified structure, altering the copy atomically, and replacing the original pointer, ensuring readers never block.",
+  "takeaway": "Adopting Read-Copy-Update patterns drastically improves multithreaded throughput in kernel development and high-frequency systems by removing reader-side synchronization overhead entirely.",
+  "published_at": "2026-12-31 19:57:35",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20261231111511",
+  "cache_token": "20261231195735",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Mitigating Byzantine Failures with Practical Byzantine Fault Tolerance",
     "Mitigating Race Conditions with Ownership-Based Concurrency",
     "Mitigating Floating-Point Non-Determinism with Posit Arithmetic",
     "Mitigating Memory Corruption with Safe Rust Interoperability",
@@ -29,6 +28,7 @@
     "Mitigating Data Tampering with Merkle Trees",
     "Mitigating Supply Chain Vulnerabilities with Software Bill of Materials Attestation",
     "Mitigating Deadlocks with Session Types",
-    "Mitigating Side-Channel Leakage with Constant-Time Cryptography"
+    "Mitigating Side-Channel Leakage with Constant-Time Cryptography",
+    "Mitigating Synchronization Overheads with Read-Copy-Update Mechanisms"
   ]
 }
