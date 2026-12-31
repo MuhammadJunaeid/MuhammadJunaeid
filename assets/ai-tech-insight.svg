@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="872"
-viewBox="0 0 1200 872"
+height="1000"
+viewBox="0 0 1200 1000"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Synchronization Overheads with Read-Copy-Update Mechanisms</title>
+<title id="svg-title">Mitigating State Divergence with Reversible Debugging</title>
 
 <desc id="svg-description">
-Read-Copy-Update is a synchronization mechanism enabling high-performance concurrent read access to shared data structures without acquiring mutual exclusion locks. By deferring reclamation until active readers finish, it eliminates lock contention and cache-line bouncing in read-heavy workloads. Writers publish updates by duplicating the modified structure, altering the copy atomically, and replacing the original pointer, ensuring readers never block.
+Reversible debugging is an advanced software engineering practice that allows developers to execute program binaries backward in time to inspect variable states and call stacks preceding a failure. This capability matters because traditional debugging is often insufficient for non-deterministic bugs, complex race conditions, and deeply embedded state corruption where the root cause occurs long before the symptom manifests. It works by recording execution logs using deterministic record-and-replay mechanisms, capturing system calls, thread scheduling, and memory mutations. A practical real-world use case involves diagnosing elusive memory corruption bugs in high-throughput distributed systems by rewinding execution directly to the precise instruction that corrupted a pointer.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#160D25"/>
+    <stop offset="0%" stop-color="#091625"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#818CF8"/>
-    <stop offset="100%" stop-color="#F472B6"/>
+    <stop offset="0%" stop-color="#60A5FA"/>
+    <stop offset="100%" stop-color="#34D399"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#818CF8" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#60A5FA" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -73,14 +73,14 @@ Read-Copy-Update is a synchronization mechanism enabling high-performance concur
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="872"
+<rect width="1200" height="1000"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="872"
+<rect width="1200" height="1000"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="872"
+<rect x="0" y="0" width="7" height="1000"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,16 +89,16 @@ Read-Copy-Update is a synchronization mechanism enabling high-performance concur
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="853" cy="221" r="1" fill="#818CF8" opacity=".4"/><circle cx="1143" cy="51" r="2" fill="#818CF8" opacity=".4"/><circle cx="928" cy="230" r="2" fill="#818CF8" opacity=".4"/><circle cx="1063" cy="35" r="2" fill="#818CF8" opacity=".4"/><circle cx="1031" cy="47" r="2" fill="#818CF8" opacity=".4"/><circle cx="1000" cy="101" r="2" fill="#818CF8" opacity=".4"/><circle cx="855" cy="242" r="1" fill="#818CF8" opacity=".4"/><circle cx="1080" cy="128" r="2" fill="#818CF8" opacity=".4"/><circle cx="1027" cy="150" r="2" fill="#818CF8" opacity=".4"/><circle cx="901" cy="67" r="1" fill="#818CF8" opacity=".4"/><circle cx="938" cy="247" r="2" fill="#818CF8" opacity=".4"/><circle cx="909" cy="184" r="1" fill="#818CF8" opacity=".4"/><circle cx="1092" cy="142" r="2" fill="#818CF8" opacity=".4"/><circle cx="1148" cy="250" r="2" fill="#818CF8" opacity=".4"/><circle cx="905" cy="116" r="2" fill="#818CF8" opacity=".4"/>
+  <circle cx="1086" cy="120" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1062" cy="120" r="1" fill="#60A5FA" opacity=".4"/><circle cx="913" cy="41" r="2" fill="#60A5FA" opacity=".4"/><circle cx="854" cy="196" r="1" fill="#60A5FA" opacity=".4"/><circle cx="867" cy="111" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1019" cy="215" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1150" cy="139" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1065" cy="168" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1140" cy="60" r="2" fill="#60A5FA" opacity=".4"/><circle cx="894" cy="133" r="1" fill="#60A5FA" opacity=".4"/><circle cx="875" cy="214" r="2" fill="#60A5FA" opacity=".4"/><circle cx="901" cy="201" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1116" cy="99" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1015" cy="35" r="2" fill="#60A5FA" opacity=".4"/><circle cx="925" cy="156" r="2" fill="#60A5FA" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <rect x="900" y="75" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#818CF8" stroke-width="2"/>
-<rect x="1000" y="75" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#F472B6" stroke-width="2"/>
-<rect x="900" y="170" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#818CF8" stroke-width="2"/>
-<rect x="1000" y="170" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#F472B6" stroke-width="2"/>
-<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#818CF8" stroke-width="2" fill="none"/>
+  <rect x="900" y="75" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#60A5FA" stroke-width="2"/>
+<rect x="1000" y="75" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#34D399" stroke-width="2"/>
+<rect x="900" y="170" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#60A5FA" stroke-width="2"/>
+<rect x="1000" y="170" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#34D399" stroke-width="2"/>
+<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#60A5FA" stroke-width="2" fill="none"/>
 </g>
 
 <!-- Header -->
@@ -110,7 +110,7 @@ Read-Copy-Update is a synchronization mechanism enabling high-performance concur
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#818CF8"> / </tspan>
+    <tspan fill="#60A5FA"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -122,13 +122,13 @@ Read-Copy-Update is a synchronization mechanism enabling high-performance concur
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#818CF8">
+    fill="#60A5FA">
     SOFTWARE ENGINEERING
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Synchronization Overheads</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">with Read-Copy-Update Mechanisms</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating State Divergence with</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Reversible Debugging</text>
 
   <!-- Divider -->
   <line x1="76" y1="298"
@@ -138,21 +138,25 @@ Read-Copy-Update is a synchronization mechanism enabling high-performance concur
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Read-Copy-Update is a synchronization mechanism enabling high-performance concurrent read access</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">to shared data structures without acquiring mutual exclusion locks. By deferring reclamation until</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">active readers finish, it eliminates lock contention and cache-line bouncing in read-heavy</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">workloads. Writers publish updates by duplicating the modified structure, altering the copy</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">atomically, and replacing the original pointer, ensuring readers never block.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Reversible debugging is an advanced software engineering practice that allows developers to</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">execute program binaries backward in time to inspect variable states and call stacks preceding a</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">failure. This capability matters because traditional debugging is often insufficient for</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">non-deterministic bugs, complex race conditions, and deeply embedded state corruption where the</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">root cause occurs long before the symptom manifests. It works by recording execution logs using</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">deterministic record-and-replay mechanisms, capturing system calls, thread scheduling, and memory</text>
+<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">mutations. A practical real-world use case involves diagnosing elusive memory corruption bugs in</text>
+<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">high-throughput distributed systems by rewinding execution directly to the precise instruction</text>
+<text x="76" y="614" font-size="18" font-weight="400" fill="#CBD5E1">that corrupted a pointer.</text>
 
   <!-- Takeaway panel -->
-  <rect x="76" y="544"
+  <rect x="76" y="672"
     width="1048"
     height="175"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
-  <rect x="76" y="544"
+  <rect x="76" y="672"
     width="4"
     height="175"
     rx="2"
@@ -160,42 +164,42 @@ Read-Copy-Update is a synchronization mechanism enabling high-performance concur
     class="accent-line"/>
 
   <text x="101"
-    y="584"
+    y="712"
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#818CF8">
+    fill="#60A5FA">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="631" font-size="17" font-weight="600" fill="#F8FAFC">Adopting Read-Copy-Update patterns drastically improves multithreaded throughput in</text>
-<text x="101" y="659" font-size="17" font-weight="600" fill="#F8FAFC">kernel development and high-frequency systems by removing reader-side synchronization</text>
-<text x="101" y="687" font-size="17" font-weight="600" fill="#F8FAFC">overhead entirely.</text>
+  <text x="101" y="759" font-size="17" font-weight="600" fill="#F8FAFC">Integrate record-and-replay tooling into your automated test pipelines to record</text>
+<text x="101" y="787" font-size="17" font-weight="600" fill="#F8FAFC">intermittent production failures, transforming unpredictable non-deterministic bugs into</text>
+<text x="101" y="815" font-size="17" font-weight="600" fill="#F8FAFC">infinitely reproducible debugging sessions.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="761"
-    x2="1124" y2="761"
+  <line x1="76" y1="889"
+    x2="1124" y2="889"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="804"
+  <text x="76" y="932"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="804"
+  <text x="1124" y="932"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2026-12-31 19:57:35 · DHAKA
+    UPDATED 2027-01-01 03:13:24 · DHAKA
   </text>
 
-  <text x="76" y="831"
+  <text x="76" y="959"
     font-size="10"
     letter-spacing="1.2"
-    fill="#818CF8">
+    fill="#60A5FA">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 
