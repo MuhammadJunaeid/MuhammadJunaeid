@@ -6,26 +6,26 @@ preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating State Divergence with Reversible Debugging</title>
+<title id="svg-title">Mitigating Race Conditions with Software Transactional Memory</title>
 
 <desc id="svg-description">
-Reversible debugging is an advanced software engineering practice that allows developers to execute program binaries backward in time to inspect variable states and call stacks preceding a failure. This capability matters because traditional debugging is often insufficient for non-deterministic bugs, complex race conditions, and deeply embedded state corruption where the root cause occurs long before the symptom manifests. It works by recording execution logs using deterministic record-and-replay mechanisms, capturing system calls, thread scheduling, and memory mutations. A practical real-world use case involves diagnosing elusive memory corruption bugs in high-throughput distributed systems by rewinding execution directly to the precise instruction that corrupted a pointer.
+Software Transactional Memory allows developers to write concurrent programs using atomic transactions instead of explicit coarse-grained locks. This approach matters because traditional thread synchronization via mutexes frequently introduces deadlocks, priority inversions, and scaling bottlenecks under high contention. It works by executing critical sections speculatively in local thread memory while tracking read and write sets. Upon completion, a validation phase checks for memory conflicts; if none occurred, the transaction commits atomically, and if a conflict is detected, it rolls back and automatically retries. A practical use case is managing complex in-memory graph data structures in multithreaded financial ledger systems where multiple threads update intertwined account balances simultaneously without explicit lock ordering.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#091625"/>
+    <stop offset="0%" stop-color="#100D20"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#60A5FA"/>
-    <stop offset="100%" stop-color="#34D399"/>
+    <stop offset="0%" stop-color="#A78BFA"/>
+    <stop offset="100%" stop-color="#22D3EE"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#60A5FA" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#A78BFA" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -89,16 +89,16 @@ Reversible debugging is an advanced software engineering practice that allows de
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="1086" cy="120" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1062" cy="120" r="1" fill="#60A5FA" opacity=".4"/><circle cx="913" cy="41" r="2" fill="#60A5FA" opacity=".4"/><circle cx="854" cy="196" r="1" fill="#60A5FA" opacity=".4"/><circle cx="867" cy="111" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1019" cy="215" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1150" cy="139" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1065" cy="168" r="2" fill="#60A5FA" opacity=".4"/><circle cx="1140" cy="60" r="2" fill="#60A5FA" opacity=".4"/><circle cx="894" cy="133" r="1" fill="#60A5FA" opacity=".4"/><circle cx="875" cy="214" r="2" fill="#60A5FA" opacity=".4"/><circle cx="901" cy="201" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1116" cy="99" r="1" fill="#60A5FA" opacity=".4"/><circle cx="1015" cy="35" r="2" fill="#60A5FA" opacity=".4"/><circle cx="925" cy="156" r="2" fill="#60A5FA" opacity=".4"/>
+  <circle cx="926" cy="41" r="1" fill="#A78BFA" opacity=".4"/><circle cx="966" cy="188" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1025" cy="170" r="2" fill="#A78BFA" opacity=".4"/><circle cx="966" cy="62" r="2" fill="#A78BFA" opacity=".4"/><circle cx="911" cy="108" r="2" fill="#A78BFA" opacity=".4"/><circle cx="973" cy="245" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1144" cy="179" r="2" fill="#A78BFA" opacity=".4"/><circle cx="909" cy="218" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1146" cy="45" r="2" fill="#A78BFA" opacity=".4"/><circle cx="917" cy="88" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1056" cy="252" r="1" fill="#A78BFA" opacity=".4"/><circle cx="864" cy="241" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1026" cy="138" r="1" fill="#A78BFA" opacity=".4"/><circle cx="891" cy="131" r="2" fill="#A78BFA" opacity=".4"/><circle cx="994" cy="253" r="2" fill="#A78BFA" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <rect x="900" y="75" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#60A5FA" stroke-width="2"/>
-<rect x="1000" y="75" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#34D399" stroke-width="2"/>
-<rect x="900" y="170" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#60A5FA" stroke-width="2"/>
-<rect x="1000" y="170" width="65" height="48" rx="8" fill="#60A5FA" fill-opacity=".09" stroke="#34D399" stroke-width="2"/>
-<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#60A5FA" stroke-width="2" fill="none"/>
+  <rect x="900" y="75" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#A78BFA" stroke-width="2"/>
+<rect x="1000" y="75" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#22D3EE" stroke-width="2"/>
+<rect x="900" y="170" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#A78BFA" stroke-width="2"/>
+<rect x="1000" y="170" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#22D3EE" stroke-width="2"/>
+<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#A78BFA" stroke-width="2" fill="none"/>
 </g>
 
 <!-- Header -->
@@ -110,7 +110,7 @@ Reversible debugging is an advanced software engineering practice that allows de
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#60A5FA"> / </tspan>
+    <tspan fill="#A78BFA"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -122,13 +122,13 @@ Reversible debugging is an advanced software engineering practice that allows de
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#60A5FA">
+    fill="#A78BFA">
     SOFTWARE ENGINEERING
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating State Divergence with</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Reversible Debugging</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Race Conditions with</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Software Transactional Memory</text>
 
   <!-- Divider -->
   <line x1="76" y1="298"
@@ -138,15 +138,15 @@ Reversible debugging is an advanced software engineering practice that allows de
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Reversible debugging is an advanced software engineering practice that allows developers to</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">execute program binaries backward in time to inspect variable states and call stacks preceding a</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">failure. This capability matters because traditional debugging is often insufficient for</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">non-deterministic bugs, complex race conditions, and deeply embedded state corruption where the</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">root cause occurs long before the symptom manifests. It works by recording execution logs using</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">deterministic record-and-replay mechanisms, capturing system calls, thread scheduling, and memory</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">mutations. A practical real-world use case involves diagnosing elusive memory corruption bugs in</text>
-<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">high-throughput distributed systems by rewinding execution directly to the precise instruction</text>
-<text x="76" y="614" font-size="18" font-weight="400" fill="#CBD5E1">that corrupted a pointer.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Software Transactional Memory allows developers to write concurrent programs using atomic</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">transactions instead of explicit coarse-grained locks. This approach matters because traditional</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">thread synchronization via mutexes frequently introduces deadlocks, priority inversions, and</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">scaling bottlenecks under high contention. It works by executing critical sections speculatively</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">in local thread memory while tracking read and write sets. Upon completion, a validation phase</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">checks for memory conflicts; if none occurred, the transaction commits atomically, and if a</text>
+<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">conflict is detected, it rolls back and automatically retries. A practical use case is managing</text>
+<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">complex in-memory graph data structures in multithreaded financial ledger systems where multiple</text>
+<text x="76" y="614" font-size="18" font-weight="400" fill="#CBD5E1">threads update intertwined account balances simultaneously without explicit lock ordering.</text>
 
   <!-- Takeaway panel -->
   <rect x="76" y="672"
@@ -168,13 +168,13 @@ Reversible debugging is an advanced software engineering practice that allows de
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#60A5FA">
+    fill="#A78BFA">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="759" font-size="17" font-weight="600" fill="#F8FAFC">Integrate record-and-replay tooling into your automated test pipelines to record</text>
-<text x="101" y="787" font-size="17" font-weight="600" fill="#F8FAFC">intermittent production failures, transforming unpredictable non-deterministic bugs into</text>
-<text x="101" y="815" font-size="17" font-weight="600" fill="#F8FAFC">infinitely reproducible debugging sessions.</text>
+  <text x="101" y="759" font-size="17" font-weight="600" fill="#F8FAFC">Adopt Software Transactional Memory to eliminate deadlocks and simplify concurrent logic</text>
+<text x="101" y="787" font-size="17" font-weight="600" fill="#F8FAFC">by shifting from pessimistic lock management to optimistic, transaction-based conflict</text>
+<text x="101" y="815" font-size="17" font-weight="600" fill="#F8FAFC">resolution.</text>
 
   <!-- Footer -->
   <line x1="76" y1="889"
@@ -193,13 +193,13 @@ Reversible debugging is an advanced software engineering practice that allows de
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2027-01-01 03:13:24 · DHAKA
+    UPDATED 2027-01-01 11:39:20 · DHAKA
   </text>
 
   <text x="76" y="959"
     font-size="10"
     letter-spacing="1.2"
-    fill="#60A5FA">
+    fill="#A78BFA">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 
