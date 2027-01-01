@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating Byzantine Faults with Practical Byzantine Fault Tolerance",
-  "category": "Cybersecurity",
-  "explanation": "Practical Byzantine Fault Tolerance allows distributed systems to reach consensus even when a subset of nodes behaves maliciously or arbitrarily fails. This matters because modern decentralized infrastructures require resilience against compromised components without halting operations. The algorithm works through multi-phase message exchanges consisting of pre-prepare, prepare, and commit stages, ensuring total order broadcasting among deterministic state machines. A real-world use case involves private consortium blockchains and cross-organizational supply chain tracking ledgers where participating entities do not fully trust one another.",
-  "takeaway": "Implement consensus-driven state validation to maintain system integrity and operational continuity despite arbitrary node failures or malicious actors within distributed infrastructure.",
-  "published_at": "2027-01-01 20:36:12",
+  "title": "Mitigating Floating-Point Non-Determinism with Deterministic Compilation",
+  "category": "Software Engineering",
+  "explanation": "Floating-point calculations often yield divergent results across different hardware architectures, compiler optimization levels, and instruction sets like SSE and AVX. This non-determinism breaks distributed consensus, multiplayer game synchronizations, and scientific simulations. Deterministic compilation enforces strict rounding modes, disables aggressive floating-point reassociation optimizations, and standardizes math library implementations to guarantee identical numerical outputs across heterogeneous execution environments. By enforcing IEEE 754 strict compliance flags and utilizing fixed-precision primitives, developers eliminate subtle cross-platform numerical drift without sacrificing core computational performance.",
+  "takeaway": "Enforcing strict floating-point determinism during compilation eliminates cross-platform numerical drift, ensuring reliable state synchronization across heterogeneous distributed systems and scientific simulations.",
+  "published_at": "2027-01-02 03:36:11",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20270101203612",
+  "cache_token": "20270102033611",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Mitigating Serialization Bottlenecks with Zero-Copy Deserialization",
     "Mitigating Memory Exhaustion with Directed Acyclic Graph Garbage Collection",
     "Mitigating State Inconsistency with Deterministic Simulation Testing",
     "Mitigating Cascading Failures with Circuit Breakers",
@@ -29,6 +28,7 @@
     "Mitigating Synchronization Overheads with Read-Copy-Update Mechanisms",
     "Mitigating State Divergence with Reversible Debugging",
     "Mitigating Race Conditions with Software Transactional Memory",
-    "Mitigating Byzantine Faults with Practical Byzantine Fault Tolerance"
+    "Mitigating Byzantine Faults with Practical Byzantine Fault Tolerance",
+    "Mitigating Floating-Point Non-Determinism with Deterministic Compilation"
   ]
 }

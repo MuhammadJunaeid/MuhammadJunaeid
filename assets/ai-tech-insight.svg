@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="936"
-viewBox="0 0 1200 936"
+height="1017"
+viewBox="0 0 1200 1017"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Byzantine Faults with Practical Byzantine Fault Tolerance</title>
+<title id="svg-title">Mitigating Floating-Point Non-Determinism with Deterministic Compilation</title>
 
 <desc id="svg-description">
-Practical Byzantine Fault Tolerance allows distributed systems to reach consensus even when a subset of nodes behaves maliciously or arbitrarily fails. This matters because modern decentralized infrastructures require resilience against compromised components without halting operations. The algorithm works through multi-phase message exchanges consisting of pre-prepare, prepare, and commit stages, ensuring total order broadcasting among deterministic state machines. A real-world use case involves private consortium blockchains and cross-organizational supply chain tracking ledgers where participating entities do not fully trust one another.
+Floating-point calculations often yield divergent results across different hardware architectures, compiler optimization levels, and instruction sets like SSE and AVX. This non-determinism breaks distributed consensus, multiplayer game synchronizations, and scientific simulations. Deterministic compilation enforces strict rounding modes, disables aggressive floating-point reassociation optimizations, and standardizes math library implementations to guarantee identical numerical outputs across heterogeneous execution environments. By enforcing IEEE 754 strict compliance flags and utilizing fixed-precision primitives, developers eliminate subtle cross-platform numerical drift without sacrificing core computational performance.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#17190C"/>
+    <stop offset="0%" stop-color="#160D25"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#FBBF24"/>
-    <stop offset="100%" stop-color="#34D399"/>
+    <stop offset="0%" stop-color="#818CF8"/>
+    <stop offset="100%" stop-color="#F472B6"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#FBBF24" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#818CF8" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -73,14 +73,14 @@ Practical Byzantine Fault Tolerance allows distributed systems to reach consensu
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="936"
+<rect width="1200" height="1017"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="936"
+<rect width="1200" height="1017"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="936"
+<rect x="0" y="0" width="7" height="1017"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,15 +89,16 @@ Practical Byzantine Fault Tolerance allows distributed systems to reach consensu
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="959" cy="240" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1045" cy="63" r="1" fill="#FBBF24" opacity=".4"/><circle cx="892" cy="88" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1013" cy="208" r="2" fill="#FBBF24" opacity=".4"/><circle cx="930" cy="31" r="2" fill="#FBBF24" opacity=".4"/><circle cx="880" cy="231" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1012" cy="134" r="2" fill="#FBBF24" opacity=".4"/><circle cx="993" cy="218" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1024" cy="175" r="1" fill="#FBBF24" opacity=".4"/><circle cx="874" cy="134" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1045" cy="232" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1011" cy="216" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1135" cy="138" r="2" fill="#FBBF24" opacity=".4"/><circle cx="852" cy="131" r="2" fill="#FBBF24" opacity=".4"/><circle cx="991" cy="165" r="1" fill="#FBBF24" opacity=".4"/>
+  <circle cx="1118" cy="92" r="2" fill="#818CF8" opacity=".4"/><circle cx="966" cy="230" r="1" fill="#818CF8" opacity=".4"/><circle cx="877" cy="112" r="1" fill="#818CF8" opacity=".4"/><circle cx="973" cy="140" r="1" fill="#818CF8" opacity=".4"/><circle cx="1118" cy="247" r="2" fill="#818CF8" opacity=".4"/><circle cx="1115" cy="140" r="1" fill="#818CF8" opacity=".4"/><circle cx="1062" cy="89" r="2" fill="#818CF8" opacity=".4"/><circle cx="954" cy="70" r="2" fill="#818CF8" opacity=".4"/><circle cx="1100" cy="147" r="1" fill="#818CF8" opacity=".4"/><circle cx="1009" cy="212" r="2" fill="#818CF8" opacity=".4"/><circle cx="1073" cy="153" r="2" fill="#818CF8" opacity=".4"/><circle cx="1023" cy="129" r="1" fill="#818CF8" opacity=".4"/><circle cx="1050" cy="206" r="1" fill="#818CF8" opacity=".4"/><circle cx="901" cy="224" r="1" fill="#818CF8" opacity=".4"/><circle cx="915" cy="111" r="1" fill="#818CF8" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#FBBF24" fill-opacity=".055" stroke="#FBBF24" stroke-width="3"/>
-<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#34D399" stroke-width="3.5"/>
-<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#34D399" stroke-width="3.5"/>
-<circle cx="990" cy="151" r="3" fill="#34D399"/>
+  <rect x="900" y="75" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#818CF8" stroke-width="2"/>
+<rect x="1000" y="75" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#F472B6" stroke-width="2"/>
+<rect x="900" y="170" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#818CF8" stroke-width="2"/>
+<rect x="1000" y="170" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#F472B6" stroke-width="2"/>
+<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#818CF8" stroke-width="2" fill="none"/>
 </g>
 
 <!-- Header -->
@@ -109,7 +110,7 @@ Practical Byzantine Fault Tolerance allows distributed systems to reach consensu
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#FBBF24"> / </tspan>
+    <tspan fill="#818CF8"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -121,39 +122,41 @@ Practical Byzantine Fault Tolerance allows distributed systems to reach consensu
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#FBBF24">
-    CYBERSECURITY
+    fill="#818CF8">
+    SOFTWARE ENGINEERING
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Byzantine Faults with</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Practical Byzantine Fault Tolerance</text>
+  <text x="76" y="204" font-size="34" font-weight="700" fill="#F8FAFC">Mitigating Floating-Point</text>
+<text x="76" y="253" font-size="34" font-weight="700" fill="#F8FAFC">Non-Determinism with Deterministic</text>
+<text x="76" y="302" font-size="34" font-weight="700" fill="#F8FAFC">Compilation</text>
 
   <!-- Divider -->
-  <line x1="76" y1="298"
-    x2="1124" y2="298"
+  <line x1="76" y1="347"
+    x2="1124" y2="347"
     stroke="#64748B"
     stroke-width="1"
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Practical Byzantine Fault Tolerance allows distributed systems to reach consensus even when a</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">subset of nodes behaves maliciously or arbitrarily fails. This matters because modern</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">decentralized infrastructures require resilience against compromised components without halting</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">operations. The algorithm works through multi-phase message exchanges consisting of pre-prepare,</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">prepare, and commit stages, ensuring total order broadcasting among deterministic state machines.</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">A real-world use case involves private consortium blockchains and cross-organizational supply</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">chain tracking ledgers where participating entities do not fully trust one another.</text>
+  <text x="76" y="407" font-size="18" font-weight="400" fill="#CBD5E1">Floating-point calculations often yield divergent results across different hardware architectures,</text>
+<text x="76" y="439" font-size="18" font-weight="400" fill="#CBD5E1">compiler optimization levels, and instruction sets like SSE and AVX. This non-determinism breaks</text>
+<text x="76" y="471" font-size="18" font-weight="400" fill="#CBD5E1">distributed consensus, multiplayer game synchronizations, and scientific simulations.</text>
+<text x="76" y="503" font-size="18" font-weight="400" fill="#CBD5E1">Deterministic compilation enforces strict rounding modes, disables aggressive floating-point</text>
+<text x="76" y="535" font-size="18" font-weight="400" fill="#CBD5E1">reassociation optimizations, and standardizes math library implementations to guarantee identical</text>
+<text x="76" y="567" font-size="18" font-weight="400" fill="#CBD5E1">numerical outputs across heterogeneous execution environments. By enforcing IEEE 754 strict</text>
+<text x="76" y="599" font-size="18" font-weight="400" fill="#CBD5E1">compliance flags and utilizing fixed-precision primitives, developers eliminate subtle</text>
+<text x="76" y="631" font-size="18" font-weight="400" fill="#CBD5E1">cross-platform numerical drift without sacrificing core computational performance.</text>
 
   <!-- Takeaway panel -->
-  <rect x="76" y="608"
+  <rect x="76" y="689"
     width="1048"
     height="175"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
-  <rect x="76" y="608"
+  <rect x="76" y="689"
     width="4"
     height="175"
     rx="2"
@@ -161,42 +164,42 @@ Practical Byzantine Fault Tolerance allows distributed systems to reach consensu
     class="accent-line"/>
 
   <text x="101"
-    y="648"
+    y="729"
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#FBBF24">
+    fill="#818CF8">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="695" font-size="17" font-weight="600" fill="#F8FAFC">Implement consensus-driven state validation to maintain system integrity and operational</text>
-<text x="101" y="723" font-size="17" font-weight="600" fill="#F8FAFC">continuity despite arbitrary node failures or malicious actors within distributed</text>
-<text x="101" y="751" font-size="17" font-weight="600" fill="#F8FAFC">infrastructure.</text>
+  <text x="101" y="776" font-size="17" font-weight="600" fill="#F8FAFC">Enforcing strict floating-point determinism during compilation eliminates cross-platform</text>
+<text x="101" y="804" font-size="17" font-weight="600" fill="#F8FAFC">numerical drift, ensuring reliable state synchronization across heterogeneous</text>
+<text x="101" y="832" font-size="17" font-weight="600" fill="#F8FAFC">distributed systems and scientific simulations.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="825"
-    x2="1124" y2="825"
+  <line x1="76" y1="906"
+    x2="1124" y2="906"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="868"
+  <text x="76" y="949"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="868"
+  <text x="1124" y="949"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2027-01-01 20:36:12 · DHAKA
+    UPDATED 2027-01-02 03:36:11 · DHAKA
   </text>
 
-  <text x="76" y="895"
+  <text x="76" y="976"
     font-size="10"
     letter-spacing="1.2"
-    fill="#FBBF24">
+    fill="#818CF8">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 
