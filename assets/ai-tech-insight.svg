@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="1000"
-viewBox="0 0 1200 1000"
+height="936"
+viewBox="0 0 1200 936"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Race Conditions with Software Transactional Memory</title>
+<title id="svg-title">Mitigating Byzantine Faults with Practical Byzantine Fault Tolerance</title>
 
 <desc id="svg-description">
-Software Transactional Memory allows developers to write concurrent programs using atomic transactions instead of explicit coarse-grained locks. This approach matters because traditional thread synchronization via mutexes frequently introduces deadlocks, priority inversions, and scaling bottlenecks under high contention. It works by executing critical sections speculatively in local thread memory while tracking read and write sets. Upon completion, a validation phase checks for memory conflicts; if none occurred, the transaction commits atomically, and if a conflict is detected, it rolls back and automatically retries. A practical use case is managing complex in-memory graph data structures in multithreaded financial ledger systems where multiple threads update intertwined account balances simultaneously without explicit lock ordering.
+Practical Byzantine Fault Tolerance allows distributed systems to reach consensus even when a subset of nodes behaves maliciously or arbitrarily fails. This matters because modern decentralized infrastructures require resilience against compromised components without halting operations. The algorithm works through multi-phase message exchanges consisting of pre-prepare, prepare, and commit stages, ensuring total order broadcasting among deterministic state machines. A real-world use case involves private consortium blockchains and cross-organizational supply chain tracking ledgers where participating entities do not fully trust one another.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#100D20"/>
+    <stop offset="0%" stop-color="#17190C"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#A78BFA"/>
-    <stop offset="100%" stop-color="#22D3EE"/>
+    <stop offset="0%" stop-color="#FBBF24"/>
+    <stop offset="100%" stop-color="#34D399"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#A78BFA" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#FBBF24" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -73,14 +73,14 @@ Software Transactional Memory allows developers to write concurrent programs usi
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="1000"
+<rect width="1200" height="936"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="1000"
+<rect width="1200" height="936"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="1000"
+<rect x="0" y="0" width="7" height="936"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,16 +89,15 @@ Software Transactional Memory allows developers to write concurrent programs usi
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="926" cy="41" r="1" fill="#A78BFA" opacity=".4"/><circle cx="966" cy="188" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1025" cy="170" r="2" fill="#A78BFA" opacity=".4"/><circle cx="966" cy="62" r="2" fill="#A78BFA" opacity=".4"/><circle cx="911" cy="108" r="2" fill="#A78BFA" opacity=".4"/><circle cx="973" cy="245" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1144" cy="179" r="2" fill="#A78BFA" opacity=".4"/><circle cx="909" cy="218" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1146" cy="45" r="2" fill="#A78BFA" opacity=".4"/><circle cx="917" cy="88" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1056" cy="252" r="1" fill="#A78BFA" opacity=".4"/><circle cx="864" cy="241" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1026" cy="138" r="1" fill="#A78BFA" opacity=".4"/><circle cx="891" cy="131" r="2" fill="#A78BFA" opacity=".4"/><circle cx="994" cy="253" r="2" fill="#A78BFA" opacity=".4"/>
+  <circle cx="959" cy="240" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1045" cy="63" r="1" fill="#FBBF24" opacity=".4"/><circle cx="892" cy="88" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1013" cy="208" r="2" fill="#FBBF24" opacity=".4"/><circle cx="930" cy="31" r="2" fill="#FBBF24" opacity=".4"/><circle cx="880" cy="231" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1012" cy="134" r="2" fill="#FBBF24" opacity=".4"/><circle cx="993" cy="218" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1024" cy="175" r="1" fill="#FBBF24" opacity=".4"/><circle cx="874" cy="134" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1045" cy="232" r="1" fill="#FBBF24" opacity=".4"/><circle cx="1011" cy="216" r="2" fill="#FBBF24" opacity=".4"/><circle cx="1135" cy="138" r="2" fill="#FBBF24" opacity=".4"/><circle cx="852" cy="131" r="2" fill="#FBBF24" opacity=".4"/><circle cx="991" cy="165" r="1" fill="#FBBF24" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <rect x="900" y="75" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#A78BFA" stroke-width="2"/>
-<rect x="1000" y="75" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#22D3EE" stroke-width="2"/>
-<rect x="900" y="170" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#A78BFA" stroke-width="2"/>
-<rect x="1000" y="170" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#22D3EE" stroke-width="2"/>
-<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#A78BFA" stroke-width="2" fill="none"/>
+  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#FBBF24" fill-opacity=".055" stroke="#FBBF24" stroke-width="3"/>
+<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#34D399" stroke-width="3.5"/>
+<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#34D399" stroke-width="3.5"/>
+<circle cx="990" cy="151" r="3" fill="#34D399"/>
 </g>
 
 <!-- Header -->
@@ -110,7 +109,7 @@ Software Transactional Memory allows developers to write concurrent programs usi
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#A78BFA"> / </tspan>
+    <tspan fill="#FBBF24"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -122,13 +121,13 @@ Software Transactional Memory allows developers to write concurrent programs usi
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#A78BFA">
-    SOFTWARE ENGINEERING
+    fill="#FBBF24">
+    CYBERSECURITY
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Race Conditions with</text>
-<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Software Transactional Memory</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Byzantine Faults with</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Practical Byzantine Fault Tolerance</text>
 
   <!-- Divider -->
   <line x1="76" y1="298"
@@ -138,25 +137,23 @@ Software Transactional Memory allows developers to write concurrent programs usi
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Software Transactional Memory allows developers to write concurrent programs using atomic</text>
-<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">transactions instead of explicit coarse-grained locks. This approach matters because traditional</text>
-<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">thread synchronization via mutexes frequently introduces deadlocks, priority inversions, and</text>
-<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">scaling bottlenecks under high contention. It works by executing critical sections speculatively</text>
-<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">in local thread memory while tracking read and write sets. Upon completion, a validation phase</text>
-<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">checks for memory conflicts; if none occurred, the transaction commits atomically, and if a</text>
-<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">conflict is detected, it rolls back and automatically retries. A practical use case is managing</text>
-<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">complex in-memory graph data structures in multithreaded financial ledger systems where multiple</text>
-<text x="76" y="614" font-size="18" font-weight="400" fill="#CBD5E1">threads update intertwined account balances simultaneously without explicit lock ordering.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Practical Byzantine Fault Tolerance allows distributed systems to reach consensus even when a</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">subset of nodes behaves maliciously or arbitrarily fails. This matters because modern</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">decentralized infrastructures require resilience against compromised components without halting</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">operations. The algorithm works through multi-phase message exchanges consisting of pre-prepare,</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">prepare, and commit stages, ensuring total order broadcasting among deterministic state machines.</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">A real-world use case involves private consortium blockchains and cross-organizational supply</text>
+<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">chain tracking ledgers where participating entities do not fully trust one another.</text>
 
   <!-- Takeaway panel -->
-  <rect x="76" y="672"
+  <rect x="76" y="608"
     width="1048"
     height="175"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
-  <rect x="76" y="672"
+  <rect x="76" y="608"
     width="4"
     height="175"
     rx="2"
@@ -164,42 +161,42 @@ Software Transactional Memory allows developers to write concurrent programs usi
     class="accent-line"/>
 
   <text x="101"
-    y="712"
+    y="648"
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#A78BFA">
+    fill="#FBBF24">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="759" font-size="17" font-weight="600" fill="#F8FAFC">Adopt Software Transactional Memory to eliminate deadlocks and simplify concurrent logic</text>
-<text x="101" y="787" font-size="17" font-weight="600" fill="#F8FAFC">by shifting from pessimistic lock management to optimistic, transaction-based conflict</text>
-<text x="101" y="815" font-size="17" font-weight="600" fill="#F8FAFC">resolution.</text>
+  <text x="101" y="695" font-size="17" font-weight="600" fill="#F8FAFC">Implement consensus-driven state validation to maintain system integrity and operational</text>
+<text x="101" y="723" font-size="17" font-weight="600" fill="#F8FAFC">continuity despite arbitrary node failures or malicious actors within distributed</text>
+<text x="101" y="751" font-size="17" font-weight="600" fill="#F8FAFC">infrastructure.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="889"
-    x2="1124" y2="889"
+  <line x1="76" y1="825"
+    x2="1124" y2="825"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="932"
+  <text x="76" y="868"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="932"
+  <text x="1124" y="868"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2027-01-01 11:39:20 · DHAKA
+    UPDATED 2027-01-01 20:36:12 · DHAKA
   </text>
 
-  <text x="76" y="959"
+  <text x="76" y="895"
     font-size="10"
     letter-spacing="1.2"
-    fill="#A78BFA">
+    fill="#FBBF24">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 

@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating Race Conditions with Software Transactional Memory",
-  "category": "Software Engineering",
-  "explanation": "Software Transactional Memory allows developers to write concurrent programs using atomic transactions instead of explicit coarse-grained locks. This approach matters because traditional thread synchronization via mutexes frequently introduces deadlocks, priority inversions, and scaling bottlenecks under high contention. It works by executing critical sections speculatively in local thread memory while tracking read and write sets. Upon completion, a validation phase checks for memory conflicts; if none occurred, the transaction commits atomically, and if a conflict is detected, it rolls back and automatically retries. A practical use case is managing complex in-memory graph data structures in multithreaded financial ledger systems where multiple threads update intertwined account balances simultaneously without explicit lock ordering.",
-  "takeaway": "Adopt Software Transactional Memory to eliminate deadlocks and simplify concurrent logic by shifting from pessimistic lock management to optimistic, transaction-based conflict resolution.",
-  "published_at": "2027-01-01 11:39:20",
+  "title": "Mitigating Byzantine Faults with Practical Byzantine Fault Tolerance",
+  "category": "Cybersecurity",
+  "explanation": "Practical Byzantine Fault Tolerance allows distributed systems to reach consensus even when a subset of nodes behaves maliciously or arbitrarily fails. This matters because modern decentralized infrastructures require resilience against compromised components without halting operations. The algorithm works through multi-phase message exchanges consisting of pre-prepare, prepare, and commit stages, ensuring total order broadcasting among deterministic state machines. A real-world use case involves private consortium blockchains and cross-organizational supply chain tracking ledgers where participating entities do not fully trust one another.",
+  "takeaway": "Implement consensus-driven state validation to maintain system integrity and operational continuity despite arbitrary node failures or malicious actors within distributed infrastructure.",
+  "published_at": "2027-01-01 20:36:12",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20270101113920",
+  "cache_token": "20270101203612",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Mitigating Memory Corruption with Safe Rust Interoperability",
     "Mitigating Serialization Bottlenecks with Zero-Copy Deserialization",
     "Mitigating Memory Exhaustion with Directed Acyclic Graph Garbage Collection",
     "Mitigating State Inconsistency with Deterministic Simulation Testing",
@@ -29,6 +28,7 @@
     "Mitigating Side-Channel Leakage with Constant-Time Cryptography",
     "Mitigating Synchronization Overheads with Read-Copy-Update Mechanisms",
     "Mitigating State Divergence with Reversible Debugging",
-    "Mitigating Race Conditions with Software Transactional Memory"
+    "Mitigating Race Conditions with Software Transactional Memory",
+    "Mitigating Byzantine Faults with Practical Byzantine Fault Tolerance"
   ]
 }
