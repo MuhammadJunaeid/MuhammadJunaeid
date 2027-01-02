@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="1017"
-viewBox="0 0 1200 1017"
+height="989"
+viewBox="0 0 1200 989"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating Floating-Point Non-Determinism with Deterministic Compilation</title>
+<title id="svg-title">Mitigating API Payload Vulnerabilities with Object Capability Models</title>
 
 <desc id="svg-description">
-Floating-point calculations often yield divergent results across different hardware architectures, compiler optimization levels, and instruction sets like SSE and AVX. This non-determinism breaks distributed consensus, multiplayer game synchronizations, and scientific simulations. Deterministic compilation enforces strict rounding modes, disables aggressive floating-point reassociation optimizations, and standardizes math library implementations to guarantee identical numerical outputs across heterogeneous execution environments. By enforcing IEEE 754 strict compliance flags and utilizing fixed-precision primitives, developers eliminate subtle cross-platform numerical drift without sacrificing core computational performance.
+Object Capability Models enforce fine-grained access control by binding execution rights directly to object references rather than relying on global access control lists or implicit caller contexts. This architecture matters because it prevents confused deputy attacks and privilege escalation vulnerabilities inherent in traditional multi-tenant software designs. It works by ensuring that code can only perform operations on objects for which it holds explicit, unforgeable capability tokens. A practical real-world use case involves microservices architectures where distinct modules process untrusted input, preventing a compromised parsing library from invoking unauthorized system calls or accessing sensitive downstream databases.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#160D25"/>
+    <stop offset="0%" stop-color="#071A1A"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#818CF8"/>
-    <stop offset="100%" stop-color="#F472B6"/>
+    <stop offset="0%" stop-color="#2DD4BF"/>
+    <stop offset="100%" stop-color="#60A5FA"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#818CF8" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#2DD4BF" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -73,14 +73,14 @@ Floating-point calculations often yield divergent results across different hardw
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="1017"
+<rect width="1200" height="989"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="1017"
+<rect width="1200" height="989"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="1017"
+<rect x="0" y="0" width="7" height="989"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,16 +89,15 @@ Floating-point calculations often yield divergent results across different hardw
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="1118" cy="92" r="2" fill="#818CF8" opacity=".4"/><circle cx="966" cy="230" r="1" fill="#818CF8" opacity=".4"/><circle cx="877" cy="112" r="1" fill="#818CF8" opacity=".4"/><circle cx="973" cy="140" r="1" fill="#818CF8" opacity=".4"/><circle cx="1118" cy="247" r="2" fill="#818CF8" opacity=".4"/><circle cx="1115" cy="140" r="1" fill="#818CF8" opacity=".4"/><circle cx="1062" cy="89" r="2" fill="#818CF8" opacity=".4"/><circle cx="954" cy="70" r="2" fill="#818CF8" opacity=".4"/><circle cx="1100" cy="147" r="1" fill="#818CF8" opacity=".4"/><circle cx="1009" cy="212" r="2" fill="#818CF8" opacity=".4"/><circle cx="1073" cy="153" r="2" fill="#818CF8" opacity=".4"/><circle cx="1023" cy="129" r="1" fill="#818CF8" opacity=".4"/><circle cx="1050" cy="206" r="1" fill="#818CF8" opacity=".4"/><circle cx="901" cy="224" r="1" fill="#818CF8" opacity=".4"/><circle cx="915" cy="111" r="1" fill="#818CF8" opacity=".4"/>
+  <circle cx="1123" cy="154" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="943" cy="192" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="872" cy="80" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1111" cy="223" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="874" cy="65" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="967" cy="117" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="993" cy="185" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1146" cy="118" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1107" cy="109" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="918" cy="26" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1099" cy="170" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1083" cy="231" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1021" cy="132" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="856" cy="190" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1007" cy="233" r="2" fill="#2DD4BF" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <rect x="900" y="75" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#818CF8" stroke-width="2"/>
-<rect x="1000" y="75" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#F472B6" stroke-width="2"/>
-<rect x="900" y="170" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#818CF8" stroke-width="2"/>
-<rect x="1000" y="170" width="65" height="48" rx="8" fill="#818CF8" fill-opacity=".09" stroke="#F472B6" stroke-width="2"/>
-<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#818CF8" stroke-width="2" fill="none"/>
+  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#2DD4BF" fill-opacity=".055" stroke="#2DD4BF" stroke-width="3"/>
+<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#60A5FA" stroke-width="3.5"/>
+<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#60A5FA" stroke-width="3.5"/>
+<circle cx="990" cy="151" r="3" fill="#60A5FA"/>
 </g>
 
 <!-- Header -->
@@ -110,7 +109,7 @@ Floating-point calculations often yield divergent results across different hardw
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#818CF8"> / </tspan>
+    <tspan fill="#2DD4BF"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -122,14 +121,14 @@ Floating-point calculations often yield divergent results across different hardw
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#818CF8">
-    SOFTWARE ENGINEERING
+    fill="#2DD4BF">
+    CYBERSECURITY
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="34" font-weight="700" fill="#F8FAFC">Mitigating Floating-Point</text>
-<text x="76" y="253" font-size="34" font-weight="700" fill="#F8FAFC">Non-Determinism with Deterministic</text>
-<text x="76" y="302" font-size="34" font-weight="700" fill="#F8FAFC">Compilation</text>
+  <text x="76" y="204" font-size="34" font-weight="700" fill="#F8FAFC">Mitigating API Payload</text>
+<text x="76" y="253" font-size="34" font-weight="700" fill="#F8FAFC">Vulnerabilities with Object</text>
+<text x="76" y="302" font-size="34" font-weight="700" fill="#F8FAFC">Capability Models</text>
 
   <!-- Divider -->
   <line x1="76" y1="347"
@@ -139,26 +138,26 @@ Floating-point calculations often yield divergent results across different hardw
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="407" font-size="18" font-weight="400" fill="#CBD5E1">Floating-point calculations often yield divergent results across different hardware architectures,</text>
-<text x="76" y="439" font-size="18" font-weight="400" fill="#CBD5E1">compiler optimization levels, and instruction sets like SSE and AVX. This non-determinism breaks</text>
-<text x="76" y="471" font-size="18" font-weight="400" fill="#CBD5E1">distributed consensus, multiplayer game synchronizations, and scientific simulations.</text>
-<text x="76" y="503" font-size="18" font-weight="400" fill="#CBD5E1">Deterministic compilation enforces strict rounding modes, disables aggressive floating-point</text>
-<text x="76" y="535" font-size="18" font-weight="400" fill="#CBD5E1">reassociation optimizations, and standardizes math library implementations to guarantee identical</text>
-<text x="76" y="567" font-size="18" font-weight="400" fill="#CBD5E1">numerical outputs across heterogeneous execution environments. By enforcing IEEE 754 strict</text>
-<text x="76" y="599" font-size="18" font-weight="400" fill="#CBD5E1">compliance flags and utilizing fixed-precision primitives, developers eliminate subtle</text>
-<text x="76" y="631" font-size="18" font-weight="400" fill="#CBD5E1">cross-platform numerical drift without sacrificing core computational performance.</text>
+  <text x="76" y="407" font-size="18" font-weight="400" fill="#CBD5E1">Object Capability Models enforce fine-grained access control by binding execution rights directly</text>
+<text x="76" y="439" font-size="18" font-weight="400" fill="#CBD5E1">to object references rather than relying on global access control lists or implicit caller</text>
+<text x="76" y="471" font-size="18" font-weight="400" fill="#CBD5E1">contexts. This architecture matters because it prevents confused deputy attacks and privilege</text>
+<text x="76" y="503" font-size="18" font-weight="400" fill="#CBD5E1">escalation vulnerabilities inherent in traditional multi-tenant software designs. It works by</text>
+<text x="76" y="535" font-size="18" font-weight="400" fill="#CBD5E1">ensuring that code can only perform operations on objects for which it holds explicit, unforgeable</text>
+<text x="76" y="567" font-size="18" font-weight="400" fill="#CBD5E1">capability tokens. A practical real-world use case involves microservices architectures where</text>
+<text x="76" y="599" font-size="18" font-weight="400" fill="#CBD5E1">distinct modules process untrusted input, preventing a compromised parsing library from invoking</text>
+<text x="76" y="631" font-size="18" font-weight="400" fill="#CBD5E1">unauthorized system calls or accessing sensitive downstream databases.</text>
 
   <!-- Takeaway panel -->
   <rect x="76" y="689"
     width="1048"
-    height="175"
+    height="147"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
   <rect x="76" y="689"
     width="4"
-    height="175"
+    height="147"
     rx="2"
     fill="url(#accent)"
     class="accent-line"/>
@@ -168,38 +167,37 @@ Floating-point calculations often yield divergent results across different hardw
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#818CF8">
+    fill="#2DD4BF">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="776" font-size="17" font-weight="600" fill="#F8FAFC">Enforcing strict floating-point determinism during compilation eliminates cross-platform</text>
-<text x="101" y="804" font-size="17" font-weight="600" fill="#F8FAFC">numerical drift, ensuring reliable state synchronization across heterogeneous</text>
-<text x="101" y="832" font-size="17" font-weight="600" fill="#F8FAFC">distributed systems and scientific simulations.</text>
+  <text x="101" y="776" font-size="17" font-weight="600" fill="#F8FAFC">Adopt object capability models to eliminate implicit context dependencies and secure</text>
+<text x="101" y="804" font-size="17" font-weight="600" fill="#F8FAFC">microservice boundaries against privilege escalation.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="906"
-    x2="1124" y2="906"
+  <line x1="76" y1="878"
+    x2="1124" y2="878"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="949"
+  <text x="76" y="921"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="949"
+  <text x="1124" y="921"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2027-01-02 03:36:11 · DHAKA
+    UPDATED 2027-01-02 11:01:48 · DHAKA
   </text>
 
-  <text x="76" y="976"
+  <text x="76" y="948"
     font-size="10"
     letter-spacing="1.2"
-    fill="#818CF8">
+    fill="#2DD4BF">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 

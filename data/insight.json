@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating Floating-Point Non-Determinism with Deterministic Compilation",
-  "category": "Software Engineering",
-  "explanation": "Floating-point calculations often yield divergent results across different hardware architectures, compiler optimization levels, and instruction sets like SSE and AVX. This non-determinism breaks distributed consensus, multiplayer game synchronizations, and scientific simulations. Deterministic compilation enforces strict rounding modes, disables aggressive floating-point reassociation optimizations, and standardizes math library implementations to guarantee identical numerical outputs across heterogeneous execution environments. By enforcing IEEE 754 strict compliance flags and utilizing fixed-precision primitives, developers eliminate subtle cross-platform numerical drift without sacrificing core computational performance.",
-  "takeaway": "Enforcing strict floating-point determinism during compilation eliminates cross-platform numerical drift, ensuring reliable state synchronization across heterogeneous distributed systems and scientific simulations.",
-  "published_at": "2027-01-02 03:36:11",
+  "title": "Mitigating API Payload Vulnerabilities with Object Capability Models",
+  "category": "Cybersecurity",
+  "explanation": "Object Capability Models enforce fine-grained access control by binding execution rights directly to object references rather than relying on global access control lists or implicit caller contexts. This architecture matters because it prevents confused deputy attacks and privilege escalation vulnerabilities inherent in traditional multi-tenant software designs. It works by ensuring that code can only perform operations on objects for which it holds explicit, unforgeable capability tokens. A practical real-world use case involves microservices architectures where distinct modules process untrusted input, preventing a compromised parsing library from invoking unauthorized system calls or accessing sensitive downstream databases.",
+  "takeaway": "Adopt object capability models to eliminate implicit context dependencies and secure microservice boundaries against privilege escalation.",
+  "published_at": "2027-01-02 11:01:48",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20270102033611",
+  "cache_token": "20270102110148",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Mitigating Memory Exhaustion with Directed Acyclic Graph Garbage Collection",
     "Mitigating State Inconsistency with Deterministic Simulation Testing",
     "Mitigating Cascading Failures with Circuit Breakers",
     "Mitigating Cold Starts with Serverless Predictive Snapshotting",
@@ -29,6 +28,7 @@
     "Mitigating State Divergence with Reversible Debugging",
     "Mitigating Race Conditions with Software Transactional Memory",
     "Mitigating Byzantine Faults with Practical Byzantine Fault Tolerance",
-    "Mitigating Floating-Point Non-Determinism with Deterministic Compilation"
+    "Mitigating Floating-Point Non-Determinism with Deterministic Compilation",
+    "Mitigating API Payload Vulnerabilities with Object Capability Models"
   ]
 }
