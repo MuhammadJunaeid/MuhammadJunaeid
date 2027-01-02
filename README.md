@@ -41,7 +41,7 @@ A continuously updated technology journal featuring software engineering, cybers
 
 <!-- INSIGHT:START -->
 
-![AI Tech Insight by Muhammad Junaeid](./assets/ai-tech-insight.svg?v=20270102110148)
+![AI Tech Insight by Muhammad Junaeid](./assets/ai-tech-insight.svg?v=20270102190739)
 
 <!-- INSIGHT:END -->
 

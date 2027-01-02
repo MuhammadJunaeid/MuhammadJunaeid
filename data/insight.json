@@ -1,16 +1,15 @@
 {
-  "title": "Mitigating API Payload Vulnerabilities with Object Capability Models",
-  "category": "Cybersecurity",
-  "explanation": "Object Capability Models enforce fine-grained access control by binding execution rights directly to object references rather than relying on global access control lists or implicit caller contexts. This architecture matters because it prevents confused deputy attacks and privilege escalation vulnerabilities inherent in traditional multi-tenant software designs. It works by ensuring that code can only perform operations on objects for which it holds explicit, unforgeable capability tokens. A practical real-world use case involves microservices architectures where distinct modules process untrusted input, preventing a compromised parsing library from invoking unauthorized system calls or accessing sensitive downstream databases.",
-  "takeaway": "Adopt object capability models to eliminate implicit context dependencies and secure microservice boundaries against privilege escalation.",
-  "published_at": "2027-01-02 11:01:48",
+  "title": "Mitigating Memory Bloat with Zero-Copy Deserialization",
+  "category": "Software Engineering",
+  "explanation": "Zero-copy deserialization eliminates the overhead of parsing and copying data structures into application memory by mapping serialized byte buffers directly onto native language structs. This technique matters because traditional parsing allocates countless small objects, increasing garbage collection pressure and CPU cache misses in high-throughput systems. It works by utilizing pointer casting and memory alignment rules to read data in place directly from network packets or disk storage without structural transformation. A practical use case is in high-frequency trading gateways or distributed logging systems where parsing gigabytes of incoming telemetry per second with minimal memory footprint is critical for maintaining predictable tail latencies.",
+  "takeaway": "Adopt zero-copy deserialization frameworks to drastically reduce heap allocations, minimize garbage collection pauses, and maximize data throughput in latency-critical distributed network applications.",
+  "published_at": "2027-01-02 19:07:39",
   "timezone": "Asia/Dhaka",
-  "cache_token": "20270102110148",
+  "cache_token": "20270102190739",
   "author": "MUHAMMAD JUNAEID",
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "recent_titles": [
-    "Mitigating State Inconsistency with Deterministic Simulation Testing",
     "Mitigating Cascading Failures with Circuit Breakers",
     "Mitigating Cold Starts with Serverless Predictive Snapshotting",
     "Mitigating Garbage Collection Pauses with Generative Region-Based Memory Management",
@@ -29,6 +28,7 @@
     "Mitigating Race Conditions with Software Transactional Memory",
     "Mitigating Byzantine Faults with Practical Byzantine Fault Tolerance",
     "Mitigating Floating-Point Non-Determinism with Deterministic Compilation",
-    "Mitigating API Payload Vulnerabilities with Object Capability Models"
+    "Mitigating API Payload Vulnerabilities with Object Capability Models",
+    "Mitigating Memory Bloat with Zero-Copy Deserialization"
   ]
 }

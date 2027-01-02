@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg"
 width="1200"
-height="989"
-viewBox="0 0 1200 989"
+height="968"
+viewBox="0 0 1200 968"
 preserveAspectRatio="xMidYMid meet"
 role="img"
 aria-labelledby="svg-title svg-description">
 
-<title id="svg-title">Mitigating API Payload Vulnerabilities with Object Capability Models</title>
+<title id="svg-title">Mitigating Memory Bloat with Zero-Copy Deserialization</title>
 
 <desc id="svg-description">
-Object Capability Models enforce fine-grained access control by binding execution rights directly to object references rather than relying on global access control lists or implicit caller contexts. This architecture matters because it prevents confused deputy attacks and privilege escalation vulnerabilities inherent in traditional multi-tenant software designs. It works by ensuring that code can only perform operations on objects for which it holds explicit, unforgeable capability tokens. A practical real-world use case involves microservices architectures where distinct modules process untrusted input, preventing a compromised parsing library from invoking unauthorized system calls or accessing sensitive downstream databases.
+Zero-copy deserialization eliminates the overhead of parsing and copying data structures into application memory by mapping serialized byte buffers directly onto native language structs. This technique matters because traditional parsing allocates countless small objects, increasing garbage collection pressure and CPU cache misses in high-throughput systems. It works by utilizing pointer casting and memory alignment rules to read data in place directly from network packets or disk storage without structural transformation. A practical use case is in high-frequency trading gateways or distributed logging systems where parsing gigabytes of incoming telemetry per second with minimal memory footprint is critical for maintaining predictable tail latencies.
 </desc>
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#071A1A"/>
+    <stop offset="0%" stop-color="#100D20"/>
     <stop offset="100%" stop-color="#17243A"/>
   </linearGradient>
 
   <linearGradient id="accent">
-    <stop offset="0%" stop-color="#2DD4BF"/>
-    <stop offset="100%" stop-color="#60A5FA"/>
+    <stop offset="0%" stop-color="#A78BFA"/>
+    <stop offset="100%" stop-color="#22D3EE"/>
   </linearGradient>
 
   <radialGradient id="glow">
-    <stop offset="0%" stop-color="#2DD4BF" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#A78BFA" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="grid" width="32" height="32"
@@ -73,14 +73,14 @@ Object Capability Models enforce fine-grained access control by binding executio
 </style>
 
 <!-- Canvas -->
-<rect width="1200" height="989"
+<rect width="1200" height="968"
   rx="22" fill="url(#background)"/>
 
-<rect width="1200" height="989"
+<rect width="1200" height="968"
   rx="22" fill="url(#grid)"/>
 
 <!-- Left accent -->
-<rect x="0" y="0" width="7" height="989"
+<rect x="0" y="0" width="7" height="968"
   rx="3" fill="url(#accent)"/>
 
 <!-- Restrained illustration glow -->
@@ -89,15 +89,16 @@ Object Capability Models enforce fine-grained access control by binding executio
 
 <!-- Background particles: reserved upper-right only -->
 <g class="particle">
-  <circle cx="1123" cy="154" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="943" cy="192" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="872" cy="80" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1111" cy="223" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="874" cy="65" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="967" cy="117" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="993" cy="185" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1146" cy="118" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1107" cy="109" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="918" cy="26" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1099" cy="170" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1083" cy="231" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="1021" cy="132" r="2" fill="#2DD4BF" opacity=".4"/><circle cx="856" cy="190" r="1" fill="#2DD4BF" opacity=".4"/><circle cx="1007" cy="233" r="2" fill="#2DD4BF" opacity=".4"/>
+  <circle cx="902" cy="221" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1039" cy="175" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1061" cy="175" r="2" fill="#A78BFA" opacity=".4"/><circle cx="960" cy="221" r="1" fill="#A78BFA" opacity=".4"/><circle cx="941" cy="106" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1085" cy="110" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1015" cy="183" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1148" cy="119" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1131" cy="161" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1061" cy="95" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1102" cy="222" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1027" cy="88" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1091" cy="47" r="1" fill="#A78BFA" opacity=".4"/><circle cx="1030" cy="35" r="2" fill="#A78BFA" opacity=".4"/><circle cx="1114" cy="193" r="1" fill="#A78BFA" opacity=".4"/>
 </g>
 
 <!-- Topic illustration -->
 <g class="artwork">
-  <path d="M990 65 L1080 102 L1068 174 Q1040 216 990 238 Q940 216 912 174 L900 102 Z" fill="#2DD4BF" fill-opacity=".055" stroke="#2DD4BF" stroke-width="3"/>
-<rect x="967" y="133" width="46" height="43" rx="8" fill="none" stroke="#60A5FA" stroke-width="3.5"/>
-<path d="M978 133 V120 A12 12 0 0 1 1002 120 V133" fill="none" stroke="#60A5FA" stroke-width="3.5"/>
-<circle cx="990" cy="151" r="3" fill="#60A5FA"/>
+  <rect x="900" y="75" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#A78BFA" stroke-width="2"/>
+<rect x="1000" y="75" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#22D3EE" stroke-width="2"/>
+<rect x="900" y="170" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#A78BFA" stroke-width="2"/>
+<rect x="1000" y="170" width="65" height="48" rx="8" fill="#A78BFA" fill-opacity=".09" stroke="#22D3EE" stroke-width="2"/>
+<path d="M965 99 H1000 M965 194 H1000 M932 123 V170 M1032 123 V170" stroke="#A78BFA" stroke-width="2" fill="none"/>
 </g>
 
 <!-- Header -->
@@ -109,7 +110,7 @@ Object Capability Models enforce fine-grained access control by binding executio
     letter-spacing="1.4"
     fill="#F8FAFC">
     JUNAEID
-    <tspan fill="#2DD4BF"> / </tspan>
+    <tspan fill="#A78BFA"> / </tspan>
     TECH JOURNAL
   </text>
 
@@ -121,83 +122,83 @@ Object Capability Models enforce fine-grained access control by binding executio
     font-size="13"
     font-weight="700"
     letter-spacing="1.5"
-    fill="#2DD4BF">
-    CYBERSECURITY
+    fill="#A78BFA">
+    SOFTWARE ENGINEERING
   </text>
 
   <!-- Title -->
-  <text x="76" y="204" font-size="34" font-weight="700" fill="#F8FAFC">Mitigating API Payload</text>
-<text x="76" y="253" font-size="34" font-weight="700" fill="#F8FAFC">Vulnerabilities with Object</text>
-<text x="76" y="302" font-size="34" font-weight="700" fill="#F8FAFC">Capability Models</text>
+  <text x="76" y="204" font-size="39" font-weight="700" fill="#F8FAFC">Mitigating Memory Bloat with</text>
+<text x="76" y="253" font-size="39" font-weight="700" fill="#F8FAFC">Zero-Copy Deserialization</text>
 
   <!-- Divider -->
-  <line x1="76" y1="347"
-    x2="1124" y2="347"
+  <line x1="76" y1="298"
+    x2="1124" y2="298"
     stroke="#64748B"
     stroke-width="1"
     opacity=".4"/>
 
   <!-- Full explanation -->
-  <text x="76" y="407" font-size="18" font-weight="400" fill="#CBD5E1">Object Capability Models enforce fine-grained access control by binding execution rights directly</text>
-<text x="76" y="439" font-size="18" font-weight="400" fill="#CBD5E1">to object references rather than relying on global access control lists or implicit caller</text>
-<text x="76" y="471" font-size="18" font-weight="400" fill="#CBD5E1">contexts. This architecture matters because it prevents confused deputy attacks and privilege</text>
-<text x="76" y="503" font-size="18" font-weight="400" fill="#CBD5E1">escalation vulnerabilities inherent in traditional multi-tenant software designs. It works by</text>
-<text x="76" y="535" font-size="18" font-weight="400" fill="#CBD5E1">ensuring that code can only perform operations on objects for which it holds explicit, unforgeable</text>
-<text x="76" y="567" font-size="18" font-weight="400" fill="#CBD5E1">capability tokens. A practical real-world use case involves microservices architectures where</text>
-<text x="76" y="599" font-size="18" font-weight="400" fill="#CBD5E1">distinct modules process untrusted input, preventing a compromised parsing library from invoking</text>
-<text x="76" y="631" font-size="18" font-weight="400" fill="#CBD5E1">unauthorized system calls or accessing sensitive downstream databases.</text>
+  <text x="76" y="358" font-size="18" font-weight="400" fill="#CBD5E1">Zero-copy deserialization eliminates the overhead of parsing and copying data structures into</text>
+<text x="76" y="390" font-size="18" font-weight="400" fill="#CBD5E1">application memory by mapping serialized byte buffers directly onto native language structs. This</text>
+<text x="76" y="422" font-size="18" font-weight="400" fill="#CBD5E1">technique matters because traditional parsing allocates countless small objects, increasing</text>
+<text x="76" y="454" font-size="18" font-weight="400" fill="#CBD5E1">garbage collection pressure and CPU cache misses in high-throughput systems. It works by utilizing</text>
+<text x="76" y="486" font-size="18" font-weight="400" fill="#CBD5E1">pointer casting and memory alignment rules to read data in place directly from network packets or</text>
+<text x="76" y="518" font-size="18" font-weight="400" fill="#CBD5E1">disk storage without structural transformation. A practical use case is in high-frequency trading</text>
+<text x="76" y="550" font-size="18" font-weight="400" fill="#CBD5E1">gateways or distributed logging systems where parsing gigabytes of incoming telemetry per second</text>
+<text x="76" y="582" font-size="18" font-weight="400" fill="#CBD5E1">with minimal memory footprint is critical for maintaining predictable tail latencies.</text>
 
   <!-- Takeaway panel -->
-  <rect x="76" y="689"
+  <rect x="76" y="640"
     width="1048"
-    height="147"
+    height="175"
     rx="14"
     fill="#FFFFFF"
     fill-opacity=".065"/>
 
-  <rect x="76" y="689"
+  <rect x="76" y="640"
     width="4"
-    height="147"
+    height="175"
     rx="2"
     fill="url(#accent)"
     class="accent-line"/>
 
   <text x="101"
-    y="729"
+    y="680"
     font-size="12"
     font-weight="750"
     letter-spacing="1.4"
-    fill="#2DD4BF">
+    fill="#A78BFA">
     KEY TAKEAWAY
   </text>
 
-  <text x="101" y="776" font-size="17" font-weight="600" fill="#F8FAFC">Adopt object capability models to eliminate implicit context dependencies and secure</text>
-<text x="101" y="804" font-size="17" font-weight="600" fill="#F8FAFC">microservice boundaries against privilege escalation.</text>
+  <text x="101" y="727" font-size="17" font-weight="600" fill="#F8FAFC">Adopt zero-copy deserialization frameworks to drastically reduce heap allocations,</text>
+<text x="101" y="755" font-size="17" font-weight="600" fill="#F8FAFC">minimize garbage collection pauses, and maximize data throughput in latency-critical</text>
+<text x="101" y="783" font-size="17" font-weight="600" fill="#F8FAFC">distributed network applications.</text>
 
   <!-- Footer -->
-  <line x1="76" y1="878"
-    x2="1124" y2="878"
+  <line x1="76" y1="857"
+    x2="1124" y2="857"
     stroke="#64748B"
     opacity=".4"/>
 
-  <text x="76" y="921"
+  <text x="76" y="900"
     font-size="13"
     font-weight="700"
     fill="#E2E8F0">
     CREATED BY MUHAMMAD JUNAEID
   </text>
 
-  <text x="1124" y="921"
+  <text x="1124" y="900"
     text-anchor="end"
     font-size="12"
     fill="#94A3B8">
-    UPDATED 2027-01-02 11:01:48 · DHAKA
+    UPDATED 2027-01-02 19:07:39 · DHAKA
   </text>
 
-  <text x="76" y="948"
+  <text x="76" y="927"
     font-size="10"
     letter-spacing="1.2"
-    fill="#2DD4BF">
+    fill="#A78BFA">
     AI-ASSISTED TECHNOLOGY JOURNAL
   </text>
 
